@@ -135,6 +135,9 @@ function CategoryCard({ item, index }) {
         <img
           src={item.img}
           alt={item.title}
+          title={item.title}
+          width="600"
+          height="400"
           loading="lazy"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-108"
           style={{ transform: 'scale(1.02)' }}
@@ -179,6 +182,9 @@ function ProductCard({ product, onAddToCart }) {
         <img
           src={product.image}
           alt={product.name}
+          title={product.name}
+          width="600"
+          height="600"
           loading="lazy"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
         />
@@ -388,8 +394,8 @@ function Home() {
   return (
     <>
       <SEO
-        title="SS Safety Solutions | Tactical Gear, Army Store & Safety Equipment Pakistan"
-        description="Pakistan's leading supplier of tactical gear, taser guns, stun guns, army store items, biometric attendance systems, fire hydrants, smoke detectors, and PPE. Certified safety solutions with nationwide delivery."
+        title="SS Safety Solutions | Tactical Gear & Safety Equipment Pakistan"
+        description="Pakistan's leading supplier of tactical gear, stun guns, tasers, bulletproof jackets, biometric systems, fire hydrants, smoke detectors, and certified PPE."
         keywords="tactical gear, stun gun, taser, self defence gadgets, army store, taser price in pakistan, tactical gear pakistan, army store near me, knife price in pakistan, pakistan knife, pocket knife, stun gun pakistan, tactical gear pk, taser gun in pakistan, biometric attendance, biometric attendance system, biometric attendance system punjab login, biometric attendance system login, fire hydrant, smoke detector, safety equipment pakistan, protective gear, PPE, safety shoes"
         url="https://sssafetysolutions.pk/"
         image="https://sssafetysolutions.pk/android-chrome-512x512.png"
@@ -412,6 +418,10 @@ function Home() {
           <img
             src="/images/hero/hero-bg.jpg"
             alt="SS Safety Solutions Industrial Protection & Fire Safety"
+            title="SS Safety Solutions Industrial Protection & Fire Safety"
+            width="2048"
+            height="1152"
+            loading="eager"
             className="w-full h-full object-cover"
             fetchpriority="high"
           />
@@ -622,6 +632,9 @@ function Home() {
                     <img
                       src="/images/leadership/founder-ceo.jpg"
                       alt="Mr.Nisar Ahmad Founder & CEO, S.S Safety Solutions"
+                      title="Mr. Nisar Ahmad – Founder & CEO, S.S Safety Solutions"
+                      width="896"
+                      height="1200"
                       className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                       loading="lazy"
                     />
@@ -884,6 +897,9 @@ function Home() {
                       <img
                         src={leader.image}
                         alt={`${leader.name} – ${leader.role}`}
+                        title={`${leader.name} – ${leader.role}`}
+                        width="896"
+                        height="1200"
                         loading="lazy"
                         className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-106"
                       />

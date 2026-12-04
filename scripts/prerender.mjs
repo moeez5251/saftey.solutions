@@ -1,5 +1,6 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
+import { mergeKeywords, getMatchedProductKeywords } from '../src/data/seoKeywords.js';
 
 const root = resolve(process.cwd());
 const distPath = resolve(root, 'dist');
@@ -120,36 +121,36 @@ function generateHtml({ title, description, canonical, image, schema, mainHtml, 
   let html = template;
 
   // 1. Replace Title
-  html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`);
+  html = html.replace(/<title[^>]*>[\s\S]*?<\/title>/i, `<title data-rh="true">${escapeHtml(title)}</title>`);
 
   // 2. Replace Meta Description
-  html = html.replace(/<meta name="description" content="[\s\S]*?"\s*\/?>/i, `<meta name="description" content="${escapeHtml(description)}" />`);
+  html = html.replace(/<meta name="description"[^>]*>/i, `<meta name="description" content="${escapeHtml(description)}" data-rh="true" />`);
 
   // 2b. Replace Meta Keywords
   if (keywords) {
-    html = html.replace(/<meta name="keywords" content="[\s\S]*?"\s*\/?>/i, `<meta name="keywords" content="${escapeHtml(keywords)}" />`);
+    html = html.replace(/<meta name="keywords"[^>]*>/i, `<meta name="keywords" content="${escapeHtml(keywords)}" data-rh="true" />`);
   }
 
-  // 3. Replace Canonical & Alternates
-  const canonicalTags = `  <link rel="canonical" href="${canonical}" />\n  <link rel="alternate" hreflang="en" href="${canonical}" />\n  <link rel="alternate" hreflang="x-default" href="${canonical}" />`;
+  // 3. Replace Canonical
+  const canonicalTags = `<link rel="canonical" href="${canonical}" data-rh="true" />`;
 
-  html = html.replace(/<link rel="canonical"[\s\S]*?<link rel="alternate" hreflang="x-default"[^>]*>/i, canonicalTags);
+  html = html.replace(/<link rel="canonical"[^>]*>/i, canonicalTags);
 
   // 4. Replace Open Graph & Twitter URL/Title/Desc/Image
-  html = html.replace(/<meta property="og:url" content="[^"]*"\s*\/?>/i, `<meta property="og:url" content="${canonical}" />`);
-  html = html.replace(/<meta property="og:title" content="[\s\S]*?"\s*\/?>/i, `<meta property="og:title" content="${escapeHtml(title)}" />`);
-  html = html.replace(/<meta property="og:description" content="[\s\S]*?"\s*\/?>/i, `<meta property="og:description" content="${escapeHtml(description)}" />`);
-  html = html.replace(/<meta name="twitter:title" content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:title" content="${escapeHtml(title)}" />`);
-  html = html.replace(/<meta name="twitter:description" content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:description" content="${escapeHtml(description)}" />`);
+  html = html.replace(/<meta property="og:url"[^>]*>/i, `<meta property="og:url" content="${canonical}" data-rh="true" />`);
+  html = html.replace(/<meta property="og:title"[^>]*>/i, `<meta property="og:title" content="${escapeHtml(title)}" data-rh="true" />`);
+  html = html.replace(/<meta property="og:description"[^>]*>/i, `<meta property="og:description" content="${escapeHtml(description)}" data-rh="true" />`);
+  html = html.replace(/<meta name="twitter:title"[^>]*>/i, `<meta name="twitter:title" content="${escapeHtml(title)}" data-rh="true" />`);
+  html = html.replace(/<meta name="twitter:description"[^>]*>/i, `<meta name="twitter:description" content="${escapeHtml(description)}" data-rh="true" />`);
   if (!html.includes('name="twitter:url"')) {
-    html = html.replace(/(<meta name="twitter:card"[^>]*>)/i, `$1\n  <meta name="twitter:url" content="${canonical}" />`);
+    html = html.replace(/(<meta name="twitter:card"[^>]*>)/i, `$1\n  <meta name="twitter:url" content="${canonical}" data-rh="true" />`);
   } else {
-    html = html.replace(/<meta name="twitter:url" content="[^"]*"\s*\/?>/i, `<meta name="twitter:url" content="${canonical}" />`);
+    html = html.replace(/<meta name="twitter:url"[^>]*>/i, `<meta name="twitter:url" content="${canonical}" data-rh="true" />`);
   }
 
   if (image) {
-    html = html.replace(/<meta property="og:image" content="[\s\S]*?"\s*\/?>/i, `<meta property="og:image" content="${escapeHtml(image)}" />`);
-    html = html.replace(/<meta name="twitter:image" content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:image" content="${escapeHtml(image)}" />`);
+    html = html.replace(/<meta property="og:image"[^>]*>/i, `<meta property="og:image" content="${escapeHtml(image)}" data-rh="true" />`);
+    html = html.replace(/<meta name="twitter:image"[^>]*>/i, `<meta name="twitter:image" content="${escapeHtml(image)}" data-rh="true" />`);
   }
 
   // 5. Inject Custom Schema before </head>
@@ -194,6 +195,7 @@ for (const page of staticPages) {
     description: page.description,
     canonical: page.canonical,
     image: `${siteUrl}/android-chrome-512x512.png`,
+    keywords: mergeKeywords(`${page.heading}, ${page.title}`),
     schema,
     mainHtml
   });
@@ -215,19 +217,28 @@ for (const [category, items] of Object.entries(productsData)) {
     if (!existsSync(productDir)) mkdirSync(productDir, { recursive: true });
 
     const canonical = `${siteUrl}/products/${product.id}`;
-    const title = `${product.title} | SS Safety Solutions Pakistan`;
+    const rawTitle = `${product.title} | SS Safety Solutions`;
+    const title = rawTitle.length <= 65
+      ? rawTitle
+      : product.title.length <= 65
+        ? product.title
+        : product.title.slice(0, 62).replace(/\s+\S*$/, '') + '...';
     const cleanDesc = product.desc
       ? product.desc.replace(/[\r\n]+/g, ' ').slice(0, 160)
       : `Buy ${product.title} in Pakistan at SS Safety Solutions. Certified ${category} with nationwide delivery.`;
 
+    const matchedTags = getMatchedProductKeywords(product, category);
+    const allProductTags = Array.from(new Set([...(product.tags || []), ...matchedTags]));
     const baseKeywords = `${product.title}, ${category}, safety equipment Pakistan, protective gear, buy ${product.title} Pakistan`;
-    const keywords = product.tags && product.tags.length > 0
-      ? `${baseKeywords}, ${product.tags.join(', ')}`
-      : baseKeywords;
+    const keywords = mergeKeywords(
+      allProductTags.length > 0 ? `${baseKeywords}, ${allProductTags.join(', ')}` : baseKeywords
+    );
 
     const imageUrl = product.image && product.image.startsWith('http')
       ? product.image
-      : `${siteUrl}/android-chrome-512x512.png`;
+      : product.image && product.image.startsWith('/')
+        ? `${siteUrl}${product.image}`
+        : `${siteUrl}/android-chrome-512x512.png`;
 
     const productPriceFormatted = typeof product.price === 'number' ? `Rs. ${product.price.toLocaleString('en-IN')}` : product.price;
 

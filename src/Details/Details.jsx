@@ -3,6 +3,7 @@ import React, { useState, useRef, useEffect, useCallback } from "react";
 import { useParams, Link, useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import SEO from "../components/SEO";
+import { getMatchedProductKeywords } from "../data/seoKeywords";
 
 import "swiper/css";
 
@@ -355,8 +356,10 @@ const found = productsData[category]?.find(
     `Buy ${product.title} at SS Safety Solutions Pakistan. Premium quality ${currentCategory} with nationwide delivery. ${productPriceFormatted}. Call now!`;
   
   const baseKeywords = `${product.title}, ${currentCategory}, safety equipment Pakistan, protective gear, ${product.title} price, buy ${product.title} online Pakistan`;
-  const seoKeywords = product.tags && product.tags.length > 0
-    ? `${baseKeywords}, ${product.tags.join(", ")}`
+  const matchedTags = getMatchedProductKeywords(product, currentCategory);
+  const displayTags = Array.from(new Set([...(product.tags || []), ...matchedTags]));
+  const seoKeywords = displayTags.length > 0
+    ? `${baseKeywords}, ${displayTags.join(", ")}`
     : baseKeywords;
 
   const breadcrumbs = [
@@ -524,6 +527,10 @@ const found = productsData[category]?.find(
                 <img
                   src={product.image || "https://via.placeholder.com/800"}
                   alt={product.title}
+                  title={product.title}
+                  width="1024"
+                  height="1024"
+                  loading="eager"
                   className="w-full max-h-105 object-contain drop-shadow-lg"
                   onError={(e) => {
                     e.target.src = "https://via.placeholder.com/800?text=Image+Not+Found";
@@ -722,7 +729,7 @@ const found = productsData[category]?.find(
         </div>
 
         {}
-        {product.tags && product.tags.length > 0 && (
+        {displayTags.length > 0 && (
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -737,7 +744,7 @@ const found = productsData[category]?.find(
               </h2>
             </div>
             <div className="flex flex-wrap gap-2">
-              {product.tags.map((tag, idx) => (
+              {displayTags.map((tag, idx) => (
                 <span
                   key={idx}
                   className="inline-flex items-center gap-1 bg-gray-50 hover:bg-orange-50 border border-gray-200 hover:border-orange-300 text-gray-600 hover:text-orange-600 text-xs font-medium px-3 py-1.5 rounded-full transition-colors cursor-default"
@@ -893,6 +900,9 @@ const found = productsData[category]?.find(
                         <img
                           src={relProduct.image || "https://via.placeholder.com/400"}
                           alt={relProduct.title}
+                          title={relProduct.title}
+                          width="400"
+                          height="400"
                           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                           loading="lazy"
                         />

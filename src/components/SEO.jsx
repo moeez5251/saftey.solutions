@@ -1,4 +1,30 @@
 import { Helmet } from 'react-helmet-async';
+import { mergeKeywords } from '../data/seoKeywords';
+
+const formatSeoTitle = (rawTitle = '', maxLen = 65) => {
+  const brand = 'SS Safety Solutions';
+  const clean = String(rawTitle).replace(/[\r\n\s]+/g, ' ').trim();
+  if (!clean) return brand;
+  const withBrand = clean.includes(brand) ? clean : `${clean} | ${brand}`;
+  if (withBrand.length <= maxLen) return withBrand;
+
+  const base = clean
+    .replace(/\s*\|\s*SS Safety Solutions(\s*Pakistan)?$/i, '')
+    .trim();
+  if (base.length <= maxLen) return base;
+
+  const sliced = base.slice(0, maxLen - 3);
+  const lastSpace = sliced.lastIndexOf(' ');
+  return (lastSpace > 25 ? sliced.slice(0, lastSpace) : sliced) + '...';
+};
+
+const truncateDescription = (text = '', maxLen = 160) => {
+  const clean = String(text).replace(/[\r\n\s]+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const sliced = clean.slice(0, maxLen - 3);
+  const lastSpace = sliced.lastIndexOf(' ');
+  return (lastSpace > 80 ? sliced.slice(0, lastSpace) : sliced) + '...';
+};
 
 const SEO = ({
   title = 'SS Safety Solutions | Premium Safety Equipment & Protective Gear Pakistan',
@@ -24,7 +50,12 @@ const SEO = ({
   productReviewCount,
   noindex = false
 }) => {
-  const fullTitle = title.includes('SS Safety Solutions') ? title : `${title} | SS Safety Solutions`;
+  const fullTitle = formatSeoTitle(title, 65);
+  const mergedKeywords = mergeKeywords(keywords);
+  const metaDescription = truncateDescription(description, 160);
+  const absoluteImage = image && image.startsWith('http')
+    ? image
+    : `https://sssafetysolutions.pk${image && image.startsWith('/') ? image : `/${image || 'og-image.jpg'}`}`;
 
   
   const breadcrumbSchema = breadcrumbs ? {
@@ -56,18 +87,16 @@ const SEO = ({
       {noindex && <meta name="robots" content="noindex, nofollow" />}
       {!noindex && <meta name="robots" content="index, follow" />}
       <meta name="title" content={fullTitle} />
-      <meta name="description" content={description} />
-      <meta name="keywords" content={keywords} />
+      <meta name="description" content={metaDescription} />
+      <meta name="keywords" content={mergedKeywords} />
       <meta name="author" content="SS Safety Solutions" />
       <link rel="canonical" href={canonicalUrl} />
-      <link rel="alternate" hreflang="en" href={canonicalUrl} />
-      <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
       {}
       <meta property="og:type" content={type} />
       <meta property="og:url" content={canonicalUrl} />
       <meta property="og:title" content={fullTitle} />
-      <meta property="og:description" content={description} />
-      <meta property="og:image" content={image} />
+      <meta property="og:description" content={metaDescription} />
+      <meta property="og:image" content={absoluteImage} />
       <meta property="og:image:alt" content={fullTitle} />
       <meta property="og:site_name" content="SS Safety Solutions" />
       <meta property="og:locale" content="en_US" />
@@ -99,8 +128,8 @@ const SEO = ({
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:url" content={url} />
       <meta name="twitter:title" content={fullTitle} />
-      <meta name="twitter:description" content={description} />
-      <meta name="twitter:image" content={image} />
+      <meta name="twitter:description" content={metaDescription} />
+      <meta name="twitter:image" content={absoluteImage} />
       <meta name="twitter:image:alt" content={fullTitle} />
 
       {}

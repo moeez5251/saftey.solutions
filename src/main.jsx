@@ -62,6 +62,9 @@ const router = createBrowserRouter([
   { path: "/login", element: withSuspense(Login) }
 ])
 
+// Remove static/prerendered Helmet tags before client mount so react-helmet-async renders a single clean set
+document.head.querySelectorAll('[data-rh="true"]').forEach((el) => el.remove())
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <HelmetProvider>
