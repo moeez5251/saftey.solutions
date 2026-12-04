@@ -350,6 +350,29 @@ const found = productsData[category]?.find(
       ? `Rs. ${product.price.toLocaleString("en-IN")}`
       : product.price;
 
+  const h1Parts = (() => {
+    const raw = String(product.title || "").trim();
+    if (raw.length > 70) {
+      if (raw.includes(" | ")) {
+        const [mainPart, ...rest] = raw.split(" | ");
+        const subPart = rest.join(" | ");
+        if (mainPart.length <= 70 && mainPart.length >= 20) {
+          return { main: mainPart, sub: subPart };
+        }
+      }
+      const sliced = raw.slice(0, 67);
+      const lastSpace = sliced.lastIndexOf(" ");
+      return {
+        main: (lastSpace > 20 ? sliced.slice(0, lastSpace) : sliced) + "...",
+        sub: raw,
+      };
+    }
+    if (raw.length < 20) {
+      return { main: `${raw} – Pakistan`, sub: null };
+    }
+    return { main: raw, sub: null };
+  })();
+
   const seoTitle = `${product.title} | SS Safety Solutions Pakistan`;
   const seoDescription =
     product.desc ||
@@ -555,8 +578,13 @@ const found = productsData[category]?.find(
 
                 {}
                 <h1 className="text-2xl sm:text-3xl lg:text-[2rem] font-extrabold text-gray-900 leading-tight tracking-tight">
-                  {product.title}
+                  {h1Parts.main}
                 </h1>
+                {h1Parts.sub && (
+                  <p className="text-sm sm:text-base font-medium text-gray-500 mt-1">
+                    {h1Parts.sub}
+                  </p>
+                )}
               </div>
 
               {}

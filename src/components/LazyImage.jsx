@@ -5,7 +5,7 @@ import React, { useState, useRef, useEffect } from 'react';
 
 
 
-function LazyImage({ src, alt, className = '', style = {} }) {
+function LazyImage({ src, alt, title, width = '400', height = '400', loading = 'lazy', className = '', style = {} }) {
   const [isInView, setIsInView] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
   const imgRef = useRef(null);
@@ -40,6 +40,10 @@ function LazyImage({ src, alt, className = '', style = {} }) {
         <img
           src={src}
           alt={alt}
+          title={title || alt}
+          width={width}
+          height={height}
+          loading={loading}
           onLoad={() => setIsLoaded(true)}
           className={`${className} transition-opacity duration-500 ${
             isLoaded ? 'opacity-100' : 'opacity-0'
