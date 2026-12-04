@@ -3,6 +3,7 @@ import React, { useState, useRef, useEffect, useCallback } from "react";
 import { useParams, Link, useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import SEO from "../components/SEO";
+import LazyImage from "../components/LazyImage";
 import { getMatchedProductKeywords } from "../data/seoKeywords";
 
 import "swiper/css";
@@ -925,7 +926,7 @@ const found = productsData[category]?.find(
                       className="bg-white rounded-2xl shadow-sm hover:shadow-lg border border-gray-100 overflow-hidden transition-all duration-300 h-full flex flex-col group"
                     >
                       <div className="aspect-square bg-gray-50 overflow-hidden">
-                        <img
+                        <LazyImage
                           src={relProduct.image || "https://via.placeholder.com/400"}
                           alt={relProduct.title}
                           title={relProduct.title}

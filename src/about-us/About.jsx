@@ -3,6 +3,7 @@ import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import { Shield, Award, Truck, Users, Flame, CheckCircle } from 'lucide-react';
 import SEO from '../components/SEO';
+import LazyImage from '../components/LazyImage';
 
 const Counter = ({ end, suffix = '', duration = 2.5 }) => {
   const ref = useRef(null);
@@ -63,7 +64,7 @@ function About() {
       <section className="relative py-24 md:py-32 overflow-hidden bg-gradient-to-br from-gray-900 via-red-900/20 to-gray-900">
         <div className="absolute inset-0 bg-black/40"></div>
         <img
-          src="https://images.stockcake.com/public/1/6/6/16625036-4df1-42c9-b3c5-6b6c4adceec1_large/workers-smiling-together-stockcake.jpg"
+          src="https://images.sssafetysolutions.pk/images/external/6933292dffbd-workers-smiling-together-stockcake.jpg"
           alt="SS Safety Solutions Team"
           className="absolute inset-0 w-full h-full object-cover opacity-30"
         />
@@ -180,9 +181,11 @@ function About() {
               transition={{ duration: 0.8 }}
               className="relative group"
             >
-              <img
-                src="https://images.stockcake.com/public/9/d/5/9d5b1e74-3f24-4bf4-b149-cbad70feb42f_large/happy-construction-team-stockcake.jpg"
+              <LazyImage
+                src="https://images.sssafetysolutions.pk/images/external/4aa773d0e705-happy-construction-team-stockcake.jpg"
                 alt="Our Expert Team Delivering Safety"
+                width="800"
+                height="533"
                 className="rounded-2xl shadow-2xl w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-2xl" />
@@ -249,9 +252,11 @@ function About() {
               viewport={{ once: true }}
               className="order-2 lg:order-1"
             >
-              <img
-                src="https://www.shutterstock.com/image-photo/villach-austria-june-07-2025-260nw-2643015813.jpg"
+              <LazyImage
+                src="https://images.sssafetysolutions.pk/images/external/da202a775678-villach-austria-june-07-2025-260nw-26430.jpg"
                 alt="Our State-of-the-Art Warehouse"
+                width="800"
+                height="533"
                 className="rounded-2xl shadow-2xl w-full object-cover"
               />
             </motion.div>
@@ -270,9 +275,9 @@ function About() {
               </p>
 
               <div className="flex flex-wrap gap-8 justify-center lg:justify-start mt-10">
-                <img src="https://www.shutterstock.com/image-vector/collection-green-iso-9001-certification-260nw-2663004085.jpg" alt="ISO Certified" className="h-32 object-contain" />
-                <img src="https://www.shutterstock.com/image-vector/safety-certificate-label-logo-vector-260nw-2310668283.jpg" alt="Safety Certified" className="h-32 object-contain" />
-                <img src="https://www.shutterstock.com/image-vector/ce-mark-industrial-certificate-line-260nw-2667271493.jpg" alt="CE Marked" className="h-32 object-contain" />
+                <img src="https://images.sssafetysolutions.pk/images/external/4f069153edfd-collection-green-iso-9001-certification-.jpg" alt="ISO Certified" loading="lazy" decoding="async" className="h-32 object-contain" />
+                <img src="https://images.sssafetysolutions.pk/images/external/0084301aac4f-safety-certificate-label-logo-vector-260.jpg" alt="Safety Certified" loading="lazy" decoding="async" className="h-32 object-contain" />
+                <img src="https://www.shutterstock.com/image-vector/ce-mark-industrial-certificate-line-260nw-2667271493.jpg" alt="CE Marked" loading="lazy" decoding="async" className="h-32 object-contain" />
               </div>
             </motion.div>
           </div>

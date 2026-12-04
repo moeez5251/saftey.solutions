@@ -30,7 +30,7 @@ export const productsData = {
         title: 'Heavy-Duty Taser Gun & Stun Gun with Laser Sight | Self Defence Gadget Pakistan',
         price: 4500,
         originalPrice: 5800,
-        image: '/images/products/infographics/heavy-duty-taser-gun-pakistan.jpg',
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/heavy-duty-taser-gun-pakistan.jpg',
         desc: 'The Heavy-Duty Taser Gun and Rechargeable Stun Gun is Pakistan’s leading personal self defence gadget, engineered for civilian security, VIP protection, security guards, and law enforcement. Equipped with ultra-high voltage deterrence, an integrated red laser targeting sight, and a blinding 300-lumen LED tactical flashlight. Features a dual-action safety switch to prevent accidental discharge and a durable aircraft-grade aluminum alloy body with an ergonomic anti-slip grip. Powered by a heavy-duty internal lithium-ion rechargeable battery with a direct AC wall charger. Provides non-lethal, incapacitating stopping power to instantly neutralize any threat at close range. Widely used for home security, night travel, women self defence, ATM guards, and tactical field security. Inquire today for the best taser price in Pakistan with 100% discreet, nationwide cash-on-delivery service across Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad, and all cities.',
         tagsLine: 'Tags: taser, taser price in pakistan, taser gun in pakistan, stun gun, stun gun pakistan, self defence gadgets, tactical gear pakistan, personal security device, rechargeable stun gun, army store, electric shocker pakistan',
         tags: ["taser", "taser price in pakistan", "taser gun in pakistan", "stun gun", "stun gun pakistan", "self defence gadgets", "tactical gear pakistan", "army store", "rechargeable stun gun", "personal security device", "non lethal self defence"],
@@ -43,7 +43,7 @@ export const productsData = {
         title: 'Police Grade Tactical Stun Gun with LED Flashlight | High Voltage Self Defence Device',
         price: 3800,
         originalPrice: 4800,
-        image: '/images/products/infographics/police-grade-tactical-stun-gun.jpg',
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/police-grade-tactical-stun-gun.jpg',
         desc: 'The Police Grade Tactical Stun Gun is a compact, high-voltage self defence gadget designed for rapid deployment in high-risk situations. Emits a loud intimidating electrical arc that deters attackers from a distance, accompanied by a contact probe delivering a disabling electrical pulse. Built with a high-intensity tactical flashlight capable of disorienting attackers in low-light environments. Features a safety pin wrist lanyard that disables the stun function if snatched away, ensuring total operator safety. Compact form factor fits seamlessly into pockets, handbags, tactical pouches, and vehicle glove compartments. Certified to international safety and non-lethal electrical standards. The most reliable stun gun in Pakistan for personal protection, night-shift employees, university students, and security personnel. Available at the most competitive taser and stun gun price in Pakistan with 1-year product warranty and replacement guarantee.',
         tagsLine: 'Tags: stun gun, stun gun pakistan, self defence gadgets, taser, taser gun in pakistan, taser price in pakistan, tactical gear, army store near me, personal safety tool, rechargeable electric baton',
         tags: ["stun gun", "stun gun pakistan", "self defence gadgets", "taser", "taser gun in pakistan", "taser price in pakistan", "tactical gear", "army store near me", "personal safety tool"],
@@ -56,7 +56,7 @@ export const productsData = {
         title: 'Military Tactical Gear Vest & Molle Body Armor | Army Store Pakistan',
         price: 8500,
         originalPrice: 11000,
-        image: '/images/products/infographics/military-tactical-gear-vest.jpg',
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/military-tactical-gear-vest.jpg',
         desc: 'The Military Grade Tactical Gear Vest is a rugged, modular load-bearing body armor carrier designed for special forces, tactical operations, security contractors, and law enforcement. Constructed with ultra-durable 1000D Cordura nylon with water-resistant and tear-proof properties. Features full 360-degree laser-cut MOLLE webbing for attaching magazine pouches, medical IFAK kits, tactical holsters, and communication radios. Includes front and back pockets compatible with 10x12 inch Level III and Level IV ballistic armor plates. Fully adjustable padded shoulder straps and breathable mesh cummerbund ensure all-day comfort during extended tactical missions. Quick-release pull tabs allow instant single-handed removal in emergencies. S.S Safety Solutions is your premier online army store in Pakistan, supplying certified tactical gear pk to security forces, private contractors, and outdoor tactical professionals nationwide.',
         tagsLine: 'Tags: tactical gear, tactical gear pakistan, tactical gear pk, army store, army store near me, military store pakistan, tactical vest, molle body armor, ballistic plate carrier, law enforcement gear',
         tags: ["tactical gear", "tactical gear pakistan", "tactical gear pk", "army store", "army store near me", "military store pakistan", "tactical vest", "molle body armor", "ballistic plate carrier"],
@@ -69,7 +69,7 @@ export const productsData = {
         title: 'Tactical Folding Pocket Knife & Survival Multi-Tool | Pakistan Knife Collection',
         price: 1850,
         originalPrice: 2400,
-        image: '/images/products/infographics/tactical-folding-pocket-knife.jpg',
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/tactical-folding-pocket-knife.jpg',
         desc: 'The Tactical Folding Pocket Knife is a versatile, razor-sharp EDC (Everyday Carry) knife engineered for outdoor survival, camping, tactical rescue, and personal emergency utility. Precision-crafted from heat-treated 8Cr13MoV stainless steel with a black titanium anti-corrosion coating that maintains razor sharpness through rigorous use. Features an assisted opening flipper mechanism for lightning-fast one-handed deployment, a rock-solid liner lock for zero blade play, and an integrated emergency glass breaker and seatbelt cutter. Heavy-duty textured G10 handle scales provide an uncompromising grip in wet or tactical conditions. Includes a deep-carry stainless steel pocket clip for discreet everyday carry. Searching for the best knife price in Pakistan? S.S Safety Solutions offers authentic pocket knives and pakistan knife collections with fast delivery across Lahore, Karachi, Islamabad, and nationwide.',
         tagsLine: 'Tags: pocket knife, knife price in pakistan, pakistan knife, tactical gear, self defence gadgets, folding knife pakistan, tactical pocket knife, edc survival knife, army store',
         tags: ["pocket knife", "knife price in pakistan", "pakistan knife", "tactical gear", "self defence gadgets", "folding knife pakistan", "tactical pocket knife", "edc survival knife", "army store"],
@@ -82,7 +82,7 @@ export const productsData = {
         title: 'Biometric Attendance System & Fingerprint Time Machine | Punjab Portal Login Ready',
         price: 18500,
         originalPrice: 22000,
-        image: '/images/products/infographics/biometric-attendance-system-punjab.jpg',
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/biometric-attendance-system-punjab.jpg',
         desc: 'The Enterprise Biometric Attendance System is Pakistan’s top-rated employee time and attendance verification machine, engineered for corporate offices, factories, educational institutions, hospitals, and government departments. Fully compatible with institutional attendance software and compliant with biometric attendance system Punjab login portal standards. Features a high-speed optical fingerprint sensor (<0.5 second verification), RFID card reader, and numeric PIN authentication with capacity for up to 3,000 fingerprint templates and 100,000 transaction logs. Built-in TCP/IP LAN, USB host, and optional Wi-Fi enable seamless automated data synchronization with centralized HR and payroll software. Generates comprehensive Excel and PDF attendance reports including overtime, tardiness, and leave tracking. Includes built-in battery backup for uninterrupted operation during load shedding. S.S Safety Solutions provides professional installation, software training, and nationwide technical support across Punjab, Sindh, and Islamabad.',
         tagsLine: 'Tags: biometric attendance, biometric attendance system, biometric attendance system login, biometric attendance system punjab login, biometric attendance machine pakistan, fingerprint attendance system, time attendance machine price, office attendance machine',
         tags: ["biometric attendance", "biometric attendance system", "biometric attendance system login", "biometric attendance system punjab login", "biometric machine pakistan", "fingerprint attendance machine", "time attendance software", "punjab attendance portal"],
@@ -95,7 +95,7 @@ export const productsData = {
         title: 'Alcohol Detector', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/alcohol-detector.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/alcohol-detector.jpg', 
         desc: 'The Portable Alcohol Breath Tester is a professional-grade, handheld device designed for instant and accurate blood alcohol content (BAC) measurement. Built with advanced semiconductor or fuel-cell sensor technology, it delivers results in seconds with ±0.001% accuracy. Ideal for law enforcement, corporate safety programs, personal use, bars, schools, and transportation companies. Features a large backlit LCD display, audible alarm at 0.05% BAC, one-touch operation, and compact design that fits in any pocket. Includes 5 mouthpieces, carrying case, and USB rechargeable battery lasting up to 300 tests. Meets international calibration standards and is used by police departments worldwide. Perfect for preventing drunk driving, ensuring workplace safety, and promoting responsible alcohol consumption. Lightweight (only 120g), durable ABS body, and easy-to-read digital results make it the most reliable choice for security professionals and individuals alike. Regular calibration recommended every 6 months for continuous accuracy. This device is NIOSH and CE certified, ensuring top-tier performance in any environment. It also supports data logging for compliance reporting and comes with a 1-year manufacturer warranty.', 
         tagsLine: 'Tags: Alcohol Detector, Breathalyzer, Portable Breath Tester, BAC Tester, Law Enforcement Equipment, Road Safety Device, Police Breath Analyzer, Digital Alcohol Tester, Handheld Breathalyzer, Personal Safety Tool, Corporate Safety Equipment, Bar Security Device, School Safety Product, Transportation Safety, Alcohol Testing Machine, Semiconductor Sensor, Fuel Cell Sensor, Backlit LCD Display, Audible Alarm, USB Rechargeable, Compact Design, High Accuracy Tester, Breath Test Device, Drunk Driving Prevention, Workplace Safety Tool, CE Certified, NIOSH Approved, Easy to Use, Pocket Size, 300 Tests Battery, Mouthpiece Included, Professional Grade, Security Gear, Detection Device, Sobriety Tester, Alcohol Sensor, Public Safety Equipment, Enforcement Tool, Instant Results, Data Logging, 1 Year Warranty',
         tags: ["Alcohol Detector", "Breathalyzer", "Portable Breath Tester", "BAC Tester", "Law Enforcement Equipment", "Road Safety Device", "Police Breath Analyzer", "Digital Alcohol Tester", "Handheld Breathalyzer", "Personal Safety Tool", "Corporate Safety Equipment", "Bar Security Device", "School Safety Product", "Transportation Safety", "Alcohol Testing Machine", "Semiconductor Sensor", "Fuel Cell Sensor", "Backlit LCD Display", "Audible Alarm", "USB Rechargeable", "Compact Design", "High Accuracy Tester", "Breath Test Device", "Drunk Driving Prevention", "Workplace Safety Tool", "CE Certified", "NIOSH Approved", "Easy to Use", "Pocket Size", "300 Tests Battery"],
@@ -108,7 +108,7 @@ export const productsData = {
         title: 'Automatic Barrier', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/automatic-barrier.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/automatic-barrier.jpg', 
         desc: 'The Automatic Barrier (Boom Barrier Gate) is a heavy-duty, high-speed security system engineered for complete vehicle access control in residential societies, commercial complexes, industrial sites, toll plazas, parking lots, and government facilities. Powered by a powerful 24V DC motor with 100% duty cycle, it opens/closes in just 1–3 seconds with smooth, quiet operation. Features robust 304-grade stainless steel construction, IP55 weatherproof rating, built-in LED lights for night visibility, anti-crush safety sensors, and compatibility with RFID, ANPR, loop detectors, and remote controls. Supports up to 6-meter boom arm with reflective stickers and crash-resistant design. Integrated control board allows multiple access modes (card, fingerprint, plate recognition, mobile app). Built-in battery backup ensures operation during power failures. This is the ultimate solution for traffic management, perimeter security, and vehicle flow control. CE, ISO, and ROHS certified. Extremely low maintenance with millions of cycles lifespan. Perfect for high-traffic areas requiring reliable 24/7 performance. Includes manual release for emergencies and optional solar power kit.', 
         tagsLine: 'Tags: Automatic Barrier, Boom Barrier Gate, Parking Barrier, Vehicle Access Control, Toll Barrier, Road Barrier System, Automatic Boom Gate, Security Barrier, Car Parking System, RFID Barrier, ANPR Compatible, Stainless Steel Barrier, IP55 Weatherproof, Anti-Crush Safety, LED Indicator, Remote Control Gate, Industrial Barrier, Residential Society Gate, Commercial Complex Security, Toll Plaza Equipment, Crash Rated Barrier, Battery Backup Barrier, High Speed Barrier, Traffic Management System, Perimeter Security, Automatic Gate, Access Control System, Heavy Duty Barrier, 6 Meter Boom, CE Certified, ISO Certified, ROHS Certified, Solar Ready, Manual Release',
         tags: ["Automatic Barrier", "Boom Barrier Gate", "Parking Barrier", "Vehicle Access Control", "Toll Barrier", "Road Barrier System", "Automatic Boom Gate", "Security Barrier", "Car Parking System", "RFID Barrier", "ANPR Compatible", "Stainless Steel Barrier", "IP55 Weatherproof", "Anti-Crush Safety", "LED Indicator", "Remote Control Gate", "Industrial Barrier", "Residential Society Gate", "Commercial Complex Security", "Toll Plaza Equipment", "Crash Rated Barrier", "Battery Backup Barrier", "High Speed Barrier", "Traffic Management System", "Perimeter Security", "Automatic Gate", "Access Control System", "Heavy Duty Barrier", "6 Meter Boom", "CE Certified"],
@@ -121,7 +121,7 @@ export const productsData = {
         title: 'Biometric System', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: 'https://cdn.prod.website-files.com/61845f7929f5aa517ebab941/6333bf2f22cf4830e5672c89_Single-factor%20and%20multi-factor%20authentication%20biometric%20access%20control%20systems.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/external/f27adf4e35f8-6333bf2f22cf4830e5672c89-single-factor-2.jpg', 
         desc: 'The Fingerprint Biometric Access System is a cutting-edge security solution that uses advanced optical or capacitive fingerprint sensors for fast and accurate user authentication. Ideal for offices, factories, schools, hospitals, banks, and high-security zones. Supports up to 10,000 users, 100,000 logs, and multiple verification modes (fingerprint + PIN + card). Features 1-second recognition time, false acceptance rate <0.0001%, tamper-proof design, and TCP/IP + USB connectivity. Built-in door lock relay, Wiegand interface for integration with existing access control panels, and cloud-based software for real-time monitoring. Anti-passback, anti-duress, and time-attendance reporting included. Rugged ABS housing with IP65 rating makes it suitable for indoor/outdoor use. Complete kit includes reader, power supply, and installation accessories. Fully GDPR compliant with encrypted fingerprint templates. This system eliminates key/cards theft and provides complete audit trail for compliance.', 
         tagsLine: 'Tags: Biometric System, Fingerprint Access Control, Biometric Door Lock, Fingerprint Reader, Office Security System, Factory Attendance Machine, School Biometric, Hospital Access Control, Bank Security, Multi-Factor Authentication, TCP/IP Biometric, USB Biometric, 10000 Users Capacity, Time Attendance System, Cloud Based Software, Anti-Passback, Wiegand Interface, IP65 Weatherproof, Tamper Proof, Door Lock Relay, High Security, GDPR Compliant, Encrypted Templates, 1 Second Recognition, False Acceptance Rate, Access Control Panel, Real Time Monitoring, Audit Trail, Complete Kit',
         tags: ["Biometric System", "Fingerprint Access Control", "Biometric Door Lock", "Fingerprint Reader", "Office Security System", "Factory Attendance Machine", "School Biometric", "Hospital Access Control", "Bank Security", "Multi-Factor Authentication", "TCP/IP Biometric", "USB Biometric", "10000 Users Capacity", "Time Attendance System", "Cloud Based Software", "Anti-Passback", "Wiegand Interface", "IP65 Weatherproof", "Tamper Proof", "Door Lock Relay", "High Security", "GDPR Compliant", "Encrypted Templates", "1 Second Recognition", "False Acceptance Rate"],
@@ -134,7 +134,7 @@ export const productsData = {
         title: 'Bomb Blanket', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/bomb-blanket.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/bomb-blanket.jpg', 
         desc: 'The Explosion Suppression Bomb Blanket is a life-saving ballistic protection device designed to contain and suppress blast fragments from small explosive devices (up to 2 kg TNT equivalent). Used by bomb disposal units, airports, police, military, VIP security, and event organizers. Made with multiple layers of aramid fiber (Kevlar equivalent) and flame-retardant materials. Lightweight (only 12 kg) yet extremely strong, with reinforced handles for quick deployment. Covers 1.5m x 1.5m area with Velcro straps and tie-down loops. Tested to NIJ and STANAG standards. Can be folded into a compact carry bag. Reusable after inspection. Essential tool for suspicious package handling, mailrooms, and public venues. Provides immediate containment of shrapnel and reduces blast pressure. Comes with training manual and 5-year warranty.', 
         tagsLine: 'Tags: Bomb Blanket, Explosion Suppression, Blast Protection, Ballistic Blanket, Bomb Disposal Tool, Police Equipment, Military Safety, Airport Security, Suspicious Package, Shrapnel Containment, Aramid Fiber, Kevlar Blanket, NIJ Certified, STANAG Standard, Lightweight Bomb Blanket, Flame Retardant, VIP Protection, Event Security, Public Venue Safety, Reusable Blanket, Quick Deployment, 2kg TNT Protection, Carry Bag Included, 5 Year Warranty',
         tags: ["Bomb Blanket", "Explosion Suppression", "Blast Protection", "Ballistic Blanket", "Bomb Disposal Tool", "Police Equipment", "Military Safety", "Airport Security", "Suspicious Package", "Shrapnel Containment", "Aramid Fiber", "Kevlar Blanket", "NIJ Certified", "STANAG Standard", "Lightweight Bomb Blanket", "Flame Retardant", "VIP Protection", "Event Security", "Public Venue Safety", "Reusable Blanket", "Quick Deployment", "2kg TNT Protection"],
@@ -147,7 +147,7 @@ export const productsData = {
         title: 'Bullet Proof Jacket', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/bullet-proof-jacket.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/bullet-proof-jacket.jpg', 
         desc: 'The Ballistic Protection Jacket is a Level IIIA body armor vest engineered to stop 9mm, .357 Magnum, and .44 Magnum rounds at point-blank range. Ideal for police, security guards, VIP protection, journalists in conflict zones, and private security contractors. Constructed with ultra-lightweight UHMWPE panels (only 2.8 kg) and breathable mesh lining for all-day comfort. Features MOLLE webbing for attaching pouches, adjustable side straps, and front/back trauma plates pockets. NIJ 0101.06 certified, water-resistant outer shell, and 5-year ballistic warranty. Available in black, tan, and camouflage. Quick-don design with emergency rip cord. This jacket provides maximum mobility while delivering life-saving protection. Includes soft armor panels and optional hard plates for Level IV upgrade.', 
         tagsLine: 'Tags: Bullet Proof Jacket, Ballistic Vest, Body Armor, Level IIIA Armor, Police Protection, Security Guard Vest, VIP Body Armor, UHMWPE Panels, NIJ Certified, Lightweight Armor, MOLLE Webbing, Trauma Plate Pocket, Breathable Lining, Adjustable Straps, Water Resistant, 5 Year Warranty, Quick Don Design, Emergency Rip Cord, Conflict Zone Gear, Private Security, Hard Plate Upgrade',
         tags: ["Bullet Proof Jacket", "Ballistic Vest", "Body Armor", "Level IIIA Armor", "Police Protection", "Security Guard Vest", "VIP Body Armor", "UHMWPE Panels", "NIJ Certified", "Lightweight Armor", "MOLLE Webbing", "Trauma Plate Pocket", "Breathable Lining", "Adjustable Straps", "Water Resistant", "5 Year Warranty", "Quick Don Design", "Emergency Rip Cord"],
@@ -160,7 +160,7 @@ export const productsData = {
         title: 'Bulletproof Case', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/bulletproof-case.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/bulletproof-case.jpg', 
         desc: 'The Bulletproof Briefcase is a discreet Level IIIA ballistic briefcase that stops multiple 9mm and .44 Magnum rounds while looking like a normal executive case. Perfect for diplomats, executives, lawyers, and high-net-worth individuals. Features a hidden ballistic panel covering the entire front and back, reinforced corners, combination lock, and padded laptop compartment. Weighs only 4.5 kg with full ballistic protection. Includes shoulder strap and multiple internal pockets. NIJ certified ballistic insert is removable for easy cleaning. Available in black leather or carbon fiber finish. Ideal for carrying sensitive documents, cash, or valuables safely in high-risk areas. 5-year warranty on ballistic integrity.', 
         tagsLine: 'Tags: Bulletproof Case, Ballistic Briefcase, Executive Protection, Level IIIA Case, Diplomat Security, VIP Briefcase, Hidden Ballistic Panel, Combination Lock, Laptop Compartment, Lightweight Briefcase, NIJ Certified, Removable Insert, Leather Finish, Carbon Fiber, Shoulder Strap, High Risk Travel, Document Protection, Cash Transport, 5 Year Warranty',
         tags: ["Bulletproof Case", "Ballistic Briefcase", "Executive Protection", "Level IIIA Case", "Diplomat Security", "VIP Briefcase", "Hidden Ballistic Panel", "Combination Lock", "Laptop Compartment", "Lightweight Briefcase", "NIJ Certified", "Removable Insert", "Leather Finish", "Carbon Fiber"],
@@ -173,7 +173,7 @@ export const productsData = {
         title: 'Explosive detector', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/explosive-detector.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/explosive-detector.jpg', 
         desc: 'The Handheld Explosive Detector is a portable, highly sensitive device that detects trace amounts of explosives (TNT, RDX, PETN, C4, etc.) in seconds using IMS (Ion Mobility Spectrometry) technology. Used by airports, border security, military, police, and event security teams. Weighs only 2.5 kg with 8-hour battery life. Features color touchscreen, data logging, GPS, and wireless connectivity. False alarm rate <1%. Includes sampling swabs and calibration kit. Rugged MIL-STD-810G construction. Detects both explosives and narcotics in one unit. Ideal for vehicle checkpoints, luggage screening, and mailroom security. CE and ISO certified with full training support.', 
         tagsLine: 'Tags: Explosive Detector, Trace Detector, Handheld Explosive, IMS Technology, Airport Security, Border Patrol, Military Equipment, Police Tool, Event Security, TNT Detector, RDX Detector, C4 Detector, Data Logging, GPS Enabled, Wireless Connectivity, 8 Hour Battery, MIL-STD-810G, False Alarm Rate, Sampling Swabs, CE Certified, Narcotics Detection',
         tags: ["Explosive Detector", "Trace Detector", "Handheld Explosive", "IMS Technology", "Airport Security", "Border Patrol", "Military Equipment", "Police Tool", "Event Security", "TNT Detector", "RDX Detector", "C4 Detector", "Data Logging", "GPS Enabled", "Wireless Connectivity", "8 Hour Battery", "MIL-STD-810G"],
@@ -186,7 +186,7 @@ export const productsData = {
         title: 'Fiber Cabin', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/fiber-cabin.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/fiber-cabin.jpg', 
         desc: 'The Security Fiber Cabin is a modular, portable, bullet-resistant guard booth made from high-strength fiberglass and steel-reinforced panels. Ideal for checkpoints, toll plazas, factories, housing societies, and temporary security posts. Features Level IIIA ballistic protection, insulated walls for all-weather comfort, large bulletproof glass windows, AC-ready wiring, and lockable steel door. Size: 1.5m x 1.5m x 2.2m with custom options available. Includes ventilation, lighting, and desk. Easy to transport and install in hours. Fire-retardant and UV-resistant. Multiple cabins can be joined together. Used by police, military, and private security worldwide. 10-year structural warranty.', 
         tagsLine: 'Tags: Fiber Cabin, Security Booth, Guard Cabin, Portable Cabin, Bullet Resistant Booth, Checkpoint Cabin, Toll Plaza Booth, Factory Security, Modular Cabin, Fiberglass Cabin, Ballistic Cabin, Insulated Walls, Bulletproof Glass, AC Ready, Steel Door, Temporary Post, Police Booth, Military Cabin, 10 Year Warranty, UV Resistant',
         tags: ["Fiber Cabin", "Security Booth", "Guard Cabin", "Portable Cabin", "Bullet Resistant Booth", "Checkpoint Cabin", "Toll Plaza Booth", "Factory Security", "Modular Cabin", "Fiberglass Cabin", "Ballistic Cabin", "Insulated Walls", "Bulletproof Glass", "AC Ready", "Steel Door", "Temporary Post"],
@@ -199,7 +199,7 @@ export const productsData = {
         title: 'HUMADITY METER', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: 'https://m.media-amazon.com/images/I/7153Agb-juL._AC_UF894,1000_QL80_.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/external/5c9c97e60833-7153agb-jul-ac-uf894-1000-ql80.jpg', 
         desc: 'The Digital Humidity Meter is a professional thermo-hygrometer that accurately measures temperature and relative humidity with ±2% RH and ±0.5°C precision. Essential for warehouses, data centers, museums, greenhouses, laboratories, and HVAC monitoring. Large LCD display with min/max memory, dew point calculation, and alarm function. Battery powered with auto shut-off. Wall-mountable or tabletop use. Includes calibration certificate. Compact and lightweight design. Perfect for maintaining optimal environmental conditions to prevent mold, corrosion, and equipment damage. Data logging version also available.', 
         tagsLine: 'Tags: Humidity Meter, Thermo Hygrometer, Digital Humidity, Temperature Meter, Warehouse Monitoring, Data Center Sensor, Museum Environment, Greenhouse Meter, Laboratory Tool, HVAC Monitoring, Dew Point Calculator, Min Max Memory, Alarm Function, Calibration Certificate, Wall Mountable, Battery Powered, Mold Prevention, Corrosion Control',
         tags: ["Humidity Meter", "Thermo Hygrometer", "Digital Humidity", "Temperature Meter", "Warehouse Monitoring", "Data Center Sensor", "Museum Environment", "Greenhouse Meter", "Laboratory Tool", "HVAC Monitoring", "Dew Point Calculator", "Min Max Memory", "Alarm Function"],
@@ -212,7 +212,7 @@ export const productsData = {
         title: 'Laser detector', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/laser-detector.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/laser-detector.jpg', 
         desc: 'The Laser Security System is a high-precision invisible laser beam perimeter protection device that detects intrusions instantly. Ideal for homes, warehouses, farms, and industrial perimeters. Uses 4-8 beams with 100-300 meter range. Features alarm output, weatherproof housing, and easy alignment. Compatible with any existing alarm panel. False alarm free with dual-beam technology. Solar-powered option available. Quick installation with no wiring between transmitter and receiver. Perfect for protecting large open areas cost-effectively.', 
         tagsLine: 'Tags: Laser Detector, Laser Security System, Perimeter Protection, Invisible Beam, Intrusion Detection, Home Security, Warehouse Alarm, Farm Security, Industrial Perimeter, 300 Meter Range, Dual Beam, Weatherproof, Solar Powered, Alarm Output, Easy Alignment',
         tags: ["Laser Detector", "Laser Security System", "Perimeter Protection", "Invisible Beam", "Intrusion Detection", "Home Security", "Warehouse Alarm", "Farm Security", "Industrial Perimeter", "300 Meter Range", "Dual Beam", "Weatherproof"],
@@ -225,7 +225,7 @@ export const productsData = {
         title: 'Lux meters', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: 'https://sensing.konicaminolta.us/wp-content/uploads/measuring-light-intensity-using-a-lux-meter-99977xj82w.png', 
+        image: 'https://images.sssafetysolutions.pk/images/products/found/lux-meters.png', 
         desc: 'The Digital Lux Meter is a professional light intensity measurement instrument used in photography, film production, warehouses, offices, schools, and greenhouses. Measures 0-200,000 Lux with high accuracy. Features data hold, max/min, and auto ranging. Large LCD with backlight. Includes calibration certificate and carrying case. Essential for maintaining proper lighting levels for safety, productivity, and plant growth. USB data logging version available for long-term monitoring.', 
         tagsLine: 'Tags: Lux Meter, Light Intensity Meter, Digital Lux, Photography Tool, Film Production, Warehouse Lighting, Office Lighting, School Safety, Greenhouse Meter, Data Hold, Max Min Function, Auto Ranging, Backlit LCD, Calibration Certificate',
         tags: ["Lux Meter", "Light Intensity Meter", "Digital Lux", "Photography Tool", "Film Production", "Warehouse Lighting", "Office Lighting", "School Safety", "Greenhouse Meter", "Data Hold", "Max Min Function"],
@@ -238,7 +238,7 @@ export const productsData = {
         title: 'Metal Detector', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/metal-detector.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/metal-detector.jpg', 
         desc: 'The Handheld & Walk-Through Metal Detector is a dual-purpose security screening device used at airports, malls, schools, events, and courthouses. Detects ferrous and non-ferrous metals with adjustable sensitivity. Features audio-visual alarms, vibration mode, and rechargeable battery. Lightweight and ergonomic design. Walk-through version includes 6-zone detection and traffic lights. Both models are CE certified and used by thousands of security agencies worldwide. Easy to operate with one-button calibration.', 
         tagsLine: 'Tags: Metal Detector, Handheld Metal, Walk Through Gate, Security Screening, Airport Security, Mall Security, School Safety, Event Security, Adjustable Sensitivity, Audio Visual Alarm, Rechargeable Battery, 6 Zone Detection, CE Certified, Ferrous Non Ferrous',
         tags: ["Metal Detector", "Handheld Metal", "Walk Through Gate", "Security Screening", "Airport Security", "Mall Security", "School Safety", "Event Security", "Adjustable Sensitivity", "Audio Visual Alarm", "Rechargeable Battery", "6 Zone Detection"],
@@ -251,7 +251,7 @@ export const productsData = {
         title: 'MULTI GAS DETECTOR', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/multi-gas-detector.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/multi-gas-detector.jpg', 
         desc: 'The Multi-Gas Detector simultaneously monitors O2, LEL, CO, and H2S with high-precision sensors. Designed for confined spaces, oil & gas, mining, firefighting, and industrial safety. Features pump option, data logging, bright alarm lights, and 24-hour battery. Rugged IP67 housing. Includes calibration kit and carrying case. Bluetooth connectivity for real-time monitoring via mobile app. Meets OSHA and ATEX standards. Essential life-saving device for hazardous environments.', 
         tagsLine: 'Tags: Multi Gas Detector, 4 Gas Monitor, Confined Space, Oil Gas Safety, Mining Detector, Firefighting Tool, Industrial Safety, O2 LEL CO H2S, Data Logging, Pump Option, IP67 Housing, ATEX Certified, OSHA Compliant, Bluetooth App, Calibration Kit',
         tags: ["Multi Gas Detector", "4 Gas Monitor", "Confined Space", "Oil Gas Safety", "Mining Detector", "Firefighting Tool", "Industrial Safety", "O2 LEL CO H2S", "Data Logging", "Pump Option", "IP67 Housing", "ATEX Certified"],
@@ -264,7 +264,7 @@ export const productsData = {
         title: 'Natural Gas Detector', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/natural-gas-detector.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/natural-gas-detector.jpg', 
         desc: 'The Natural Gas Leak Detector is a highly sensitive device that detects methane, propane, and LPG leaks instantly with audible and visual alarms. Ideal for homes, kitchens, RV, boats, and commercial kitchens. Compact plug-in or battery model with 5-year sensor life. Adjustable sensitivity and test button. Meets UL and CE safety standards. Prevents explosions and carbon monoxide poisoning. Simple installation and low maintenance.', 
         tagsLine: 'Tags: Natural Gas Detector, Gas Leak Detector, Methane Detector, Propane Alarm, LPG Detector, Home Safety, Kitchen Safety, RV Gas Alarm, Boat Safety, Commercial Kitchen, Audible Visual Alarm, 5 Year Sensor, UL Certified, CE Certified',
         tags: ["Natural Gas Detector", "Gas Leak Detector", "Methane Detector", "Propane Alarm", "LPG Detector", "Home Safety", "Kitchen Safety", "RV Gas Alarm", "Boat Safety"],
@@ -277,7 +277,7 @@ export const productsData = {
         title: 'Navigation ', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/navigation.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/navigation.jpg', 
         desc: 'The Security Navigation GPS Device is a rugged 7-inch touchscreen system designed for vehicles, trucks, and security patrols. Features real-time tracking, voice guidance, offline maps, and anti-theft alerts. Supports fleet management software with live location sharing. 16GB storage, 256MB RAM, and 3000mAh battery backup. Ideal for security companies, delivery fleets, and emergency vehicles. Waterproof and shockproof design.', 
         tagsLine: 'Tags: Navigation GPS, Car GPS, Truck Navigation, Security GPS, Fleet Tracking, Real Time Tracking, Offline Maps, Voice Guidance, Anti Theft Alert, 7 Inch Touchscreen, Fleet Management, Waterproof GPS, Shockproof Device',
         tags: ["Navigation GPS", "Car GPS", "Truck Navigation", "Security GPS", "Fleet Tracking", "Real Time Tracking", "Offline Maps", "Voice Guidance"],
@@ -290,7 +290,7 @@ export const productsData = {
         title: 'Security Detector', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/security-detector.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/security-detector.jpg', 
         desc: 'The General Security Detector is a versatile handheld or walk-through screening device used for weapons, metals, and contraband detection at airports, stadiums, and public venues. High sensitivity with low false alarms. Easy operation and maintenance. CE certified and widely trusted by security professionals.', 
         tagsLine: 'Tags: Security Detector, General Security, Handheld Detector, Walk Through, Airport Screening, Stadium Security, Public Venue, Weapons Detection, Low False Alarm, CE Certified',
         tags: ["Security Detector", "General Security", "Handheld Detector", "Walk Through", "Airport Screening", "Stadium Security"],
@@ -303,7 +303,7 @@ export const productsData = {
         title: 'Security Metal Detector', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/security-metal-detector.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/security-metal-detector.jpg', 
         desc: 'The Advanced Security Metal Detector offers 33-zone detection with pinpoint accuracy for high-security locations. Features 7-inch color display, remote control, and network connectivity. Perfect for prisons, courthouses, and VIP events. Meets international aviation standards.', 
         tagsLine: 'Tags: Security Metal Detector, Advanced Metal, 33 Zone Detection, Pinpoint Accuracy, Prison Security, Courthouse Gate, VIP Event, 7 Inch Display, Network Connectivity, Aviation Standard',
         tags: ["Security Metal Detector", "Advanced Metal", "33 Zone Detection", "Pinpoint Accuracy", "Prison Security", "Courthouse Gate"],
@@ -316,7 +316,7 @@ export const productsData = {
         title: 'Sound / Noise Level Meter', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/sound-noise-level-meter.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/sound-noise-level-meter.jpg', 
         desc: 'The Noise Level Meter measures sound from 30-130 dB with A/C weighting and fast/slow response. Used in factories, offices, schools, and construction sites for OSHA compliance. Data logging, USB output, and tripod mount included. Backlit LCD and auto power off.', 
         tagsLine: 'Tags: Noise Level Meter, Sound Meter, Decibel Meter, OSHA Compliance, Factory Monitoring, Office Noise, School Safety, Construction Tool, Data Logging, USB Output',
         tags: ["Noise Level Meter", "Sound Meter", "Decibel Meter", "OSHA Compliance", "Factory Monitoring", "Office Noise"],
@@ -329,7 +329,7 @@ export const productsData = {
         title: 'Tri pode turnstile', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/tri-pode-turnstile.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/tri-pode-turnstile.jpg', 
         desc: 'The Tripod Turnstile Gate provides reliable pedestrian access control with anti-tailgating technology. Ideal for offices, stadiums, and metro stations. Stainless steel construction, 30 persons/min flow rate, and integration with any access control system. Drop-arm function for emergencies.', 
         tagsLine: 'Tags: Tripod Turnstile, Turnstile Gate, Pedestrian Control, Anti Tailgating, Office Entry, Stadium Gate, Metro Station, Stainless Steel, 30 Persons Min, Drop Arm',
         tags: ["Tripod Turnstile", "Turnstile Gate", "Pedestrian Control", "Anti Tailgating", "Office Entry", "Stadium Gate"],
@@ -342,7 +342,7 @@ export const productsData = {
         title: 'Tripod', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: 'https://m.media-amazon.com/images/I/6118NXwBZ4L._AC_UF894,1000_QL80_.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/external/8534cd8ecb3e-6118nxwbz4l-ac-uf894-1000-ql80.jpg', 
         desc: 'The Security Tripod is a heavy-duty aluminum stand for mounting cameras, lights, or detectors. Adjustable height up to 2 meters, quick-release locks, and carrying bag. Stable on uneven surfaces with rubber feet. Ideal for temporary security setups and events.', 
         tagsLine: 'Tags: Security Tripod, Camera Stand, Aluminum Tripod, Adjustable Height, Event Equipment, Temporary Setup, Rubber Feet, Carrying Bag',
         tags: ["Security Tripod", "Camera Stand", "Aluminum Tripod", "Adjustable Height", "Event Equipment"],
@@ -355,7 +355,7 @@ export const productsData = {
         title: 'Tyre Killers', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/tyre-killers.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/tyre-killers.jpg', 
         desc: 'The Tyre Killer Barrier is a spike-based vehicle stopping system for high-security entrances. Hydraulic or manual operation, 3-6 meter length, and crash-rated design. Stops vehicles instantly while allowing authorized passage. IP67 rated and remote controllable.', 
         tagsLine: 'Tags: Tyre Killers, Spike Barrier, Vehicle Stopper, Hydraulic Tyre Killer, High Security Gate, Crash Rated, Remote Control, IP67 Rated',
         tags: ["Tyre Killers", "Spike Barrier", "Vehicle Stopper", "Hydraulic Tyre Killer", "High Security Gate"],
@@ -368,7 +368,7 @@ export const productsData = {
         title: 'Under Vehicle Inspection', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/under-vehicle-inspection.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/under-vehicle-inspection.jpg', 
         desc: 'The Under Vehicle Inspection System (UVIS) uses high-resolution cameras and mirrors to scan the underside of vehicles for hidden threats. Fixed or portable models with LED lighting and recording. Essential for embassies, military bases, and VIP entrances. Real-time video and image storage.', 
         tagsLine: 'Tags: Under Vehicle Inspection, UVIS, Vehicle Search, Hidden Threat, Camera System, Embassy Security, Military Base, VIP Entrance, Real Time Video',
         tags: ["Under Vehicle Inspection", "UVIS", "Vehicle Search", "Hidden Threat", "Camera System"],
@@ -381,7 +381,7 @@ export const productsData = {
         title: 'Under Vehicle Security system', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/under-vehicle-security-system.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/under-vehicle-security-system.jpg', 
         desc: 'The Fixed Under Vehicle Surveillance Scanning System (UVSS) provides 360° high-definition imaging of vehicle undercarriage. AI-based threat detection, license plate recognition, and database integration. Used at borders, ports, and critical infrastructure. Rugged and weatherproof.', 
         tagsLine: 'Tags: Under Vehicle Security, UVSS, Fixed Scanner, 360 Degree Imaging, AI Threat Detection, License Plate, Border Security, Port Security, Critical Infrastructure',
         tags: ["Under Vehicle Security", "UVSS", "Fixed Scanner", "360 Degree Imaging", "AI Threat Detection"],
@@ -394,7 +394,7 @@ export const productsData = {
         title: 'Walk Through Gate', 
         price: 'Contact for Price', 
         originalPrice: null, 
-        image: '/images/products/infographics/walk-through-gate.jpg', 
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/walk-through-gate.jpg', 
         desc: 'The Walk Through Metal Detector Gate is a 6-zone advanced screening system with 100 levels of sensitivity. Detects weapons and small metal objects with pinpoint accuracy. Used in airports, schools, and public buildings. Easy setup with remote control and self-diagnostic function.', 
         tagsLine: 'Tags: Walk Through Gate, Metal Detector Gate, 6 Zone Gate, Airport Screening, School Security, Public Building, 100 Sensitivity Levels, Pinpoint Accuracy, Remote Control',
         tags: ["Walk Through Gate", "Metal Detector Gate", "6 Zone Gate", "Airport Screening", "School Security"],
@@ -409,7 +409,7 @@ export const productsData = {
     title: 'Replacement Carbon Monoxide (CO) Sensor', 
     price: 'Contact for Price', 
     originalPrice: null, 
-    image: 'https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/1280x1280/products/1778/1833/Gold-Replacement-Sensor-CO__06849.1712173850.jpg?c=1',
+    image: 'https://images.sssafetysolutions.pk/images/external/7c0f61e52fbd-gold-replacement-sensor-co-06849-1712173.jpg',
     desc: 'Replacement CO Sensor for BW series gas detectors (MicroClip, Max XT II, etc.). High-precision electrochemical sensor with 2-year life. Easy plug-and-play installation. Restores full functionality to your multi-gas monitor. Factory calibrated and ready to use. Essential spare for safety compliance.', 
     tagsLine: 'Tags: Replacement CO Sensor, Carbon Monoxide Sensor, BW Series Sensor, MicroClip Sensor, Max XT II, Electrochemical Sensor, Gas Detector Part, Safety Spare, Plug And Play',
     tags: ["Replacement CO Sensor", "Carbon Monoxide Sensor", "BW Series Sensor", "MicroClip Sensor", "Max XT II", "Electrochemical Sensor"],
@@ -422,7 +422,7 @@ export const productsData = {
     title: 'Replacement Hydrogen Sulfide (H2S) Sensor', 
     price: 'Contact for Price', 
     originalPrice: null, 
-    image: 'https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/w_1024,h_768,c_lpad/assets/1/26/BWSR-H-MC_Main_Image.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/b6a20b98e04e-bwsr-h-mc-main-image.jpg',
     desc: 'Replacement H2S Sensor compatible with all BW multi-gas detectors. Long-life electrochemical cell. Quick calibration and accurate detection of hydrogen sulfide. Critical spare part for confined space and industrial monitoring. Ships with calibration certificate.', 
     tagsLine: 'Tags: Replacement H2S Sensor, Hydrogen Sulfide Sensor, BW Gas Detector, Electrochemical Cell, Confined Space, Industrial Safety, Calibration Certificate',
     tags: ["Replacement H2S Sensor", "Hydrogen Sulfide Sensor", "BW Gas Detector", "Electrochemical Cell", "Confined Space"],
@@ -435,7 +435,7 @@ export const productsData = {
     title: 'Replacement Combustible (LEL) Sensor', 
     price: 'Contact for Price', 
     originalPrice: null, 
-    image: 'https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/w_1024,h_768,c_lpad/assets/1/26/BW_SR-W-MP75C_Image.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/b11db2623c29-bw-sr-w-mp75c-image.jpg',
     desc: 'Replacement LEL Combustible Gas Sensor for BW monitors. Catalytic bead technology with high stability. Detects a wide range of flammable gases. Direct replacement with no tools required. Extends life of your gas detector significantly.', 
     tagsLine: 'Tags: Replacement LEL Sensor, Combustible Sensor, BW Monitor, Catalytic Bead, Flammable Gas, Direct Replacement, Industrial Safety',
     tags: ["Replacement LEL Sensor", "Combustible Sensor", "BW Monitor", "Catalytic Bead", "Flammable Gas"],
@@ -448,7 +448,7 @@ export const productsData = {
     title: 'Replacement Oxygen (O2) Sensor', 
     price: 'Contact for Price', 
     originalPrice: null, 
-    image: 'https://m.media-amazon.com/images/I/41WUeEz4djL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/694bfff3b794-41wueez4djl-ac-uf894-1000-ql80.jpg',
     desc: 'Replacement O2 Sensor for BW GasAlert series. Galvanic cell technology with 2-year lifespan. Accurate oxygen level monitoring for confined spaces. Easy swap installation. Comes with fresh date code and calibration sticker.', 
     tagsLine: 'Tags: Replacement O2 Sensor, Oxygen Sensor, BW GasAlert, Galvanic Cell, Confined Space, 2 Year Life, Easy Swap',
     tags: ["Replacement O2 Sensor", "Oxygen Sensor", "BW GasAlert", "Galvanic Cell", "Confined Space"],
@@ -461,7 +461,7 @@ export const productsData = {
     title: 'BW Clip 2 Year Single Gas Detector', 
     price: 'Contact for Price', 
     originalPrice: null, 
-    image: 'https://www.instrumart.com/assets/BWClipRTmainimage-Square.jpg?width=660&height=495&scale=upscalecanvas&bgcolor=fff',
+    image: 'https://images.sssafetysolutions.pk/images/external/fe9ec716e226-bwcliprtmainimage-square.jpg',
     desc: 'Maintenance-free 2-year single gas detector for H2S, CO, O2 or SO2. No calibration or sensor replacement needed. Compact and lightweight with visual, vibrating, and audible alarms. Ideal for personal safety in oil & gas, utilities, and manufacturing. Ships ready to use.', 
     tagsLine: 'Tags: BW Clip 2 Year, Single Gas Detector, Maintenance Free, H2S CO O2 SO2, No Calibration, Personal Safety, Oil Gas, Utilities, Audible Alarm',
     tags: ["BW Clip 2 Year", "Single Gas Detector", "Maintenance Free", "H2S CO O2 SO2", "No Calibration"],
@@ -474,7 +474,7 @@ export const productsData = {
     title: 'BW Clip 3 Year Single Gas Detector', 
     price: 'Contact for Price', 
     originalPrice: null, 
-    image: 'https://www.instrumart.com/assets/BWClipRTmainimage-Square.jpg?width=660&height=495&scale=upscalecanvas&bgcolor=fff',
+    image: 'https://images.sssafetysolutions.pk/images/external/fe9ec716e226-bwcliprtmainimage-square.jpg',
     desc: 'Maintenance-free 3-year single gas detector for reliable monitoring. Longer battery life and extended warranty. Same trusted Honeywell quality with enhanced durability. Perfect for long-term deployment in fixed locations or personal use.', 
     tagsLine: 'Tags: BW Clip 3 Year, Single Gas Detector, 3 Year Life, Maintenance Free, Honeywell Quality, Long Term Monitoring',
     tags: ["BW Clip 3 Year", "Single Gas Detector", "3 Year Life", "Maintenance Free"],
@@ -487,7 +487,7 @@ export const productsData = {
     title: 'GasAlertMax XT II Multi Gas Detector', 
     price: 'Contact for Price', 
     originalPrice: null, 
-    image: 'https://cdn11.bigcommerce.com/s-e163lt99/images/stencil/1280x1280/products/12985/54596/MAX_XT__68053.1650563610.jpg?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/819b5b51d7c2-max-xt-68053-1650563610.jpg',
     desc: '4-gas detector with integrated sampling pump for confined space entry. Monitors O2, LEL, CO, H2S with smart sensor technology. One-button operation, data logging, and IntelliFlash status indicator. Rugged design for tough environments.', 
     tagsLine: 'Tags: GasAlertMax XT II, Multi Gas Detector, Integrated Pump, Confined Space, 4 Gas Monitor, Smart Sensor, Data Logging',
     tags: ["GasAlertMax XT II", "Multi Gas Detector", "Integrated Pump", "Confined Space", "4 Gas Monitor"],
@@ -500,7 +500,7 @@ export const productsData = {
     title: 'BW Solo Single-Gas Detector', 
     price: 'Contact for Price', 
     originalPrice: null, 
-    image: 'https://www.instrumart.com/assets/BW-Solo-360.jpg?width=660&height=495&scale=upscalecanvas&bgcolor=fff',
+    image: 'https://images.sssafetysolutions.pk/images/external/482b80c9d71f-bw-solo-360.jpg',
     desc: 'Easy-to-service single-gas detector with Bluetooth connectivity. Wireless data download and real-time alerts via Honeywell Safety Communicator app. Multiple gas options and long battery life. Perfect for personal monitoring.', 
     tagsLine: 'Tags: BW Solo, Single Gas Detector, Bluetooth Connectivity, Wireless Data, Real Time Alerts, Honeywell App',
     tags: ["BW Solo", "Single Gas Detector", "Bluetooth Connectivity", "Wireless Data"],
@@ -513,7 +513,7 @@ export const productsData = {
     title: 'BW Ultra Portable Multi-Gas Detector with Pump', 
     price: 'Contact for Price', 
     originalPrice: null, 
-    image: 'https://www.instrumart.com/assets/Honeywell-BW-Ultra-Multi-Gas-Detector-360.jpg?width=660&height=495&scale=upscalecanvas&bgcolor=fff',
+    image: 'https://images.sssafetysolutions.pk/images/external/6816d9bc95bc-honeywell-bw-ultra-multi-gas-detector-36.jpg',
     desc: '5-gas detector designed for confined spaces with hole-watch mode. Large color display, advanced sensors, and wireless connectivity. Pump for remote sampling. Ideal for industrial hygiene and emergency response.', 
     tagsLine: 'Tags: BW Ultra, 5 Gas Detector, Confined Space, Hole Watch Mode, Color Display, Wireless Connectivity',
     tags: ["BW Ultra", "5 Gas Detector", "Confined Space", "Hole Watch Mode"],
@@ -526,7 +526,7 @@ export const productsData = {
     title: 'GasAlert Extreme Single Gas Detector', 
     price: 'Contact for Price', 
     originalPrice: null, 
-    image: 'https://www.instrumart.com/assets/bw-gaxt-360.jpg?width=660&height=495&scale=upscalecanvas&bgcolor=fff',
+    image: 'https://images.sssafetysolutions.pk/images/external/697f05219224-bw-gaxt-360.jpg',
     desc: 'Rugged single-gas detector with datalogging for harsh environments. Multiple gas options, IP67 rating, and long battery life. Simple one-button operation with easy-to-read display. Trusted choice for utilities and manufacturing.', 
     tagsLine: 'Tags: GasAlert Extreme, Single Gas Detector, Datalogging, Harsh Environment, IP67 Rating, Utilities Safety',
     tags: ["GasAlert Extreme", "Single Gas Detector", "Datalogging", "Harsh Environment"],
@@ -542,7 +542,7 @@ export const productsData = {
     title: 'Back pack Life saver',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://static.grainger.com/rp/s/is/image/Grainger/54ZJ80_AS01',
+    image: 'https://images.sssafetysolutions.pk/images/external/dc5c141e673b-54zj80-as01.jpg',
     desc: 'The Backpack Life Saver is a rugged, portable emergency rescue backpack built for first responders and search teams.\n' +
           'Made from durable water-resistant fabric with reinforced stitching for tough field use.\n' +
           'Features multiple compartments to organize medical supplies, ropes, tools, and PPE.\n' +
@@ -569,7 +569,7 @@ export const productsData = {
     title: 'Boat For Rescue Squads',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://theoneboat.com/wp-content/uploads/2014/03/r_one_i_series_rs_1080x608.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6d110685200a-r-one-i-series-rs-1080x608.jpg',
     desc: 'This high-performance Rescue Squad Boat is designed for swiftwater, flood, and coastal emergency operations.\n' +
           'Built with strong marine-grade hull for durability and lightweight handling.\n' +
           'Powered by reliable outboard engines for fast response in challenging waters.\n' +
@@ -596,7 +596,7 @@ export const productsData = {
     title: 'Chainsaw',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://tempest.us.com/wp-content/uploads/2019/06/572_HD-e1565990354708-600x450.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/chainsaw.webp',
     desc: 'This specialized Rescue Chainsaw is built for emergency cutting in vehicle extrication and structural collapse.\n' +
           'High-torque engine delivers powerful performance with reduced vibration.\n' +
           'Carbide-tipped rescue chain cuts wood, metal, drywall, and light steel effectively.\n' +
@@ -623,7 +623,7 @@ export const productsData = {
     title: 'Combi Tool CT 5160',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.holmatro.com/app/uploads/2025/11/E0026205-27.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/fa6ba50e63de-e0026205-27.jpg',
     desc: 'The Holmatro CT 5160 Combi Tool combines cutting and spreading in one powerful hydraulic rescue device.\n' +
           'Ideal for vehicle extrication, providing fast access to trapped victims.\n' +
           'High spreading force and wide jaw opening handle tough materials.\n' +
@@ -649,7 +649,7 @@ export const productsData = {
     title: 'Combi Tool GCT 5160 EVO 3',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://lexipol.brightspotcdn.com/dims4/default/9dde48a/2147483647/strip/false/crop/1280x720+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fk1-prod-lexipol.s3.us-east-2.amazonaws.com%2Fbrightspot%2F76%2Fe0%2F8c57b14b4b7c880c7a1a1d8ed3cb%2Fc0dfe0cd311d4ddf8b4de0eed10e7fab%2Fposter.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/232b553ee7f3-90.jpg',
     desc: 'Advanced GCT 5160 EVO 3 Combi Tool from Holmatro offers next-level performance in rescue operations.\n' +
           'Enhanced battery or corded power with superior cutting and spreading force.\n' +
           'Innovative jaw geometry improves grip on modern vehicle structures.\n' +
@@ -675,7 +675,7 @@ export const productsData = {
     title: 'Combi Tool HCT 4120',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://firesafecambodia.com/wp-content/uploads/2014/03/HCT1A.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/c9020f2a6bf6-hct1a.jpg',
     desc: 'Compact HCT 4120 Combi Tool delivers reliable cutting and spreading in a lightweight package.\n' +
           'Perfect for quick interventions in tight spaces or rapid response.\n' +
           'High performance blades cut through vehicle pillars and roofs efficiently.\n' +
@@ -701,7 +701,7 @@ export const productsData = {
     title: 'Concrete Crusher CC 23',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.holmatro.com/app/uploads/2025/12/E0018440-1-1024x665.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/1ea74659ffbb-e0018440-1-1024x665.jpg',
     desc: 'The CC 23 Concrete Crusher powerfully breaks reinforced concrete in collapse rescue scenarios.\n' +
           'High crushing force opens access through slabs, walls, and beams.\n' +
           'Sharp jaws penetrate and fracture concrete efficiently.\n' +
@@ -727,7 +727,7 @@ export const productsData = {
     title: 'Concrete Saw',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://shop.broco-rankin.com/cdn/shop/products/Mini-Saw-Blade-Group.jpg?v=1681280783',
+    image: 'https://images.sssafetysolutions.pk/images/external/cd1a92312e4c-mini-saw-blade-group.jpg',
     desc: 'This Rescue Concrete Saw cuts through reinforced concrete, masonry, and metal quickly.\n' +
           'High-powered engine handles demanding rescue cutting tasks.\n' +
           'Diamond blade ensures clean, fast cuts in hard materials.\n' +
@@ -753,7 +753,7 @@ export const productsData = {
     title: 'CONFINED SPACE RESCUE TEAM KIT',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://rescueresponse.com/wp-content/uploads/2023/07/50130X_Confined_Space_Rigging_Kit_1-1024x791-1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/aa4293e2dc67-50130x-confined-space-rigging-kit-1-1024.jpg',
     desc: 'Complete Confined Space Rescue Team Kit includes all essential rigging and safety gear.\n' +
           'Tripod, winch, harnesses, ropes, and carabiners for safe entry and extraction.\n' +
           'Designed for manholes, tanks, silos, and underground spaces.\n' +
@@ -779,7 +779,7 @@ export const productsData = {
     title: 'covert radio vest',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ytimg.com/vi/QClpNqzt0AY/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLA-Lpg-Oj4Gko17UBusTnnqGZ9-dw',
+    image: 'https://images.sssafetysolutions.pk/images/external/5b157fa33590-hq720.jpg',
     desc: 'The Covert Radio Vest provides discreet communication for tactical and rescue operations.\n' +
           'Hidden pockets securely hold radios, earpieces, and backup batteries.\n' +
           'Low-profile design blends with civilian clothing for undercover work.\n' +
@@ -805,7 +805,7 @@ export const productsData = {
     title: 'Cutter CU 5050 GP',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://dkv.biz.vn/public/products/larger/may-cat-thep-thuy-luc-holmatro-cutter-cu-5050-gp1605164496.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/b4eb5fad58bb-may-cat-thep-thuy-luc-holmatro-cutter-cu.png',
     desc: 'Powerful CU 5050 GP Cutter slices through vehicle frames, posts, and heavy steel.\n' +
           'Wide jaw opening and high cutting force for tough extrications.\n' +
           'Sharp blades maintain performance on modern high-strength steel.\n' +
@@ -831,7 +831,7 @@ export const productsData = {
     title: 'Drill Unit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.holmatro.com/app/uploads/2025/12/E0021323-1-1024x682.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7f415c8919ec-e0021323-1-1024x682.jpg',
     desc: 'The Rescue Drill Unit powers through metal, concrete, and composites in trapped situations.\n' +
           'High-torque motor for fast drilling in vehicle roofs or floors.\n' +
           'Various bit options for different materials and rescue needs.\n' +
@@ -857,7 +857,7 @@ export const productsData = {
     title: 'Cutter CU 5050 i CT',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.ipp-ips.com/media/g0/29/92/1744833738/Cutter%20CU%205050%20i_96dpi_1280x853px_2_NR-25612.PNG?ts=1744833738',
+    image: 'https://images.sssafetysolutions.pk/images/external/d61ec55a1468-cutter-20cu-205050-20i-96dpi-1280x853px-.png',
     desc: 'Industrial-grade CU 5050 i CT Cutter handles heavy steel and exotic materials in rescue.\n' +
           'Intelligent control system optimizes cutting performance.\n' +
           'Wide blade geometry for large-diameter cuts.\n' +
@@ -883,7 +883,7 @@ export const productsData = {
     title: 'Cutter CU 5060 GP',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://jeffersonfire.com/wp-content/uploads/2024/03/Holmatro-cutter-cu-5060.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/cutter-cu-5060-gp.webp',
     desc: 'The CU 5060 GP Heavy Cutter delivers maximum force for toughest vehicle structures.\n' +
           'Extra-wide jaw and superior cutting capacity for large sections.\n' +
           'Cuts high-strength steel, pillars, and roll cages effortlessly.\n' +
@@ -909,7 +909,7 @@ export const productsData = {
     title: 'Life Jacket',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://diverescueintl.com/wp-content/uploads/2023/04/AV-500HiVis-400x264.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/a864098e44be-av-500hivis-400x264.png',
     desc: 'High-visibility Life Jacket provides buoyancy and safety in water rescue missions.\n' +
           'Designed for rescuers and victims in rivers, lakes, and floods.\n' +
           'Bright colors and reflective tape ensure visibility in low light.\n' +
@@ -935,7 +935,7 @@ export const productsData = {
     title: 'Hydraulic Spreader',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.fireapparatusmagazine.com/wp-content/uploads/2017/04/jaws-of-life-sp777.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/eac9c258ad2f-jaws-of-life-sp777.jpg',
     desc: 'Powerful Hydraulic Spreader forces open doors, roofs, and crushed compartments.\n' +
           'Wide tip-to-tip opening and strong spreading force for vehicle extrication.\n' +
           'Sharp tips penetrate gaps for initial purchase.\n' +
@@ -961,7 +961,7 @@ export const productsData = {
     title: 'Inflatable Boat',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://zodiacmilpro.com/wp-content/uploads/2024/03/re-1a-carr1.jpeg',
+    image: 'https://images.sssafetysolutions.pk/images/external/ca1e9c965fb2-re-1a-carr1.jpeg',
     desc: 'Lightweight Inflatable Boat offers rapid deployment for water rescue missions.\n' +
           'High-buoyancy tubes provide stability in rough water.\n' +
           'Quick inflation system for fast launch from shore or vehicle.\n' +
@@ -987,7 +987,7 @@ export const productsData = {
     title: 'Rescue Tripod',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://pksafety.com/cdn/shop/articles/frenchcreekblogtripod.png?v=1719888210&width=800',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/rescue-tripod.jpg',
     desc: 'Sturdy Rescue Tripod provides secure anchor point for confined space entries.\n' +
           'Adjustable legs for uneven surfaces and various heights.\n' +
           'High-strength aluminum or steel construction supports heavy loads.\n' +
@@ -1013,7 +1013,7 @@ export const productsData = {
     title: 'solution',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://pksafety.com/cdn/shop/articles/frenchcreekblogtripod.png?v=1719888210&width=800',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/rescue-tripod.jpg',
     desc: 'This Confined Space Solution Tripod serves as a versatile anchor for rescue and retrieval.\n' +
           'Stable on uneven ground with adjustable telescopic legs.\n' +
           'Supports winches and retrieval systems for safe victim extraction.\n' +
@@ -1043,7 +1043,7 @@ export const productsData = {
         title: 'Outdoor Fire Hydrant Pillar System & Landing Valve | Fire Fighting Pakistan',
         price: 34500,
         originalPrice: 42000,
-        image: '/images/products/infographics/outdoor-fire-hydrant-system.jpg',
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/outdoor-fire-hydrant-system.jpg',
         desc: 'The Outdoor Fire Hydrant Pillar System and Landing Valve is engineered to deliver high-volume, high-pressure water supply for municipal, commercial, industrial, and factory fire fighting operations across Pakistan. Manufactured from heavy-duty ductile iron and corrosion-resistant gunmetal conforming to BS 750, BS 5041, and NFPA standards. Features dual 2.5-inch instantaneous female couplings, high-flow pumper connection, and a robust bronze valve mechanism capable of handling working pressures up to 16 Bar (232 PSI). Perfect for industrial fire hydrants, multi-story buildings, petroleum refineries, power plants, and chemical warehouses in Lahore, Karachi, Islamabad, and nationwide. S.S Safety Solutions supplies certified fire hydrant systems, landing valves, fire hose cabinets, and underground fire hydrant equipment with nationwide delivery and technical commissioning.',
         tagsLine: 'Tags: fire hydrant, fire hydrant system, fire hydrant pakistan, outdoor fire hydrant, fire hydrant price in pakistan, landing valve, fire fighting equipment, fire safety pakistan, fire hydrant valve',
         tags: ["fire hydrant", "fire hydrant system", "fire hydrant pakistan", "outdoor fire hydrant", "fire hydrant price in pakistan", "landing valve", "fire fighting equipment", "fire safety pakistan", "fire hydrant valve"],
@@ -1056,7 +1056,7 @@ export const productsData = {
     title: 'Automatic Fire Extinguishers',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.kanexfire.com/blog/wp-content/uploads/2022/02/Automatic-Modular-Fire-Extinguishers-1200x675.jpeg',
+    image: 'https://images.sssafetysolutions.pk/images/external/bc23673e2aba-automatic-modular-fire-extinguishers-120.jpeg',
     desc: 'Automatic Fire Extinguishers provide reliable 24/7 protection without needing human activation.\n' +
           'They detect heat via thermal sensors and discharge agent immediately upon reaching critical temperature.\n' +
           'Commonly ceiling-mounted for maximum spread in enclosed spaces.\n' +
@@ -1082,7 +1082,7 @@ export const productsData = {
     title: 'Automatic Nozzle',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://tft.com/wp-content/uploads/2025/05/b-bgh-bd-10.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/d5f479cf264e-b-bgh-bd-10.jpg',
     desc: 'Automatic Nozzle maintains constant pressure and optimal flow rate regardless of pump fluctuations.\n' +
           'Self-adjusting mechanism ensures consistent stream performance during long hose lays.\n' +
           'Ergonomic pistol grip and bale handle reduce operator fatigue in extended operations.\n' +
@@ -1108,7 +1108,7 @@ export const productsData = {
     title: 'Branch Pipe Nozzle',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://mcsfire.net/wp-content/uploads/2016/05/AWG_nozzles_safequip-700x450.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/branch-pipe-nozzle.webp',
     desc: 'Branch Pipe Nozzle is the classic adjustable nozzle used directly on fire hoses for versatile stream control.\n' +
           'Twist or lever operation switches easily between solid jet, spray, and fog patterns.\n' +
           'Heavy-duty metal construction withstands high pressure and physical abuse on scene.\n' +
@@ -1134,7 +1134,7 @@ export const productsData = {
     title: 'CO2 Fire Extinguisher',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://spectrumfire.co.nz/wp-content/uploads/2022/05/All-About-CO2-Fire-Extinguishers.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/co2-fire-extinguisher.jpg',
     desc: 'CO2 Fire Extinguisher uses carbon dioxide gas to quickly smother fires without leaving residue.\n' +
           'Perfectly safe for electrical equipment, computers, servers, and sensitive machinery.\n' +
           'Non-conductive discharge eliminates shock risk on live circuits.\n' +
@@ -1160,7 +1160,7 @@ export const productsData = {
     title: 'Delivery Hose Coupling',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://markogroup.com/upload/iblock/76f/fire_hose_delivery_coupling_storz_52mm_02.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/aca366be312a-fire-hose-delivery-coupling-storz-52mm-0.jpg',
     desc: 'Delivery Hose Coupling connects hoses and appliances quickly and securely during fire operations.\n' +
           'Storz symmetrical design allows fast blind coupling – no male/female orientation needed.\n' +
           'Lightweight aluminum or brass body resists corrosion in wet conditions.\n' +
@@ -1186,7 +1186,7 @@ export const productsData = {
     title: 'Double Headed Hydrant Valve',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.hridhicorporation.com/wp-content/uploads/2023/07/Screenshot-33.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/4e09aae51d83-screenshot-33.png',
     desc: 'Double Headed Hydrant Valve (also called landing valve) allows two hoses to connect simultaneously.\n' +
           'Gunmetal or ductile iron body for superior strength and corrosion resistance.\n' +
           'Oblique or straight pattern with low friction loss for maximum flow.\n' +
@@ -1212,7 +1212,7 @@ export const productsData = {
     title: 'Double Hose Reel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://flammatech.africa/wp-content/uploads/2024/01/fire_hose_reel_cabinets_1452059138_wz530-e1705411905594.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/913cd9d1176f-fire-hose-reel-cabinets-1452059138-wz530.jpg',
     desc: 'Double Hose Reel equips two separate 30 m hose lines for simultaneous use by multiple users.\n' +
           '180° swivel mount or fixed cabinet for flexible hose deployment angles.\n' +
           'Enclosed design protects hoses from dust, sunlight, and mechanical damage.\n' +
@@ -1238,7 +1238,7 @@ export const productsData = {
     title: 'Dry Chemical Powder Trolley Mounted',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sffecoglobal.com/wp-content/uploads/2017/07/1.-ABC-Powder-Mobile-Trolley-Extinguishers.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/9565cf282136-1-abc-powder-mobile-trolley-extinguisher.png',
     desc: 'Trolley Mounted Dry Chemical Powder Extinguisher brings high-capacity ABC powder to the fire scene.\n' +
           'Fights Class A (solids), Class B (liquids), and Class C (gases) fires effectively.\n' +
           'Large wheeled cart with push handle for easy movement by one or two people.\n' +
@@ -1264,7 +1264,7 @@ export const productsData = {
     title: 'Emergency Exit Sign',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://blog.koorsen.com/hs-fs/hubfs/shutterstock_655149517.jpg?width=1200&name=shutterstock_655149517.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/eb2681f06f32-shutterstock-655149517.jpg',
     desc: 'Emergency Exit Sign illuminates safe escape routes during fire, smoke, or power failure.\n' +
           'High-brightness LED ensures visibility through smoke and darkness.\n' +
           'Built-in battery backup provides 90+ minutes of operation during outages.\n' +
@@ -1290,7 +1290,7 @@ export const productsData = {
     title: 'Emergency Eye Wash Shower',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://safety.umbc.edu/wp-content/uploads/sites/507/2022/11/61O7v2f1zL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/d2c4fd711793-61o7v2f1zl.jpg',
     desc: 'Emergency Eye Wash & Shower provides immediate decontamination for chemical splashes.\n' +
           'Twin aerated eye/face wash heads deliver gentle, high-volume flush.\n' +
           'Pull rod or push plate activation starts flow in under 1 second.\n' +
@@ -1316,7 +1316,7 @@ export const productsData = {
     title: 'Fire Alarm System',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://instrumentationtools.com/wp-content/uploads/2020/02/What-is-an-FACP-720x444.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/73875d745095-what-is-an-facp-720x444.png',
     desc: 'Fire Alarm System detects fire early and alerts building occupants with audible & visual signals.\n' +
           'Includes fire alarm control panel (FACP), smoke/heat detectors, manual call points, sirens, and strobes.\n' +
           'Addressable systems pinpoint exact detector location for faster response.\n' +
@@ -1342,7 +1342,7 @@ export const productsData = {
     title: 'Fire blanket',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/81yK16U2sbL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/345755ac6d7e-81yk16u2sbl-ac-uf894-1000-ql80.jpg',
     desc: 'Fire Blanket quickly smothers small fires by cutting off oxygen supply completely.\n' +
           'Made from woven fiberglass or fire-retardant wool with silicone coating.\n' +
           'Stored in quick-release pouch for instant grab and deployment.\n' +
@@ -1367,7 +1367,7 @@ export const productsData = {
     title: 'FIRE DOORS AND FRAMES',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://s3.us-east-2.amazonaws.com/dyke-site-assets/resources/subpages/extfire.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/380236d913fc-extfire.jpg',
     desc: 'Fire Doors and Frames stop fire and smoke from spreading between building compartments.\n' +
           'Fire ratings from FD30 to FD240 depending on location and risk level.\n' +
           'Steel or solid timber core with intumescent strips that expand in heat.\n' +
@@ -1393,7 +1393,7 @@ export const productsData = {
     title: 'Fire Extinguisher',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://swartzfireandsafety.com/files/images/An%20ABC%20fire%20extinguisher%20hanging%20on%20a%20wall.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/4cd17ac0141c-an-20abc-20fire-20extinguisher-20hanging.jpg',
     desc: 'Fire Extinguisher is the most common portable device for tackling small fires quickly.\n' +
           'ABC dry powder type handles wood, paper, liquids, gases, and electrical fires.\n' +
           'Wall-mounted bracket or floor stand for high-visibility placement.\n' +
@@ -1418,7 +1418,7 @@ export const productsData = {
     title: 'FIRE FIGHTING PUMP SKID UNIT',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.spiedr.com/wp-content/uploads/2017/03/RANCHER-65_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/928693ff5a81-rancher-65.jpg',
     desc: 'Fire Fighting Pump Skid Unit supplies high-pressure water where hydrants are unavailable.\n' +
           'Diesel, petrol, or electric engine drives reliable centrifugal pump.\n' +
           'Skid-mounted frame for forklift, crane, or trailer transport.\n' +
@@ -1443,7 +1443,7 @@ export const productsData = {
     title: 'Fire Hook',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.gaam.com.au/wp-content/uploads/2024/01/poles-full1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/22ceeac2b36f-poles-full1.jpg',
     desc: 'Fire Hook (pike pole) is used to pull down ceilings, open walls, and remove burning material.\n' +
           'Long fiberglass or wooden handle with steel pike, hook, and fork end.\n' +
           'Reaches 6–16 ft high safely from ladders or ground level.\n' +
@@ -1468,7 +1468,7 @@ export const productsData = {
     title: 'Fire Hose',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://media.istockphoto.com/id/1287907323/photo/red-rolled-firefighter-hose-isolated-on-the-white-background.jpg?s=612x612&w=0&k=20&c=2yuLirE3jHV9ctla8W28E-4oHqeh51PO5unNGIzy88c=',
+    image: 'https://images.sssafetysolutions.pk/images/external/a70b910b69af-red-rolled-firefighter-hose-isolated-on-.jpg',
     desc: 'Fire Hose transports high-pressure water from pump or hydrant to the nozzle.\n' +
           'Double-jacket synthetic construction with rubber or thermoplastic liner.\n' +
           'Resists abrasion, punctures, heat, and chemicals on the fireground.\n' +
@@ -1494,7 +1494,7 @@ export const productsData = {
     title: 'Fire Hose Box',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://thomasproducts.com/wp-content/uploads/2020/04/FHC-10-Interior.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/c71a01113375-fhc-10-interior.jpg',
     desc: 'Fire Hose Box protects and organizes pre-connected hose lines for instant access.\n' +
           'Lockable steel or fiberglass cabinet with break-glass or key access.\n' +
           'Houses 30 m hose reel, nozzle, and inlet connection.\n' +
@@ -1519,7 +1519,7 @@ export const productsData = {
     title: 'Fire Hose Cabinet',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.shutterstock.com/image-photo/wall-mounted-fire-hose-reel-260nw-794986504.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/4957a203c8ce-wall-mounted-fire-hose-reel-260nw-794986.jpg',
     desc: 'Fire Hose Cabinet securely stores and protects fire hose reels or folded hoses.\n' +
           'Durable steel construction with tough red epoxy coating.\n' +
           'Glass door or solid door with breakable panel for quick access.\n' +
@@ -1544,7 +1544,7 @@ export const productsData = {
     title: 'Fire Hose Reel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ytimg.com/vi/BhDl94rncfs/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGH8gISgrMA8=&rs=AOn4CLAo8lHBXpmYUFPXy_rMxPlpakU03A',
+    image: 'https://images.sssafetysolutions.pk/images/external/7452136e13d9-hq720.jpg',
     desc: 'Fire Hose Reel provides 30 meters of ready-to-use hose for first-aid firefighting.\n' +
           'Swing arm, fixed, or recessed design for flexible installation.\n' +
           'Includes adjustable nozzle with jet, spray, and shut-off functions.\n' +
@@ -1570,7 +1570,7 @@ export const productsData = {
     title: 'Fire Hydrant System',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sffecoglobal.com/wp-content/uploads/2017/08/1.-Landing-Valves.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/0f07741a3c8c-1-landing-valves.png',
     desc: 'Fire Hydrant System provides immediate pressurized water supply for firefighting.\n' +
           'Includes pillar, wall, or underground hydrants with landing valves.\n' +
           'Connected to dedicated fire mains, pumps, and storage tanks.\n' +
@@ -1596,7 +1596,7 @@ export const productsData = {
     title: 'Fire Man Helmet',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61wBC2aBYhL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/e4bf6050acba-61wbc2abyhl-ac-uf894-1000-ql80.jpg',
     desc: 'Fireman Helmet provides head protection against impact, heat, and falling debris.\n' +
           'High-impact thermoplastic or composite shell with high-temperature resistance.\n' +
           'Adjustable ratchet suspension system for secure, comfortable fit.\n' +
@@ -1622,7 +1622,7 @@ export const productsData = {
     title: 'Fire Man Turn Out Gear',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://firegear.lakeland.com/wp-content/uploads/turnouts-1600x1000-1.webp',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/fire-man-turn-out-gear.jpg',
     desc: 'Fireman Turn Out Gear (structural firefighting ensemble) protects against extreme heat, flames, and physical hazards.\n' +
           'Three-layer system: outer shell, moisture barrier, and thermal liner.\n' +
           'Nomex, Kevlar, or PBI fabrics offer superior flame resistance and durability.\n' +
@@ -1648,7 +1648,7 @@ export const productsData = {
     title: 'Fire Pump',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.betterfirepump.com/d/images/%E4%BA%A7%E5%93%81/%E6%9F%B4%E6%B2%B9%E6%9C%BA%E6%B3%B5/XBC-IS/XBC-IS7%20(1).png',
+    image: 'https://images.sssafetysolutions.pk/images/external/f67fae93d3e2-xbc-is7-20-1.png',
     desc: 'Fire Pump delivers high-pressure, high-volume water to hydrants, standpipes, and sprinkler systems.\n' +
           'Centrifugal type with diesel, electric, or jockey pump configurations.\n' +
           'Meets NFPA 20 standards for fire protection service.\n' +
@@ -1674,7 +1674,7 @@ export const productsData = {
     title: 'Fire Safety Helmet',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.prod.website-files.com/657b0e121366738e774bf1c0/65a936bb0e095cf53bcb6d62_Construction-safety-helmet-studson-scaled.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/c2c571158e4d-65a936bb0e095cf53bcb6d62-construction-sa.jpg',
     desc: 'Fire Safety Helmet offers head protection for firefighters and support personnel during operations.\n' +
           'Lightweight composite shell with excellent impact and penetration resistance.\n' +
           'Adjustable 6-point suspension and chin strap for secure fit.\n' +
@@ -1699,7 +1699,7 @@ export const productsData = {
     title: 'Fireman Turn Out Gear Bag',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://gearbags.com/wp-content/uploads/2015/06/LXFB10-K-1200x967.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6cd8ea7ffbd6-lxfb10-k-1200x967.jpg',
     desc: 'Fireman Turn Out Gear Bag stores and transports heavy PPE and equipment safely.\n' +
           'Heavy-duty ballistic nylon or PVC material resists tears and abrasion.\n' +
           'Large main compartment fits turnout coat, pants, boots, helmet, and SCBA.\n' +
@@ -1724,7 +1724,7 @@ export const productsData = {
     title: 'Flame Cutter',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://simpleweld.com/cdn/shop/articles/Welder_using_an_acetylene_gas_cutting_torch_to_cut_metal.jpg?v=1684304983&width=1100',
+    image: 'https://images.sssafetysolutions.pk/images/external/e6aa8ac8e294-welder-using-an-acetylene-gas-cutting-to.jpg',
     desc: 'Flame Cutter (oxy-acetylene torch) cuts through thick steel, bolts, and vehicle frames during extrication.\n' +
           'High-temperature flame reaches over 3000°C for rapid cutting.\n' +
           'Adjustable regulators control oxygen and acetylene flow precisely.\n' +
@@ -1749,7 +1749,7 @@ export const productsData = {
     title: 'FM-200 Fire Suppression System',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.ufpco.com/wp-content/uploads/2015/03/How-a-Clean-Agent-System-Works.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/4358c72e6b9f-how-a-clean-agent-system-works.png',
     desc: 'FM-200 Fire Suppression System uses clean agent HFC-227ea to extinguish fires rapidly.\n' +
           'Electrically non-conductive and leaves no residue – safe for electronics.\n' +
           'Total flooding system ideal for server rooms, data centers, and control rooms.\n' +
@@ -1774,7 +1774,7 @@ export const productsData = {
     title: 'Foam Maker',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.hdfire.com/wp-content/uploads/2024/07/Inline-Foam-Inductor-1-768x456.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/foam-maker.png',
     desc: 'Foam Maker (inductor or proportioner) mixes foam concentrate with water to produce firefighting foam.\n' +
           'Inline or pick-up tube models for accurate 1–6% proportioning.\n' +
           'Generates low, medium, or high-expansion foam depending on nozzle.\n' +
@@ -1799,7 +1799,7 @@ export const productsData = {
     title: 'Four Way Suction Collecting Head',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://vintexfire.com/assets/images/products/hydrant-accessories/four_way_suction_collection_head.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/0ef09a30dfc4-four-way-suction-collection-head.jpg',
     desc: 'Four Way Suction Collecting Head connects multiple suction hoses to a single pump inlet.\n' +
           'Allows drafting from static sources like ponds, rivers, or tanks.\n' +
           'Four gated inlets with independent control valves.\n' +
@@ -1824,7 +1824,7 @@ export const productsData = {
     title: 'HYDRANT VALVE',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://firefightingtool.com/2018/products/6-1-oblique-landing-valve_0.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/a313ecb2a231-6-1-oblique-landing-valve-0.jpg',
     desc: 'Hydrant Valve (landing valve) controls water flow from fire hydrants to hoses.\n' +
           'Oblique or right-angle design with low pressure loss.\n' +
           'Gunmetal or stainless steel body for corrosion resistance.\n' +
@@ -1849,7 +1849,7 @@ export const productsData = {
     title: 'Monitor Jet Nozzles',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.firedos.de/files/en/9/kokkola_firedos_monitor.png?76906',
+    image: 'https://images.sssafetysolutions.pk/images/external/58804b2e16bc-kokkola-firedos-monitor.png',
     desc: 'Monitor Jet Nozzles deliver large-volume water or foam streams over long distances.\n' +
           'Fixed, portable, or elevated models with manual or remote control.\n' +
           'Oscillating or turret options for automatic coverage of large areas.\n' +
@@ -1874,7 +1874,7 @@ export const productsData = {
     title: 'RRL Hose Pipe',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://kartarvalves.com/wp-content/uploads/2021/07/K-909-R15-GM.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/3c0fbf136e2a-k-909-r15-gm.jpg',
     desc: 'RRL Hose Pipe (Reinforced Rubber Lined) is a durable delivery hose for firefighting.\n' +
           'Synthetic outer jacket with rubber lining for flexibility and pressure retention.\n' +
           'Resists kinking, abrasion, and heat exposure on the fireground.\n' +
@@ -1899,7 +1899,7 @@ export const productsData = {
     title: 'Scuba Air Cylinder',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.padi.com/sites/default/files/styles/hero_standard/public/2018-01/tank.jpg?itok=DJGCN2bo',
+    image: 'https://images.sssafetysolutions.pk/images/external/d1485dfadcb1-tank.jpg',
     desc: 'Scuba Air Cylinder (SCBA cylinder) supplies breathable air in smoke-filled or toxic environments.\n' +
           'Aluminum or carbon composite construction for lightweight strength.\n' +
           '30-minute to 60-minute duration depending on capacity (6.8L–9L common).\n' +
@@ -1924,7 +1924,7 @@ export const productsData = {
     title: 'Single Hose Reel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/41eMKhCgPkL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7dd8ec65ea1c-41emkhcgpkl-ac-uf894-1000-ql80.jpg',
     desc: 'Single Hose Reel provides 30 meters of hose for rapid first-aid firefighting.\n' +
           'Wall-mounted fixed or swing-arm design for easy reach.\n' +
           'Includes adjustable nozzle with jet, fog, and shut-off functions.\n' +
@@ -1949,7 +1949,7 @@ export const productsData = {
     title: 'Smoke through fans',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://fire-end.com/cdn/shop/articles/PPV-Fire-End-V18-BD_InCompartment-700x700-1.jpg?v=1683820915',
+    image: 'https://images.sssafetysolutions.pk/images/external/10e4bf8672f2-ppv-fire-end-v18-bd-incompartment-700x70.jpg',
     desc: 'Smoke Through Fans (Positive Pressure Ventilation – PPV fans) clear smoke and heat from buildings.\n' +
           'High-velocity axial fans create positive pressure to push smoke out.\n' +
           'Gasoline, electric, or battery-powered models for different scenes.\n' +
@@ -1974,7 +1974,7 @@ export const productsData = {
     title: 'Fire Extinguisher DCP/ABC 5kg Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.chinafiretech.com/Content/uploads/2020382311/20200720171836b1e8a6cdc01e40dbbb64f65b45dda746.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/242d6d010660-20200720171836b1e8a6cdc01e40dbbb64f65b45.jpg',
     desc: '5kg DCP/ABC Fire Extinguisher from Fire Killer China offers affordable multi-class protection.\n' +
           'Dry chemical powder fights Class A solids, Class B liquids, and Class C gases.\n' +
           'Portable size with easy-carry handle for quick access.\n' +
@@ -1998,7 +1998,7 @@ export const productsData = {
     title: 'Fire Extinguisher CO₂ – 5kg Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/2f0j00eQBkIlOorJbU/High-Quality-Portable-5kg-CO2-Fire-Extinguisher.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/ec6596154656-high-quality-portable-5kg-co2-fire-extin.webp',
     desc: '5kg CO₂ Fire Extinguisher from Fire Killer China is designed for clean, residue-free suppression.\n' +
           'Carbon dioxide gas effectively knocks down Class B flammable liquid and Class E electrical fires.\n' +
           'No conductive or corrosive residue – perfect for electronics, servers, and machinery.\n' +
@@ -2023,7 +2023,7 @@ export const productsData = {
     title: 'Fire Extinguisher DCP/ABC 1 Kg Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/51e1Sgm9hhL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/a29e2bd905fb-51e1sgm9hhl.jpg',
     desc: 'Compact 1kg DCP/ABC Fire Extinguisher from Fire Killer China is perfect for small spaces.\n' +
           'Dry chemical powder handles Class A solids, Class B liquids, and Class C gases.\n' +
           'Ultra-portable size fits easily in cars, kitchens, offices, and boats.\n' +
@@ -2048,7 +2048,7 @@ export const productsData = {
     title: 'Fire Killer CO₂ – 3kg Fire Extinguisher',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://firefightingtool.com/2018/products/2-3-portable-co2-fire-extinguisher_02.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/611d8505b1fc-2-3-portable-co2-fire-extinguisher-02.jpg',
     desc: '3kg CO₂ Fire Extinguisher from Fire Killer provides clean suppression for electrical hazards.\n' +
           'Carbon dioxide displaces oxygen to extinguish Class B and Class E fires quickly.\n' +
           'Zero residue ensures no damage to sensitive equipment or electronics.\n' +
@@ -2073,7 +2073,7 @@ export const productsData = {
     title: 'Fire Extinguisher 1KG powder (BSI KITEMARK)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://nwzimg.wezhan.hk/contents/sitefiles3604/18023698/images/3410950.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/2edc0f557da5-3410950.jpg',
     desc: '1kg Dry Powder Fire Extinguisher with BSI Kitemark certification ensures trusted quality.\n' +
           'ABC powder effectively tackles Class A, B, and C fires in compact form.\n' +
           'Ultra-lightweight and portable – ideal for vehicles, homes, and small offices.\n' +
@@ -2098,7 +2098,7 @@ export const productsData = {
     title: 'Fire Extinguisher 2Kg powder (BSI KITEMARK)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://nwzimg.wezhan.hk/contents/sitefiles3604/18023698/images/3410690.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6552d7e4e99a-3410690.jpg',
     desc: '2kg Dry Powder Fire Extinguisher carries BSI Kitemark for verified safety and performance.\n' +
           'ABC multi-purpose powder covers Class A solids, B liquids, and C gases.\n' +
           'Balanced size – more capacity than 1kg while remaining highly portable.\n' +
@@ -2123,7 +2123,7 @@ export const productsData = {
     title: 'Fire Extinguisher 4Kg powder',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://nwzimg.wezhan.hk/contents/sitefiles3604/18023698/images/3410664.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/53e9d44e08b3-3410664.jpg',
     desc: '4kg Dry Powder Fire Extinguisher delivers increased capacity for medium-risk areas.\n' +
           'ABC powder suppresses Class A, B, and C fires with strong discharge power.\n' +
           'Larger cylinder provides longer discharge time than smaller units.\n' +
@@ -2148,7 +2148,7 @@ export const productsData = {
     title: 'Fire Extinguisher 6Kg Dry Powder (BSI KITEMARK)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://nwzimg.wezhan.hk/contents/sitefiles3604/18023698/images/3410696.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/0b2eec8f97c3-3410696.jpg',
     desc: '6kg Dry Powder Fire Extinguisher with BSI Kitemark offers certified high-capacity protection.\n' +
           'ABC powder tackles Class A, B, and C fires with extended discharge.\n' +
           'BSI Kitemark confirms compliance with rigorous quality and performance standards.\n' +
@@ -2173,7 +2173,7 @@ export const productsData = {
     title: 'Fire Extinguisher 9Kg powder (BSI KITEMARK)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.firesupplies.ae/wp-content/uploads/2023/10/bristol-bfe50p-50kg-dry-powder-trolley-extinguisher-bsi-kitemark.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/fire-extinguisher-9kg-powder-bsi-kitemark.webp',
     desc: '9kg Dry Powder Fire Extinguisher with BSI Kitemark provides substantial suppression power.\n' +
           'ABC multi-class powder for solids, liquids, gases, and electrical fires.\n' +
           'BSI certification guarantees high-quality manufacturing and testing.\n' +
@@ -2198,7 +2198,7 @@ export const productsData = {
     title: 'Fire Extinguisher 12Kg powder (BSI KITEMARK)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://nwzimg.wezhan.hk/contents/sitefiles3604/18023698/images/3410664.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/53e9d44e08b3-3410664.jpg',
     desc: '12kg Dry Powder Fire Extinguisher with BSI Kitemark is built for heavy-duty applications.\n' +
           'ABC powder delivers powerful multi-class fire knockdown.\n' +
           'BSI Kitemark ensures superior build quality and reliability.\n' +
@@ -2223,7 +2223,7 @@ export const productsData = {
     title: 'Fire Extinguisher 9Lt Foam (BSI KITEMARK)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sc04.alicdn.com/kf/HTB14xTMgxHI8KJjy1zbq6yxdpXaY.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/de48b1ef5120-htb14xtmgxhi8kjjy1zbq6yxdpxay.jpg',
     desc: '9L Foam Fire Extinguisher with BSI Kitemark excels on Class A and B fires.\n' +
           'AFFF or FFFP foam creates blanket to smother flammable liquids.\n' +
           'BSI certification guarantees performance and safety compliance.\n' +
@@ -2248,7 +2248,7 @@ export const productsData = {
     title: 'Fire Extinguisher 6Lt Wet Chemical (BSI KITEMARK)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.brave.com.sg/cdn/shop/files/Hercules-6L-Fire-Extinguisher-Shopify.jpg?crop=center&height=500&v=1763617934&width=600',
+    image: 'https://images.sssafetysolutions.pk/images/external/99afa976d0af-hercules-6l-fire-extinguisher-shopify.jpg',
     desc: '6L Wet Chemical Fire Extinguisher with BSI Kitemark is specialized for kitchen fires.\n' +
           'Wet chemical agent cools and saponifies cooking oils and fats.\n' +
           'Prevents re-ignition by forming a foam seal on the surface.\n' +
@@ -2273,7 +2273,7 @@ export const productsData = {
     title: 'Fire Extinguisher 9Lt Water – Mobiak (BSI KITEMARK Certified)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.vintexfire.com/assets/images/products/fire-extinguishers/9_liter_Water_Type_Stored_Pressure_Fire_Extinguisher.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/bd9eb6312f75-9-liter-water-type-stored-pressure-fire-.jpg',
     desc: '9L Water Fire Extinguisher from Mobiak with BSI Kitemark is optimized for Class A fires.\n' +
           'Cools burning solids like wood, paper, textiles, and plastics.\n' +
           'Stored pressure design with high discharge rate.\n' +
@@ -2298,7 +2298,7 @@ export const productsData = {
     title: 'Fire Extinguisher 5Kg CO2 Portable – Mobiak',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.firesafetysearch.com/wp-content/uploads/2019/04/5Kg-CO2-Fire-Extinguisher.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/b3e8e465c4a2-5kg-co2-fire-extinguisher.jpg',
     desc: '5kg CO₂ Portable Fire Extinguisher from Mobiak offers premium clean suppression.\n' +
           'Carbon dioxide safely extinguishes electrical and flammable liquid fires.\n' +
           'No residue or cleanup needed – ideal for sensitive equipment.\n' +
@@ -2323,7 +2323,7 @@ export const productsData = {
     title: 'Fire Extinguisher 2Kg CO2 Portable – Mobiak',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://firefightingtool.com/2018/products/2-3-portable-co2-fire-extinguisher_09.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/34794383da29-2-3-portable-co2-fire-extinguisher-09.jpg',
     desc: '2kg CO₂ Portable Fire Extinguisher from Mobiak is compact and premium.\n' +
           'Carbon dioxide suppresses electrical and liquid fires cleanly.\n' +
           'Zero residue – safe for computers, servers, and delicate machinery.\n' +
@@ -2348,7 +2348,7 @@ export const productsData = {
     title: 'Trolley Fire Extinguisher 25Kg Dry Powder Welded – Mobiak',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/318f0j00PaeYtmbqvVrU/1-17-mp4.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/2881104d8713-1-17-mp4.webp',
     desc: '25kg Dry Powder Trolley Extinguisher from Mobiak is welded for maximum durability.\n' +
           'ABC powder provides powerful multi-class suppression.\n' +
           'Large 25kg capacity for extended discharge on big fires.\n' +
@@ -2373,7 +2373,7 @@ export const productsData = {
     title: 'Trolley Fire Extinguisher 50kg Dry Powder Welded – Mobiak',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sffecoglobal.com/wp-content/uploads/2017/07/1.-ABC-Powder-Mobile-Trolley-Extinguishers.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/9565cf282136-1-abc-powder-mobile-trolley-extinguisher.png',
     desc: '50kg Dry Powder Trolley Extinguisher from Mobiak is built for massive fire risks.\n' +
           'ABC powder delivers enormous multi-class suppression power.\n' +
           'Extra-large 50kg capacity for prolonged, high-volume discharge.\n' +
@@ -2398,7 +2398,7 @@ export const productsData = {
     title: 'Trolley Fire Extinguisher 25Lt Foam – Mobiak',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://firefightingtool.com/2018/products/2-7-trolley-foam-fire-extinguisher_01.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6bb2c01d5002-2-7-trolley-foam-fire-extinguisher-01.jpg',
     desc: '25L Foam Trolley Extinguisher from Mobiak handles large Class A and B fires.\n' +
           'Foam agent blankets flammable liquids and prevents re-ignition.\n' +
           '25-liter tank on wheeled trolley for easy transport to scene.\n' +
@@ -2423,7 +2423,7 @@ export const productsData = {
     title: 'Trolley Fire Extinguisher 50Lt Foam – Mobiak',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://luluhardware.com/wp-content/uploads/2024/02/50L-Mobile-Foam-Fire-Extinguishers-Ce-Bsi-Approved-1200x675.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/4f810ce723e4-50l-mobile-foam-fire-extinguishers-ce-bs.jpg',
     desc: '50L Foam Trolley Extinguisher from Mobiak is designed for massive liquid fires.\n' +
           'Large 50-liter foam capacity creates thick blanket on spills.\n' +
           'Heavy-duty trolley with large wheels for rough terrain mobility.\n' +
@@ -2449,7 +2449,7 @@ export const productsData = {
     title: 'Trolley 30kg CO₂ Fire Extinguisher – Mobiak',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sffecoglobal.com/wp-content/uploads/2017/07/3.-CO2-Mobile-Trolley-Extinguishers.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/0b86fbf94b96-3-co2-mobile-trolley-extinguishers.png',
     desc: '30kg CO₂ Trolley Extinguisher from Mobiak delivers massive clean-agent capacity.\n' +
           'Carbon dioxide suppresses large electrical and flammable liquid fires without residue.\n' +
           'Heavy-duty trolley frame with large wheels for easy movement to hazard zones.\n' +
@@ -2474,7 +2474,7 @@ export const productsData = {
     title: 'Foam Trolley Fire Extinguisher – 50KG Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://springextinguishers.co.ke/wp-content/uploads/2024/03/AFFF-FOAM-TROLLEY-25LTRS.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/28f970307c92-afff-foam-trolley-25ltrs.png',
     desc: '50kg Foam Trolley Extinguisher from Fire Killer China offers affordable high-volume foam suppression.\n' +
           'AFFF or similar foam blankets Class B flammable liquids and Class A solids.\n' +
           'Large 50kg tank on wheeled trolley for mobility in big facilities.\n' +
@@ -2499,7 +2499,7 @@ export const productsData = {
     title: 'Fire Extinguisher Automatic Ceiling-Mounted DCP – 6KG Fire Killer',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sea-max-fire.com/wp-content/uploads/2019/12/2.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/f9de982fd0e0-2.jpg',
     desc: '6kg Automatic Ceiling-Mounted DCP Extinguisher from Fire Killer activates without human input.\n' +
           'Dry chemical powder releases when temperature reaches activation point.\n' +
           'Ceiling installation provides 360° coverage in enclosed risk areas.\n' +
@@ -2524,7 +2524,7 @@ export const productsData = {
     title: 'Fire Extinguisher Wet Chemical – 6L Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.blackwoodfire.co.uk/images/firepower/wet-chemical-extinguishers-with-key-points.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/fire-extinguisher-wet-chemical-6l-fire-killer-china.webp',
     desc: '6L Wet Chemical Fire Extinguisher from Fire Killer China is specialized for kitchen hazards.\n' +
           'Wet chemical agent cools and saponifies burning cooking oils and fats.\n' +
           'Forms thick foam blanket to prevent re-ignition of hot oils.\n' +
@@ -2549,7 +2549,7 @@ export const productsData = {
     title: 'Fire Extinguisher Foam – 9L Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://2.wlimg.com/product_images/bc-full/dir_12/341436/foam-fire-extinguisher-1485077.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/43c8cc8599fd-foam-fire-extinguisher-1485077.jpg',
     desc: '9L Foam Fire Extinguisher from Fire Killer China provides effective Class A and B protection.\n' +
           'AFFF foam creates insulating blanket on flammable liquids.\n' +
           'Cools and suppresses burning solids like wood and paper.\n' +
@@ -2574,7 +2574,7 @@ export const productsData = {
     title: 'Fire Extinguisher Water – 9L Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71Je2Dv9XoL.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/148e74bab38b-71je2dv9xol.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg',
     desc: '9L Water Fire Extinguisher from Fire Killer China is optimized for Class A combustibles.\n' +
           'Cools and saturates burning wood, paper, textiles, and plastics.\n' +
           '9-liter tank provides extended discharge for larger solid fires.\n' +
@@ -2599,7 +2599,7 @@ export const productsData = {
     title: 'Fire Extinguisher DCP/ABC 12kg Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://fireextinguisher.me/wp-content/uploads/2019/09/5-KG-ABC.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/0f14916cec2d-5-kg-abc.png',
     desc: '12kg DCP/ABC Fire Extinguisher from Fire Killer China handles large multi-class fires.\n' +
           'Dry chemical powder suppresses Class A, B, and C fires effectively.\n' +
           'High-capacity cylinder for prolonged discharge on bigger incidents.\n' +
@@ -2624,7 +2624,7 @@ export const productsData = {
     title: 'Fire Extinguisher DCP/ABC 6kg Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00hWntSEMJEBzi/ABC-Fire-Extinguisher-MFZ-5KG-.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/8eb166d7264a-abc-fire-extinguisher-mfz-5kg.webp',
     desc: '6kg DCP/ABC Fire Extinguisher from Fire Killer China is a standard multi-purpose unit.\n' +
           'ABC dry powder fights Class A solids, B liquids, and C gases.\n' +
           'Balanced 6kg size offers good capacity and easy handling.\n' +
@@ -2649,7 +2649,7 @@ export const productsData = {
     title: 'Fire Extinguisher DCP/ABC 4kg Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://s.alicdn.com/@sc01/kf/HTB1TesMXrH1gK0jSZFwq6A7aXXac/223477909/HTB1TesMXrH1gK0jSZFwq6A7aXXac.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/19c3e86f1a58-htb1tesmxrh1gk0jszfwq6a7axxac.jpg',
     desc: '4kg DCP/ABC Fire Extinguisher from Fire Killer China is a versatile mid-size unit.\n' +
           'Dry chemical powder covers Class A, B, and C fire types.\n' +
           '4kg capacity provides longer runtime than smaller models.\n' +
@@ -2674,7 +2674,7 @@ export const productsData = {
     title: 'Fire Extinguisher DCP/ABC 3kg Fire Killer China',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.brave.com.sg/cdn/shop/files/Hercules-1KG-Dry-Powder-Fire-Extinguisher-Shopify_5d97ba07-1759-4491-9ae4-2c1a0a941dc3.jpg?crop=center&height=500&v=1762322419&width=600',
+    image: 'https://images.sssafetysolutions.pk/images/external/1856e827ada9-hercules-1kg-dry-powder-fire-extinguishe.jpg',
     desc: '3kg DCP/ABC Fire Extinguisher from Fire Killer China offers compact multi-class defense.\n' +
           'ABC powder tackles solids, liquids, gases, and electrical fires.\n' +
           '3kg size is highly portable yet has decent discharge duration.\n' +
@@ -2699,7 +2699,7 @@ export const productsData = {
     title: 'Fire Extinguisher Trolley Foam',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://luluhardware.com/wp-content/uploads/2024/02/50L-Mobile-Foam-Fire-Extinguishers-Ce-Bsi-Approved-1200x675.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/4f810ce723e4-50l-mobile-foam-fire-extinguishers-ce-bs.jpg',
     desc: 'Trolley Foam Fire Extinguisher provides mobile high-capacity foam suppression.\n' +
           'Foam agent blankets and cools Class A and B fires effectively.\n' +
           'Wheeled trolley design allows fast transport to large incidents.\n' +
@@ -2724,7 +2724,7 @@ export const productsData = {
     title: 'Fire Extinguisher Trolley CO2',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.chinafiretech.com/uploads/202317736/trolley-mounted-co2-fire-extinguisher7d89d4ac-eee2-48ee-9099-0e9a6babe256.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/53f01b95608f-trolley-mounted-co2-fire-extinguisher7d8.jpg',
     desc: 'Trolley CO₂ Fire Extinguisher offers large-capacity clean suppression on wheels.\n' +
           'Carbon dioxide safely extinguishes electrical and liquid fires with zero residue.\n' +
           'Trolley frame with wheels for mobility in large facilities.\n' +
@@ -2749,7 +2749,7 @@ export const productsData = {
     title: 'Fire Extinguisher Trolley DCP',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.vintexfire.com/assets/images/products/fire-extinguishers/75_kg_bc_abc_trolley_mounted_fire_extinguisher.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/384c99075ea1-75-kg-bc-abc-trolley-mounted-fire-exting.jpg',
     desc: 'Trolley DCP/ABC Fire Extinguisher brings high-capacity dry powder to the scene.\n' +
           'ABC powder suppresses Class A, B, and C fires over large areas.\n' +
           'Wheeled trolley allows quick positioning in industrial settings.\n' +
@@ -2774,7 +2774,7 @@ export const productsData = {
     title: 'Fire Hose Pipe – 1.5″ x 10 Bar, White',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71ObW-K3d2L._AC_SL1500_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/97315984f514-71obw-k3d2l-ac-sl1500.jpg',
     desc: '1.5″ White Fire Hose Pipe rated at 10 bar is designed for medium-pressure attack lines.\n' +
           'Synthetic double-jacket construction with rubber lining for flexibility.\n' +
           'White color for high visibility and easy identification.\n' +
@@ -2799,7 +2799,7 @@ export const productsData = {
     title: 'Fire Hose Pipe – 2.5″ x 30 Meter (100 Feet), White, 13 Bar',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/719J6GQOANL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/bdbffa8a4364-719j6gqoanl-ac-uf894-1000-ql80.jpg',
     desc: '2.5″ White Fire Hose Pipe (30 m / 100 ft) rated 13 bar for high-volume delivery.\n' +
           'Heavy-duty double-jacket synthetic with rubber lining for strength.\n' +
           'White color enhances visibility during operations.\n' +
@@ -2824,7 +2824,7 @@ export const productsData = {
     title: 'Fire Hose Pipe – 2.5″ x 16 Bar x 30 Meter (100 Feet)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/202f0j00ihNcsCTrnMkR/Best-Price-Fire-Fighting-TPU-EPDM-Hose-Pipe-High-Pressure-Polyester-Fire-Hose.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/1e5c1a861966-best-price-fire-fighting-tpu-epdm-hose-p.webp',
     desc: '2.5″ Fire Hose Pipe (30 m / 100 ft) rated at 16 bar for demanding high-pressure use.\n' +
           'Reinforced construction with TPU/EPDM lining for superior strength.\n' +
           'Handles extreme pressures during master stream and long relay operations.\n' +
@@ -2849,7 +2849,7 @@ export const productsData = {
     title: 'Fire Hose Reel – 30 Meters (1-Inch Diameter) Safety 53',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/2f0j00BvfiaUGCObqI/Swing-Arm-1-Inch-30-Meters-Fire-Hose-Reel.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/9401bf4a32b4-swing-arm-1-inch-30-meters-fire-hose-ree.webp',
     desc: '30 Meters Fire Hose Reel with 1-inch diameter hose is designed for first-aid response.\n' +
           'Swing-arm or fixed wall mount allows flexible 180° reach.\n' +
           'Includes adjustable nozzle with jet, fog, and shut-off functions.\n' +
@@ -2881,7 +2881,7 @@ export const productsData = {
     title: 'Safety Shoes ST001',
     price: 'Contact for Price',
     originalPrice: null,
-    image: '/images/products/infographics/safety-boots-pro-x.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/infographics/safety-boots-pro-x.jpg',
     desc: 'Safety Shoes ST001 feature a reinforced steel toe cap for maximum foot protection on job sites.\n' +
           'Built with durable leather upper that resists abrasion, oil, and daily industrial wear.\n' +
           'Slip-resistant rubber outsole provides firm grip on wet, oily, or uneven surfaces.\n' +
@@ -2908,7 +2908,7 @@ export const productsData = {
     title: 'Safety Shoes ST002',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://us.mbt.com/media/catalog/product/cache/ece4043ff4894d9c50be98c4bf1bd7c4/m/e/men-omega-work-shoe-black-700753-03-right_1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/ca4ddef6775f-men-omega-work-shoe-black-700753-03-righ.jpg',
     desc: 'Safety Shoes ST002 combine comfort engineering with robust protective features for daily industrial use.\n' +
           'Ergonomically designed footbed distributes weight evenly to reduce foot fatigue.\n' +
           'Steel toe cap protects against falling objects and compression hazards.\n' +
@@ -2935,7 +2935,7 @@ export const productsData = {
     title: 'Safety Shoes ST003',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.srmax.com/images/products/srm2090-profile.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/9d1035de8bf8-srm2090-profile.jpg',
     desc: 'Safety Shoes ST003 are engineered for high-durability performance in tough work conditions.\n' +
           'Heavy-gauge leather upper resists cuts, punctures, and harsh chemicals effectively.\n' +
           'Reinforced steel toecap withstands heavy impact and compression up to 200 joules.\n' +
@@ -2962,7 +2962,7 @@ export const productsData = {
     title: 'Safety Shoes ST004',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/81dTCKNIBjL._AC_UY900_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/ed5ffd694f38-81dtcknibjl-ac-uy900.jpg',
     desc: 'Safety Shoes ST004 offer a lightweight design without compromising on essential protection features.\n' +
           'Composite toe cap provides impact protection while keeping the shoe significantly lighter.\n' +
           'Breathable mesh and leather upper combination ensures maximum ventilation.\n' +
@@ -2989,7 +2989,7 @@ export const productsData = {
     title: 'Safety Shoes ST005',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.shoesforcrews.com/shared-imgs/productimages/US_en/77280/0000-1024.webp',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/safety-shoes-st005.jpg',
     desc: 'Safety Shoes ST005 are specifically designed with advanced anti-slip technology for wet environments.\n' +
           'Patented slip-resistant outsole achieves top ratings on oily and wet surface tests.\n' +
           'Steel toe cap meets S1P safety standards for impact and compression resistance.\n' +
@@ -3016,7 +3016,7 @@ export const productsData = {
     title: 'Safety Shoes ST006',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71fGIvIUnVL._AC_UY900_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/ad849fcd579f-71fgiviunvl-ac-uy900.jpg',
     desc: 'Safety Shoes ST006 feature full waterproof construction for wet and outdoor work environments.\n' +
           'Sealed seams and waterproof membrane keep feet completely dry in rain and puddles.\n' +
           'Steel toe protection shields against impact from heavy falling tools and objects.\n' +
@@ -3043,7 +3043,7 @@ export const productsData = {
     title: 'Safety Shoes ST007',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.midwestboots.com/mm5/graphics/00000001/Mellow-Walk-500089-L.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/a49770973d35-mellow-walk-500089-l.jpg',
     desc: 'Safety Shoes ST007 are built for heavy-duty industrial environments requiring maximum foot protection.\n' +
           'Thick steel toe cap rated for 200J impact resistance for the most demanding sites.\n' +
           'Full-grain leather upper provides superior abrasion resistance and long service life.\n' +
@@ -3070,7 +3070,7 @@ export const productsData = {
     title: 'Safety Shoes ST008',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i5.walmartimages.com/seo/OwnShoe-Steel-Toe-Work-Boots-for-Men-Women-Waterproof-Safety-Shoes-Leather-Welding-Boots-Construction-Sneakers_1054d80e-1e93-4efc-a2e0-9644345824f4.0c3a7ce50e802b4ba6e4192d78e5ba2a.jpeg',
+    image: 'https://images.sssafetysolutions.pk/images/external/28be7792a7ce-ownshoe-steel-toe-work-boots-for-men-wom.jpeg',
     desc: 'Safety Shoes ST008 feature advanced breathable technology to keep feet fresh during long shifts.\n' +
           'Perforated leather upper with moisture-wicking lining promotes maximum air circulation.\n' +
           'Steel toe cap provides reliable protection against impact and compression hazards.\n' +
@@ -3097,7 +3097,7 @@ export const productsData = {
     title: 'Safety Shoes ST009',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://shoecity.com/cdn/shop/products/45455_1000x.jpg?v=1587263361',
+    image: 'https://images.sssafetysolutions.pk/images/external/6e79a6ebe27f-45455-1000x.jpg',
     desc: 'Safety Shoes ST009 represent the premium tier of protective footwear for industrial professionals.\n' +
           'Superior full-grain leather upper with advanced finishing for a polished professional look.\n' +
           'Reinforced steel toe cap exceeds EN ISO 20345 standards for maximum impact safety.\n' +
@@ -3124,7 +3124,7 @@ export const productsData = {
     title: 'ST AURA S3',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://emeys.com/cdn/shop/products/IMG_2579_7b8dd292-7d40-459e-b9a0-274dd99fbbf0_2048x.jpg?v=1661988294',
+    image: 'https://images.sssafetysolutions.pk/images/external/46662d62909f-img-2579-7b8dd292-7d40-459e-b9a0-274dd99.jpg',
     desc: 'The ST AURA S3 is a high-specification safety boot rated to the rigorous S3 European standard.\n' +
           'Features a hardened steel toecap and anti-penetration midsole for full foot protection.\n' +
           'Water-resistant full-grain leather upper keeps feet dry in wet work conditions.\n' +
@@ -3151,7 +3151,7 @@ export const productsData = {
     title: 'ST BESTBOY S3',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.safgard.com/images/products/srm2010-profile.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6f5b1016b17f-srm2010-profile.jpg',
     desc: 'The ST BESTBOY S3 is a globally recognized S3 safety boot known for exceptional reliability.\n' +
           'Rugged leather upper delivers outstanding resistance to abrasion and workplace hazards.\n' +
           'Steel toecap and anti-perforation plate provide certified S3-level foot protection.\n' +
@@ -3178,7 +3178,7 @@ export const productsData = {
     title: 'ST BESTBOY2 S3',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71Ifiq5++EL._AC_UY900_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/d0f59731cfda-71ifiq5-el-ac-uy900.jpg',
     desc: 'The ST BESTBOY2 S3 is the upgraded next-generation version of the popular BESTBOY safety boot.\n' +
           'Enhanced upper material combines leather and textile for improved breathability and flex.\n' +
           'Upgraded steel toecap and midsole plate retain full S3 protection certification.\n' +
@@ -3205,7 +3205,7 @@ export const productsData = {
     title: 'ST BLACK EAGLE',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://www.safetytoe.com/cdn/shop/files/NB-MIDLOGIBL-L_grande.jpg?v=1752008902',
+    image: 'https://images.sssafetysolutions.pk/images/external/f524e555d1b8-nb-midlogibl-l-grande.jpg',
     desc: 'The ST BLACK EAGLE is a premium high-performance safety boot designed for extreme environments.\n' +
           'Sleek black full-grain leather upper combines tactical aesthetics with industrial protection.\n' +
           'Composite toe cap offers lightweight yet certified impact and compression resistance.\n' +
@@ -3232,7 +3232,7 @@ export const productsData = {
     title: 'ST CROSS S3',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.midwestboots.com/mm5/graphics/00000001/Coulomb-33051-CU1-L.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/d55475cf09fc-coulomb-33051-cu1-l.jpg',
     desc: 'The ST CROSS S3 is a versatile safety boot engineered for cross-industry workplace protection.\n' +
           'Robust leather upper with reinforced overlays resists impact, abrasion, and chemical splash.\n' +
           'S3-certified steel toe and anti-penetration plate deliver comprehensive foot protection.\n' +
@@ -3259,7 +3259,7 @@ export const productsData = {
     title: 'ST DESERT',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.safgard.com/images/products/n7119-inside.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/129bf365e170-n7119-inside.jpg',
     desc: 'The ST DESERT safety boot is purpose-built for hot, arid, and desert work environments.\n' +
           'Tan suede leather upper reflects heat and resists sand, dust, and dry terrain abrasion.\n' +
           'Steel toe cap provides mandatory protection on outdoor and construction sites.\n' +
@@ -3286,7 +3286,7 @@ export const productsData = {
     title: 'ST JUMPER S3',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.steel-toe-shoes.com/mm5/graphics/00000001/P90800-L.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/59f67b8c1749-p90800-l.jpg',
     desc: 'The ST JUMPER S3 is a sporty high-performance safety boot designed for active work environments.\n' +
           'Athletic-inspired design delivers the comfort of a sports shoe with S3-level protection.\n' +
           'Steel toecap and anti-penetration midsole provide certified full foot safety coverage.\n' +
@@ -3313,7 +3313,7 @@ export const productsData = {
     title: 'ST RANGER',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/images/g/ncoAAOSwAR5ilMiE/s-l1200.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/ed706a2bae4c-s-l1200.jpg',
     desc: 'The ST RANGER is a rugged tactical safety boot built for outdoor and multi-terrain professionals.\n' +
           'High-cut design provides maximum ankle support across rough and uneven terrain.\n' +
           'Durable nubuck leather upper resists abrasion from rocks, brush, and harsh environments.\n' +
@@ -3340,7 +3340,7 @@ export const productsData = {
     title: 'Safety Jogger X1100N S3 Mid-Cut Leather Safety Shoe',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/41zvlhV96QL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/4d75fa186dd0-41zvlhv96ql-ac-uf894-1000-ql80.jpg',
     desc: 'The Safety Jogger X1100N S3 is a premium mid-cut leather safety shoe engineered for modern professionals.\n' +
           'Full-grain leather upper combines durability with a lightweight metal-free construction.\n' +
           'Composite toe cap meets S3 standards while keeping the shoe non-metallic throughout.\n' +
@@ -3367,7 +3367,7 @@ export const productsData = {
     title: 'Safety Shoes AAK S1P LOW',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://gibadi.com/cdn/shop/files/project_20240429_0908014-01_750x810.png?v=1729525821',
+    image: 'https://images.sssafetysolutions.pk/images/external/339f90d6f068-project-20240429-0908014-01-750x810.png',
     desc: 'The AAK S1P LOW is a lightweight low-cut safety shoe designed for comfort in everyday industrial use.\n' +
           'Composite toe cap provides S1P-rated impact protection without the weight of steel.\n' +
           'ESD-certified construction dissipates static electricity safely in sensitive workplaces.\n' +
@@ -3394,7 +3394,7 @@ export const productsData = {
     title: 'Safety Jogger Cador S1P Sporty Low-Cut ESD Safety Shoe',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-nhmkn80zx/images/stencil/1280x1280/products/41268/56943/safety-jogger-cador-s1p-sporty-low-cut-esd-safety-shoe-blue__67512.1720988851.jpg?c=1?imbypass=on',
+    image: 'https://images.sssafetysolutions.pk/images/external/75953f6c4d96-safety-jogger-cador-s1p-sporty-low-cut-e.jpg',
     desc: 'The Safety Jogger Cador S1P is a sporty low-cut ESD safety shoe built for active work environments.\n' +
           'Athletic sneaker-style design delivers maximum comfort with certified S1P protection.\n' +
           'ESD-rated construction prevents static discharge in electronics and hazardous workplaces.\n' +
@@ -3421,7 +3421,7 @@ export const productsData = {
     title: 'Safety Jogger Best Boy S3 All-Time Favorite Mid-Cut Safety Shoe',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://totalfirensafety.com/wp-content/uploads/2025/03/Bestboy-3.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/d79d33d000b5-bestboy-3.jpg',
     desc: 'The Safety Jogger Best Boy S3 is the all-time favorite mid-cut safety shoe for industrial workers.\n' +
           'Iconic design updated with modern materials while retaining trusted S3 protection standards.\n' +
           'Steel toe cap and anti-penetration midsole deliver comprehensive certified foot safety.\n' +
@@ -3448,7 +3448,7 @@ export const productsData = {
     title: 'Safety Jogger Turbo S3 Safety Shoes',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.safetyjogger.com/picture/Brands/SAFETY/HIRES/TURBO-094-HR03.PNG?nocache=1750197600000',
+    image: 'https://images.sssafetysolutions.pk/images/external/08f4437c6c65-turbo-094-hr03.png',
     desc: 'The Safety Jogger Turbo S3 is a fashionable premium safety shoe combining style with S3 protection.\n' +
           'Modern design with premium leather and textile upper suits professional and site environments.\n' +
           'Steel toe cap and composite anti-penetration midsole provide full S3 safety certification.\n' +
@@ -3475,7 +3475,7 @@ export const productsData = {
     title: 'Safety Jogger Worker Plus S3 Safety Shoes',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/00/s/MTA0NlgxNjAw/z/ShgAAOSweApbar-5/$_57.JPG?set_id=8800005007',
+    image: 'https://images.sssafetysolutions.pk/images/external/3ed58a71da57-57.jpg',
     desc: 'The Safety Jogger Worker Plus S3 is a heavy-duty safety boot engineered for extreme industrial use.\n' +
           'Robust full-grain leather upper with reinforced overlays handles the toughest job sites.\n' +
           'Steel toe cap rated for 200J impact and 15kN compression for maximum protection.\n' +
@@ -3502,7 +3502,7 @@ export const productsData = {
     title: 'Safety Jogger Jumper31 S3 Safety Shoes',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.safetyjogger.com/picture/Brands/SAFETY/HIRES/JUMPER31-BLK-HR01.PNG?nocache=1750197600000',
+    image: 'https://images.sssafetysolutions.pk/images/external/d16ba66c974d-jumper31-blk-hr01.png',
     desc: 'The Safety Jogger Jumper31 S3 is a low-cut metal-free safety shoe built for agile industrial workers.\n' +
           'Composite toe cap and composite anti-penetration midsole ensure full metal-free S3 protection.\n' +
           'Enhanced grip outsole with multi-directional tread pattern provides superior slip resistance.\n' +
@@ -3529,7 +3529,7 @@ export const productsData = {
     title: 'Safety Jogger MARS-EH Electrical Hazard Safety Shoe',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/51IMsASz8bL._AC_SL1050_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/72cdd12c1272-51imsasz8bl-ac-sl1050.jpg',
     desc: 'The Safety Jogger MARS-EH is a specialized safety shoe engineered for electrical hazard protection.\n' +
           'EH-rated insulating sole provides protection against electrical shock up to 18,000 volts.\n' +
           'Composite toe cap offers certified impact resistance without conducting electricity.\n' +
@@ -3556,7 +3556,7 @@ export const productsData = {
     title: 'Safety Jogger Pluto EH 18KV Electrical Hazard Safety Shoes',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://baoholaodongsocvang.com/wp-content/uploads/2023/07/giay-bao-ho-jogger-PLUTO-EH-soc-vang-800-500-SV2.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/9fe7b4b5c72e-giay-bao-ho-jogger-pluto-eh-soc-vang-800.webp',
     desc: 'The Safety Jogger Pluto EH 18KV delivers low-cut electrical hazard protection for field electricians.\n' +
           'Certified to protect against electrical shock exposure up to 18,000 volts AC safely.\n' +
           'Composite toe cap provides non-metallic certified impact and compression protection.\n' +
@@ -3583,7 +3583,7 @@ export const productsData = {
     title: 'Safety Jogger X1110N S3 Safety Shoes',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61CkN0vD7TL._AC_SL1000_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/969bcc8b9fb8-61ckn0vd7tl-ac-sl1000.jpg',
     desc: 'The Safety Jogger X1110N S3 is a water-resistant low-cut metal-free safety shoe for modern workers.\n' +
           'Water-repellent leather and textile upper keeps feet dry in wet and damp environments.\n' +
           'Composite toe cap and composite midsole provide full metal-free S3 certified protection.\n' +
@@ -3614,7 +3614,7 @@ export const productsData = {
     title: 'Automatic Traffic Barrier',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://allsecurityequipment.com/cdn/shop/articles/barrier_gate_in_parking_lot.jpg?v=1704207376',
+    image: 'https://images.sssafetysolutions.pk/images/external/ca111978c578-barrier-gate-in-parking-lot.jpg',
     desc: 'Automatic Traffic Barrier provides efficient vehicle access control for parking lots, campuses, and industrial sites.\n' +
           'Heavy-duty steel boom with powder-coated finish resists weather and corrosion.\n' +
           'Fast 1–3 second opening/closing time for smooth traffic flow.\n' +
@@ -3639,7 +3639,7 @@ export const productsData = {
     title: 'Barricade Tape',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/41wYdplCbeL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/05408ffef95d-41wydplcbel.jpg',
     desc: 'Barricade Tape (caution tape) clearly marks hazardous areas, construction zones, and restricted access.\n' +
           'High-visibility red/white or yellow/black stripes printed on durable polyethylene.\n' +
           'Weather-resistant and tear-proof for outdoor use in rain, wind, and sun.\n' +
@@ -3665,7 +3665,7 @@ export const productsData = {
     title: 'Barrier Gate Series',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.gatedrivesolutions.co.nz/site/proautomation/images/originals/SGDBARRIER.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/a264c3a28ef7-sgdbarrier.jpg',
     desc: 'Barrier Gate Series offers a full range of automatic boom barriers for various access needs.\n' +
           'Models include standard, heavy-duty, fence-type, and high-speed options.\n' +
           'Boom lengths from 3m to 8m with aluminum or steel construction.\n' +
@@ -3690,7 +3690,7 @@ export const productsData = {
     title: 'Cat Eye',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/LIGHTDOME.JPG/1200px-LIGHTDOME.JPG',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/cat-eye.webp',
     desc: 'Cat Eye Road Stud (reflective pavement marker) enhances nighttime road visibility and lane guidance.\n' +
           'High-brightness retro-reflective glass or plastic lens returns light to drivers.\n' +
           'Durable aluminum or polycarbonate body withstands heavy traffic and weather.\n' +
@@ -3715,7 +3715,7 @@ export const productsData = {
     title: 'Convex Mirror',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.reflectionproducts.com/images/View-car-200-feet-half.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/de6ac6c52a00-view-car-200-feet-half.jpg',
     desc: 'Convex Mirror provides wide-angle visibility to eliminate blind spots at intersections and corners.\n' +
           '180°–360° viewing angle helps drivers and pedestrians see oncoming traffic.\n' +
           'High-quality acrylic or polycarbonate lens with shatterproof design.\n' +
@@ -3740,7 +3740,7 @@ export const productsData = {
     title: 'Corner Guard',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-q9ylq9/images/stencil/1280x1280/products/53856/107355/cg2-732x486__26496.1685123805.jpg?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/0676e9235efd-cg2-732x486-26496-1685123805.jpg',
     desc: 'Corner Guard protects walls, columns, and corners from vehicle and equipment damage.\n' +
           'High-impact rubber or PVC construction absorbs shocks and prevents dents.\n' +
           'Bright yellow/black or red/white stripes for high visibility.\n' +
@@ -3765,7 +3765,7 @@ export const productsData = {
     title: 'Manual Barrier',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-kh80nbh17m/images/stencil/500x659/products/5862/38254/gate1__21874.1615991632.jpg?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/4bf2868ef9f8-gate1-21874-1615991632.jpg',
     desc: 'Manual Barrier provides cost-effective, simple vehicle access control.\n' +
           'Lightweight aluminum or steel boom with counterweight for easy lifting.\n' +
           'Lockable in both up and down positions for security.\n' +
@@ -3790,7 +3790,7 @@ export const productsData = {
     title: 'Parking block',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://castechproducts.com/wp-content/uploads/2019/06/20190607_071825-scaled.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/parking-block.webp',
     desc: 'Parking Block (wheel stop) prevents vehicles from overrunning parking spaces.\n' +
           'Durable rubber or concrete construction absorbs impact from tires.\n' +
           'Bright yellow or white reflective stripes for high visibility.\n' +
@@ -3815,7 +3815,7 @@ export const productsData = {
     title: 'Que Pole',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/images/g/zhYAAOSwKX1gUwAj/s-l1200.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/21e51bb71282-s-l1200.jpg',
     desc: 'Queue Pole (crowd control post) organizes lines and directs pedestrian flow.\n' +
           'Heavy chrome or stainless steel pole with stable weighted base.\n' +
           'Retractable belt in red, black, blue, or yellow with safety locking.\n' +
@@ -3840,7 +3840,7 @@ export const productsData = {
     title: 'Reflective Tape',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://justintrend.com/cdn/shop/products/il_fullxfull.743884910_53o6.jpg?v=1611427852&width=1445',
+    image: 'https://images.sssafetysolutions.pk/images/external/78c092665554-il-fullxfull-743884910-53o6.jpg',
     desc: 'Reflective Tape increases visibility of vehicles, equipment, and hazards at night.\n' +
           'High-intensity prismatic or glass bead technology reflects light up to 1000m.\n' +
           'Self-adhesive backing sticks firmly to metal, plastic, wood, and fabric.\n' +
@@ -3865,7 +3865,7 @@ export const productsData = {
     title: 'Road Blocker',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img.directindustry.com/images_di/photo-g/65750-2568855.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/ecd865de429f-65750-2568855.jpg',
     desc: 'Road Blocker provides high-security vehicle access denial for sensitive sites.\n' +
           'Hydraulic or electromechanical rising plate blocks vehicles up to 60 tons.\n' +
           'Fast 3–5 second raise/lower time with emergency fast drop option.\n' +
@@ -3890,7 +3890,7 @@ export const productsData = {
     title: 'Road safety cons',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://trafficsafety.nyc3.digitaloceanspaces.com/31/conversions/blog1-article_image.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/a12312a42bdb-blog1-article-image.jpg',
     desc: 'Road Safety Cones (traffic cones) guide vehicles and pedestrians around hazards.\n' +
           'Bright fluorescent orange or lime with reflective collars for visibility.\n' +
           'Durable PVC or rubber construction withstands impacts and weather.\n' +
@@ -3915,7 +3915,7 @@ export const productsData = {
     title: 'Road Safety Solar Warning Lamp',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img5217.weyesimg.com/uploads/www.litelsolar.com/images/15924766933353.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/85761e31d106-15924766933353.jpg',
     desc: 'Road Safety Solar Warning Lamp flashes to alert drivers of hazards or work zones.\n' +
           'High-intensity LED with 360° visibility up to 1000m in darkness.\n' +
           'Solar panel charges built-in battery for 100% off-grid operation.\n' +
@@ -3940,7 +3940,7 @@ export const productsData = {
     title: 'Road Safety Vehicle Mounted LED Arrow Sign',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://optraffic.com/wp-content/uploads/2023/11/1-Truck-Mount-VMAB-15-B.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/ebb114b9bd06-1-truck-mount-vmab-15-b.jpg',
     desc: 'Vehicle Mounted LED Arrow Sign guides traffic around work vehicles or hazards.\n' +
           'High-brightness LED modules with left, right, double arrow, and caution modes.\n' +
           'Weatherproof aluminum housing with anti-vibration mounting.\n' +
@@ -3965,7 +3965,7 @@ export const productsData = {
     title: 'Road Speed Breaker',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://media.trafficsafetystore.com/image/private/s--J8NhMJ0O--/w_1000,ar_16:9,c_fill,g_auto,e_sharpen/v1/media/cms/media/1114/speed-hump.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/c514760a528a-speed-hump.webp',
     desc: 'Road Speed Breaker (speed hump) effectively reduces vehicle speed in high-risk areas.\n' +
           'Durable rubber or asphalt construction with yellow reflective stripes.\n' +
           'Modular design allows easy installation and removal.\n' +
@@ -3990,7 +3990,7 @@ export const productsData = {
     title: 'Safety Signs',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://c8.alamy.com/comp/2GE268G/set-of-road-safety-signs-warning-road-transport-symbol-vector-collection-2GE268G.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/13f4b8f81165-set-of-road-safety-signs-warning-road-tr.jpg',
     desc: 'Safety Signs clearly communicate warnings, prohibitions, and mandatory instructions.\n' +
           'High-visibility colors and universal symbols meet ISO 7010 standards.\n' +
           'Durable aluminum, PVC, or self-adhesive vinyl for indoor/outdoor use.\n' +
@@ -4015,7 +4015,7 @@ export const productsData = {
     title: 'Spring post',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.aquatechtanks.com/files/images/products/spring.webp',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/spring-post.webp',
     desc: 'Spring Post (flexible delineator) guides traffic and protects fixed objects.\n' +
           'High-elasticity spring base returns post to upright after vehicle impact.\n' +
           'Reflective bands and bright colors provide excellent visibility day/night.\n' +
@@ -4040,7 +4040,7 @@ export const productsData = {
     title: 'Traffic Separator Barrier',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sorfan.de/en/media/catalog/product/cache/2083df1f13620aaecc2482a9f0e814ce/p/r/product-64.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6c09c38157d3-product-64.jpg',
     desc: 'Traffic Separator Barrier safely divides opposing traffic lanes or work zones.\n' +
           'Modular concrete or plastic design with interlocking system for stability.\n' +
           'High-visibility reflective strips and bright colors for driver awareness.\n' +
@@ -4065,7 +4065,7 @@ export const productsData = {
     title: 'Traffic Signal Pole',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.hapco.com/wp-content/uploads/traffic-arm-thumbnail-1000x785-1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/2117b91cd795-traffic-arm-thumbnail-1000x785-1.jpg',
     desc: 'Traffic Signal Pole securely supports traffic lights, signs, and cameras.\n' +
           'Hot-dip galvanized steel or aluminum construction for corrosion resistance.\n' +
           'Available in straight, mast arm, or span wire configurations.\n' +
@@ -4090,7 +4090,7 @@ export const productsData = {
     title: 'Warning Try Angle',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Triangle_de_pr%C3%A9signalisation.JPG/1200px-Triangle_de_pr%C3%A9signalisation.JPG',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/warning-try-angle.jpg',
     desc: 'Warning Triangle (emergency triangle) alerts oncoming traffic to stopped or broken-down vehicles.\n' +
           'High-visibility reflective sides with red border for maximum attention.\n' +
           'Foldable design with stable legs for easy storage in vehicle.\n' +
@@ -4115,7 +4115,7 @@ export const productsData = {
     title: 'Wet Floor Sign',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cwuzkkgiia.cloudimg.io/https://www.topregal.us/out/pictures/generated/product/1/1600_1100_100/208926_222289_US_Aufsteller-Wet-Floor.jpg?w=1600&h=1100&org_if_sml=1',
+    image: 'https://images.sssafetysolutions.pk/images/external/9a54511bcb77-208926-222289-us-aufsteller-wet-floor.jpg',
     desc: 'Wet Floor Sign warns pedestrians of slippery surfaces to prevent falls.\n' +
           'Bright yellow color with bold "Wet Floor" text and universal pictogram.\n' +
           'Foldable A-frame design for stable freestanding placement.\n' +
@@ -4145,7 +4145,7 @@ export const productsData = {
     title: 'Ambulance with Medical Equipments',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ambulancemed.com/wp-content/uploads/2024/04/Ford-Van-Type-Ambulance-17-scaled.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/a315ebea6716-ford-van-type-ambulance-17-scaled.jpg',
     desc: 'Fully equipped Ambulance with Medical Equipments is built for rapid emergency medical response.\n' +
           'High-roof van chassis provides ample interior space for advanced life support.\n' +
           'Comprehensive medical kit includes oxygen, defibrillator, suction, trauma bag, and stretcher.\n' +
@@ -4170,7 +4170,7 @@ export const productsData = {
     title: 'Fire Fighting Bike',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://lexipol.brightspotcdn.com/dims4/default/73178de/2147483647/strip/true/crop/533x300+34+0/resize/1000x563!/quality/90/?url=https%3A%2F%2Fk1-prod-lexipol.s3.us-east-2.amazonaws.com%2Fbrightspot%2Fe5%2Ffc%2F686a42d90c497265dcf789678402%2Ffirebike.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/01ffdd0fa692-90.png',
     desc: 'Fire Fighting Bike enables ultra-fast response in congested urban areas and narrow streets.\n' +
           'Powerful engine with off-road capability reaches fire scenes quicker than trucks.\n' +
           'Compact water tank and foam system for initial fire attack and knockdown.\n' +
@@ -4195,7 +4195,7 @@ export const productsData = {
     title: 'Fire service',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.piercemfg.com/hubfs/Blog/Blog%20-%20Fire%20Trucks%20and%20Features%20That%20Best%20Serve%20Rural%20Markets/rural-fire-trucks-featured.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/884e25d5b6f8-rural-fire-trucks-featured.jpg',
     desc: 'Fire Service Vehicle is a versatile pumper and rescue truck for rural and suburban areas.\n' +
           'Large water tank and high-flow pump deliver strong firefighting capability.\n' +
           '4x4 chassis ensures access to off-road and difficult terrain.\n' +
@@ -4220,7 +4220,7 @@ export const productsData = {
     title: 'Fire Truck',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://firesafetyusa.com/cdn/shop/files/FullSizeRender.jpg?v=1738699031&width=3600',
+    image: 'https://images.sssafetysolutions.pk/images/external/aadd95cfaab4-fullsizerender.jpg',
     desc: 'Fire Truck is a full-size pumper designed for high-volume urban firefighting.\n' +
           'Large water tank, powerful pump, and extensive hose bed capacity.\n' +
           'Aerial ladder or platform option for high-rise and rescue operations.\n' +
@@ -4245,7 +4245,7 @@ export const productsData = {
     title: 'Suzuki Bolan',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://aeworkspvtltd.com/public/assets/images/ambulance4.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/a0a1624004b4-ambulance4.webp',
     desc: 'Suzuki Bolan modified as a rapid response and rescue van offers compact versatility.\n' +
           'Lightweight and fuel-efficient for quick navigation in dense traffic.\n' +
           'Custom interior with medical cabinets, stretcher mount, and oxygen system.\n' +
@@ -4270,7 +4270,7 @@ export const productsData = {
     title: 'Toyota Hi Lux',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://professionalvan.com/wp-content/uploads/2020/06/Toyota-Hilux-West-Yorkshire-Fire-and-Rescue-Service-2020-Professional-Pickup-and-4x4-01.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/fca57d242952-toyota-hilux-west-yorkshire-fire-and-res.jpg',
     desc: 'Toyota Hi Lux modified as Fire & Rescue Pickup is rugged and highly capable.\n' +
           '4x4 drivetrain excels on rough terrain, mud, and off-road access.\n' +
           'Reinforced bed with water tank, foam system, and tool storage.\n' +
@@ -4295,7 +4295,7 @@ export const productsData = {
     title: 'Toyota Hi Roof Ambulance',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://mena.rmaspecialvehicles.com/wp-content/uploads/2025/03/Toyota-Hiace-4x4-Ambulance-2.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/738673f4d629-toyota-hiace-4x4-ambulance-2.jpg',
     desc: 'Toyota Hi Roof Ambulance provides spacious patient care and medical equipment area.\n' +
           'High-roof Hiace chassis allows standing room inside for paramedics.\n' +
           'Fully equipped with stretcher, oxygen, defibrillator, suction, and trauma kits.\n' +
@@ -4320,7 +4320,7 @@ export const productsData = {
     title: 'Water Bowser',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.csctrucks.com/uploads/21798/info/p20250414171401c0157.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/cac837e26f83-p20250414171401c0157.jpg',
     desc: 'Water Bowser (tanker) supplies large volumes of water for firefighting in hydrant-scarce areas.\n' +
           'Capacity from 5,000L to 20,000L with durable stainless or mild steel tank.\n' +
           'High-flow pump and multiple discharge outlets for rapid water delivery.\n' +
@@ -4345,7 +4345,7 @@ export const productsData = {
     title: 'Water Rescue Vehicle',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://images.unsplash.com/photo-1544620347-c4fd70a6a1c4',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/water-rescue-vehicle.webp',
     desc: 'Water Rescue Vehicle is specialized for flood, river, and swiftwater emergency response.\n' +
           'Amphibious or high-ground-clearance chassis for flooded and wet terrain.\n' +
           'Inflatable or rigid-hull boat with outboard motor stored onboard.\n' +
@@ -4375,7 +4375,7 @@ export const productsData = {
         title: 'Optical Smoke Detector & Fire Alarm Sensor | Home & Commercial Safety Pakistan',
         price: 2200,
         originalPrice: 2800,
-        image: '/images/products/infographics/optical-smoke-detector-sensor.jpg',
+        image: 'https://images.sssafetysolutions.pk/images/products/infographics/optical-smoke-detector-sensor.jpg',
         desc: 'The High-Sensitivity Optical Smoke Detector and Photoelectric Fire Alarm Sensor provides rapid early-warning detection of smoldering fires and airborne smoke particles. Built with advanced infrared photoelectric chamber technology, an omnidirectional 360-degree smoke entry design, and a loud 85dB built-in piezoelectric buzzer. Features an ultra-bright flashing red alarm LED, anti-dust / insect-proof mesh barrier, and automatic drift compensation to prevent false alarms. Fully compatible with all 2-wire and 4-wire conventional fire alarm panels, or operates as a standalone battery-powered smoke alarm. Certified to EN 54-7 and UL 268 standards. Widely deployed across corporate offices, factories, hospitals, school campuses, residential homes, and commercial warehouses in Pakistan. S.S Safety Solutions provides top-tier smoke detector units at unbeatable wholesale prices in Pakistan with complete technical consultation.',
         tagsLine: 'Tags: smoke detector, smoke detector pakistan, smoke detector price in pakistan, fire alarm system, optical smoke detector, photoelectric smoke detector, fire sensor pakistan, smoke alarm',
         tags: ["smoke detector", "smoke detector pakistan", "smoke detector price in pakistan", "fire alarm system", "optical smoke detector", "photoelectric smoke detector", "fire sensor pakistan", "smoke alarm"],
@@ -4388,7 +4388,7 @@ export const productsData = {
     title: 'ALPHA 2 – 2 zones fire detection conventional panel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://innxeon.com/wp-content/uploads/2025/09/Conventional-Fire-Alarm-Control-Panel-Wiring-Diagram.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/d26634fc411c-conventional-fire-alarm-control-panel-wi.webp',
     desc: 'ALPHA 2 is a compact 2-zone conventional fire detection control panel designed for small premises.\n' +
           'Simple LED display shows zone status, faults, and alarm conditions clearly.\n' +
           'Supports standard smoke, heat, and manual call point detectors.\n' +
@@ -4414,7 +4414,7 @@ export const productsData = {
     title: 'AVS2000-R Sound',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ampac.net/wp-content/uploads/2017/02/I.S.-Sounder-Beacon.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/bd5d50718c3c-i-s-sounder-beacon.png',
     desc: 'AVS2000-R Sound is a high-output conventional fire alarm sounder for clear audible alerts.\n' +
           'Up to 105 dB(A) sound level ensures warning is heard in noisy environments.\n' +
           'Multiple selectable tones including continuous, pulsed, and sweeping patterns.\n' +
@@ -4440,7 +4440,7 @@ export const productsData = {
     title: 'HEPHAIS 1600-400-L',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.hochikiamerica.com/wp-content/uploads/2023/06/FireNET-Latitude.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/hephais-1600-400-l.jpg',
     desc: 'HEPHAIS 1600-400-L (FireNET Latitude) is a high-end addressable fire alarm control panel.\n' +
           'Supports up to 400 addresses per loop with multiple loop options.\n' +
           'Large color touchscreen interface for intuitive operation and status viewing.\n' +
@@ -4465,7 +4465,7 @@ export const productsData = {
     title: 'OA05 Intelligent Optical Smoke Detector',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.argussecurity.it/wp-content/uploads/2021/08/8d40d6fc1e4ef07.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7d910cf3b71d-8d40d6fc1e4ef07.jpg',
     desc: 'OA05 Intelligent Optical Smoke Detector uses advanced sensing for precise detection.\n' +
           'Addressable protocol allows exact location identification on panel.\n' +
           'High-sensitivity optical chamber detects smoldering fires early.\n' +
@@ -4490,7 +4490,7 @@ export const productsData = {
     title: 'Relay beam detector',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.ornicom.com/images/stories/virtuemart/product/Detecteur_a_Rayo_4f79b1d91d4bd.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/75de7a9fc722-detecteur-a-rayo-4f79b1d91d4bd.png',
     desc: 'Relay Beam Detector uses reflective infrared beam for large-area smoke detection.\n' +
           'Single unit transmitter/receiver with reflector for easy installation.\n' +
           'Coverage up to 100m with automatic alignment compensation.\n' +
@@ -4515,7 +4515,7 @@ export const productsData = {
     title: 'Remote user interface panel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://honeywell.scene7.com/is/image/Honeywell65/HBT-Fire-ANN-80-STRAIGHT-HiRes1',
+    image: 'https://images.sssafetysolutions.pk/images/external/7c98c0dc9c0a-hbt-fire-ann-80-straight-hires1.webp',
     desc: 'Remote User Interface Panel provides system status and control at additional locations.\n' +
           'Mimics main fire panel display with LED zone indicators and LCD text.\n' +
           'Allows acknowledge, silence, reset, and disable functions remotely.\n' +
@@ -4540,7 +4540,7 @@ export const productsData = {
     title: 'Vesta Stan Alone Smoke Detector',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://innxeon.com/wp-content/uploads/2025/07/S-9102N.-Angle-1.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/eb8ed236f7be-s-9102n-angle-1.png',
     desc: 'Vesta Stand Alone Smoke Detector operates independently with battery power.\n' +
           'Photoelectric sensor detects smoldering fires with high reliability.\n' +
           'Loud 85 dB piezo alarm alerts occupants when smoke is detected.\n' +
@@ -4565,7 +4565,7 @@ export const productsData = {
     title: 'wireless Optical Smoke Detector',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ampac.net/wp-content/uploads/2023/04/Reach-Wireless-Optical-Smoke-Detector-new-picture.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/244cfad261a5-reach-wireless-optical-smoke-detector-ne.png',
     desc: 'Wireless Optical Smoke Detector eliminates wiring for flexible installation.\n' +
           'Photoelectric chamber detects smoldering fires with low false alarms.\n' +
           'Long-range wireless mesh network for reliable communication.\n' +
@@ -4590,7 +4590,7 @@ export const productsData = {
     title: 'Conventional Optical smoke detector (UL Listed)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img001.video2b.com/906/file_01631940328957.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/65f4e6e9b236-file-01631940328957.jpg',
     desc: 'Conventional Optical Smoke Detector with UL Listing ensures trusted performance.\n' +
           'Photoelectric sensing detects visible smoke particles from smoldering fires.\n' +
           'Low-profile design with LED alarm indicator for easy status viewing.\n' +
@@ -4615,7 +4615,7 @@ export const productsData = {
     title: 'Addressable Optical Smoke Detector (UL Listed)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://honeywell.scene7.com/is/image/Honeywell65/hbt-Security-P1907343-primaryimage',
+    image: 'https://images.sssafetysolutions.pk/images/external/3b34eb117572-hbt-security-p1907343-primaryimage.webp',
     desc: 'Addressable Optical Smoke Detector with UL Listing provides pinpoint location.\n' +
           'Photoelectric sensor detects smoldering fires with high accuracy.\n' +
           'Unique address allows exact identification on control panel.\n' +
@@ -4640,7 +4640,7 @@ export const productsData = {
     title: 'TX7100 Intelligent Addressable Optical Smoke Detector',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://apollo-fire.co.uk/wp-content/uploads/2025/10/E0000411_0001.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/804fd3d03161-e0000411-0001.jpg',
     desc: 'TX7100 Intelligent Addressable Optical Smoke Detector uses microprocessor technology.\n' +
           'Advanced optical sensing for fast detection of smoldering fires.\n' +
           'Automatic drift compensation maintains sensitivity over time.\n' +
@@ -4665,7 +4665,7 @@ export const productsData = {
     title: 'TX7004 Intelligent Fire Alarm Contro Panel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img.alicdn.com/imgextra/i3/6000000007376/O1CN01KWvCv824MG82ZOeCi_!!6000000007376-0-tbvideo.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/03b220bcff76-o1cn01kwvcv824mg82zoeci-6000000007376-0-.jpg',
     desc: 'TX7004 Intelligent Fire Alarm Control Panel supports 4 loops with full addressable capability.\n' +
           'Large color touchscreen display shows graphical maps, zone status, and event history.\n' +
           'Up to 200 addresses per loop for high-density installations.\n' +
@@ -4690,7 +4690,7 @@ export const productsData = {
     title: 'TX7002 Intelligent Fire Alarm Control Panel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.lltsecurity.com/ups/products/packing1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/34d88c6a546f-packing1.jpg',
     desc: 'TX7002 Intelligent Fire Alarm Control Panel is a powerful 2-loop addressable system.\n' +
           'Supports up to 200 devices per loop with flexible configuration.\n' +
           'Color LCD display provides clear event details, device status, and diagnostics.\n' +
@@ -4715,7 +4715,7 @@ export const productsData = {
     title: 'Fire Resistance Cable 3 Core 1.5mm LPCB Certified',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/2f0j00yqhYRETdYpbe/Fire-Resistance-2-Core-X-1-5mm2-Fire-Alarm-Cable.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/d497928c0d78-fire-resistance-2-core-x-1-5mm2-fire-ala.webp',
     desc: 'Fire Resistance Cable 3 Core 1.5mm LPCB Certified maintains circuit integrity during fire.\n' +
           'Enhanced insulation withstands 830°C for 120 minutes (PH120 rating).\n' +
           'Low smoke zero halogen (LSZH) sheath reduces toxic fumes.\n' +
@@ -4740,7 +4740,7 @@ export const productsData = {
     title: 'Fire Resistance Cable 2 Core 1.5mm UL Listed Certified',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.prod.website-files.com/65587e079e315820aa5d3b65/685126c0dd6c482646156846_nav-image9.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/65dfd3ff9aeb-685126c0dd6c482646156846-nav-image9.jpg',
     desc: 'Fire Resistance Cable 2 Core 1.5mm UL Listed Certified ensures circuit survival in fire.\n' +
           'UL 2196 certified for 2-hour fire resistive performance.\n' +
           'Low smoke zero halogen jacket minimizes toxic gas emission.\n' +
@@ -4765,7 +4765,7 @@ export const productsData = {
     title: 'Extinguishant hold off/abort button, single gang',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://apollo-fire.co.uk/wp-content/uploads/2025/10/E0000411_0001.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/804fd3d03161-e0000411-0001.jpg',
     desc: 'Extinguishant Hold Off/Abort Button allows manual override of gas suppression release.\n' +
           'Single-gang flush or surface mount with red mushroom head for visibility.\n' +
           'Momentary or latching operation depending on system configuration.\n' +
@@ -4790,7 +4790,7 @@ export const productsData = {
     title: 'Multisensor (Optical smoke & Heat) detector HEAD ONLY (Xpert card Style- )- LPCB APPROVED',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.fike.com/wp-content/uploads/2020/07/SHP-PRO.png',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/multisensor-optical-smoke-heat-detector-head-only-xpert-card-style-lpcb-approved.jpg',
     desc: 'Multisensor Detector Head (Optical + Heat) with Xpert card style offers dual detection.\n' +
           'Combines photoelectric smoke and fixed/rate-of-rise heat sensing.\n' +
           'LPCB approved for high reliability in challenging environments.\n' +
@@ -4815,7 +4815,7 @@ export const productsData = {
     title: '3 zone Fire Extinguishant control panel (to BS/EN12094-1) c/w 3A EN54-4 PSU & 128 x64 pixel graphical LCD display. LPCB Approved',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.hochikiamerica.com/wp-content/uploads/2020/07/Input-Output-Module.png',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/3-zone-fire-extinguishant-control-panel-to-bs-en12094-1-c-w-3a-en54-4-psu-128-x64-pixel-graphical-lcd-display-lpcb-approved.jpg',
     desc: '3-Zone Fire Extinguishant Control Panel meets BS EN12094-1 for gas suppression systems.\n' +
           'Graphical LCD display shows detailed status, countdown, and fault information.\n' +
           '3A EN54-4 power supply with battery backup for reliable operation.\n' +
@@ -4840,7 +4840,7 @@ export const productsData = {
     title: 'Input/Output unit with Back Box & with built-in 20 devices isolator- LPCB APPROVED',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://contextplus.co.uk/wp-content/uploads/2019/06/FF516.IMG_SLM.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/28543d4a52fc-ff516-img-slm.jpg',
     desc: 'Input/Output Unit with 20-device isolator provides flexible control and monitoring.\n' +
           'LPCB approved for use in addressable fire alarm loops.\n' +
           'Single input monitors switches, flow switches, or contacts.\n' +
@@ -4865,7 +4865,7 @@ export const productsData = {
     title: '16 zone MFP fire panel expandable to 28',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img001.video2b.com/906/file_01639530785635.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7aa188a78948-file-01639530785635.jpg',
     desc: '16-Zone MFP Fire Panel is expandable up to 28 zones for growing installations.\n' +
           'Conventional design with clear zone LED indicators and fault display.\n' +
           'Built-in sounder circuits with selectable tones and delay options.\n' +
@@ -4890,7 +4890,7 @@ export const productsData = {
     title: 'Fire Alarm System CP100 – 6 Zone Conventional FACP Fire Alarm Control Panel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.vedardsecurity.com/images/alarm%20panel/CP1004.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/fire-alarm-system-cp100-6-zone-conventional-facp-fire-alarm-control-panel.webp',
     desc: 'CP100 6-Zone Conventional FACP is a cost-effective fire alarm control panel.\n' +
           '6 detection zones with individual LED status indicators.\n' +
           'Built-in sounder circuits and selectable alarm tones.\n' +
@@ -4915,7 +4915,7 @@ export const productsData = {
     title: 'Fire Alarm System CP100 – 4 Zone Conventional FACP Fire Alarm Control Panel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.cctvpinoy.com/wp-content/uploads/2023/01/AW-CFP2166-2C.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/33423d05129d-aw-cfp2166-2c.jpg',
     desc: 'CP100 4-Zone Conventional FACP is a compact and affordable fire panel.\n' +
           '4 detection zones with clear LED zone status indicators.\n' +
           'Integrated sounder circuits with adjustable tones.\n' +
@@ -4940,7 +4940,7 @@ export const productsData = {
     title: 'Fire Alarm System CP100 – 2 Zone Conventional FACP Fire Alarm Control Panel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://s7d1.scene7.com/is/image/Honeywell65/hbt-fire-p1907192-300-series-photoelectric-smoke-detector-primaryimage',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/fire-alarm-system-cp100-2-zone-conventional-facp-fire-alarm-control-panel.webp',
     desc: 'CP100 2-Zone Conventional FACP is the smallest and most economical panel in the range.\n' +
           '2 detection zones with individual LED status lights.\n' +
           'Built-in sounder circuit for direct siren connection.\n' +
@@ -4965,7 +4965,7 @@ export const productsData = {
     title: 'Ce List Photoelectronic Smoke Detector',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://buildings.honeywell.com/content/dam/honeywellbt/hbt/fire/images/products/detectors/5151.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/ce-list-photoelectronic-smoke-detector.webp',
     desc: 'CE Listed Photoelectronic Smoke Detector offers dependable smoke sensing.\n' +
           'Photoelectric chamber detects smoldering fires with good stability.\n' +
           'Low-profile design with bright LED alarm indicator.\n' +
@@ -4990,7 +4990,7 @@ export const productsData = {
     title: 'Rate Of Rise Heat Detector | SEC RTD',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img001.video2b.com/906/file_01632118585796.jpg?x-oss-process=image/resize,m_lfit,w_768/format,webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/63dc3c8193a5-file-01632118585796.jpg',
     desc: 'Rate of Rise Heat Detector SEC RTD responds quickly to rapid temperature increases.\n' +
           'Detects fast-developing fires before smoke becomes visible.\n' +
           'Fixed temperature element provides backup protection.\n' +
@@ -5015,7 +5015,7 @@ export const productsData = {
     title: 'Conventional Fire Alarm System Strobe Sounder Alarm Siren',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/images/g/yKUAAOSw8d9Uu1QL/s-l1200.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/cef2ebd63ff9-s-l1200.jpg',
     desc: 'Conventional Fire Alarm Strobe Sounder combines audible and visual alerts.\n' +
           'High-intensity strobe with 1 Hz flash rate for maximum visibility.\n' +
           'Loud 95–105 dB sounder with multiple selectable tones.\n' +
@@ -5045,7 +5045,7 @@ export const productsData = {
     title: '8 LINK',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.liftingsafety.co.uk/images/product/5591/average/fall-arrest-traveller.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/dd6b5e56fb35-fall-arrest-traveller.webp',
     desc: '8 Link is a robust fall arrest traveller for horizontal lifeline systems.\n' +
           'Constructed from high-tensile steel with corrosion-resistant coating.\n' +
           'Dual stainless steel rollers ensure smooth, low-friction travel along cable.\n' +
@@ -5070,7 +5070,7 @@ export const productsData = {
     title: 'ACCESSORY BELT',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/513YjrIuwuL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/f2bbfaf9f70b-513yjriuwul.jpg',
     desc: 'Accessory Belt adds tool-carrying capacity to any full-body fall arrest harness.\n' +
           'Wide padded lumbar support minimizes back strain during extended wear.\n' +
           'Multiple reinforced D-rings and gear loops for lanyards, tools, and pouches.\n' +
@@ -5095,7 +5095,7 @@ export const productsData = {
     title: 'ADJUSTABLE LANYARD',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img.directindustry.com/images_di/photo-g/31865-4654491.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/e4476956f632-31865-4654491.jpg',
     desc: 'Adjustable Lanyard offers variable length from 0.5 m to 2 m for work positioning.\n' +
           'Integrated shock absorber limits impact force to under 6 kN in case of fall.\n' +
           'Smooth cam-lock adjuster allows quick, secure length changes under load.\n' +
@@ -5120,7 +5120,7 @@ export const productsData = {
     title: 'ANCHORAGE CONNECTOR',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-bh2eowrnub/images/stencil/1280x1280/products/3584/4476/4548743__26695.1647383331.png?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/18a009138742-4548743-26695-1647383331.png',
     desc: 'Anchorage Connector creates a secure, rated attachment point for fall protection.\n' +
           '5,000 lb (22 kN) minimum breaking strength steel D-ring or O-ring.\n' +
           'Corrosion-resistant zinc plating or stainless steel for long life.\n' +
@@ -5145,7 +5145,7 @@ export const productsData = {
     title: 'Best Harness',
     price: 'Contact for Price',
     originalPrice: null,
-    image: '/images/products/infographics/best-harness.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/infographics/best-harness.jpg',
     desc: 'Best Harness is a premium full-body fall arrest harness built for comfort and performance.\n' +
           'Five-point adjustment system with quick-connect buckles for fast donning.\n' +
           'Padded shoulder straps and wide lumbar belt reduce pressure and fatigue.\n' +
@@ -5170,7 +5170,7 @@ export const productsData = {
     title: 'COBRA-D UNIFORM RAPPEL BELT',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.cmcpro.com/wp-content/uploads/wd/products/20242X_Uniform_Rappel_Belt_01.jpg?ver=1692515948',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/cobra-d-uniform-rappel-belt.webp',
     desc: 'COBRA-D Uniform Rappel Belt is built for rescue, tactical rappelling, and rope access.\n' +
           'COBRA quick-release buckle allows fast, secure fastening under stress.\n' +
           'Padded waist belt with lumbar support for comfort during long rappels.\n' +
@@ -5195,7 +5195,7 @@ export const productsData = {
     title: 'Connecting Device',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.mazzellacompanies.com/wp-content/uploads/2021/05/article-fall-protection-common-terms-systems-osha-regulations-lanyards.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/c906961d30a0-article-fall-protection-common-terms-sys.jpg',
     desc: 'Connecting Device is the critical link between harness and anchorage in fall arrest.\n' +
           'Available as shock-absorbing lanyards or self-retracting lifelines (SRL).\n' +
           'Energy absorber limits fall arrest forces to safe levels (≤6 kN).\n' +
@@ -5220,7 +5220,7 @@ export const productsData = {
     title: 'Decent and Rescue Kit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://syndicate.synthrone.com/ce0gp5ri2yb3/V100324139/latest/assets/85026.png',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/descent-and-rescue-kit.png',
     desc: 'Descent and Rescue Kit enables safe controlled descent and victim rescue.\n' +
           '8 mm static kernmantle rope with auto-locking descender device.\n' +
           'Full-body harness with front and dorsal attachment points.\n' +
@@ -5245,7 +5245,7 @@ export const productsData = {
     title: 'FALL PROTECTION KIT',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://us.evocdn.io/supplier/catalog/1252/product/original/hw-TFPK-6U6FTAK.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/d9aabc571d63-hw-tfpk-6u6ftak.jpg',
     desc: 'Fall Protection Kit delivers a complete ready-to-work fall arrest solution.\n' +
           'Full-body harness with quick-connect buckles and padded straps.\n' +
           '6 ft (1.8 m) shock-absorbing lanyard with double-locking snap hooks.\n' +
@@ -5270,7 +5270,7 @@ export const productsData = {
     title: 'Fall Tech Harness',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/00/s/MTIwMFgxNTk5/z/yPIAAOSwBhRi8bK3/$_57.JPG?set_id=880000500F',
+    image: 'https://images.sssafetysolutions.pk/images/external/3d65ca083ff4-57.jpg',
     desc: 'Fall Tech Harness is a professional-grade full-body fall arrest harness.\n' +
           'Tongue buckle leg straps and quick-connect chest strap for fast fitting.\n' +
           'Padded shoulder straps and breathable back pad for extended comfort.\n' +
@@ -5295,7 +5295,7 @@ export const productsData = {
     title: 'FIRE RESCUE HARNESS',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.cmcpro.com/wp-content/uploads/wd/products/501108_Rescuer_Personal_Kit-scaled.jpg?ver=1667434608',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/fire-rescue-harness.jpg',
     desc: 'Fire Rescue Harness is engineered for rapid victim extraction and rescuer safety.\n' +
           'Quick-donning full-body design with fast-adjust buckles.\n' +
           'Multiple D-rings: dorsal, front, and side for versatile attachment.\n' +
@@ -5320,7 +5320,7 @@ export const productsData = {
     title: 'HANDLED ASCENDERS',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://rocorescue.com/wp-content/uploads/2021/01/B17ARA-Ascension-right-focus-3_LowRes.jpeg',
+    image: 'https://images.sssafetysolutions.pk/images/external/47af7bb2d8ed-b17ara-ascension-right-focus-3-lowres.jpeg',
     desc: 'Handled Ascenders enable efficient, secure rope climbing for work and rescue.\n' +
           'Ergonomic handle with thumb rest reduces hand fatigue during ascent.\n' +
           'Toothed cam grips ropes from 8–13 mm securely under load.\n' +
@@ -5345,7 +5345,7 @@ export const productsData = {
     title: 'HARNESS COMBO',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.jimslimstools.com/Images/products/Safewaze/FFS-0193030.png',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/harness-combo.jpg',
     desc: 'Harness Combo is a complete fall arrest package with harness and lanyard.\n' +
           'Full-body harness featuring quick-connect buckles and padded straps.\n' +
           '6 ft shock-absorbing lanyard with double-locking snap hooks.\n' +
@@ -5370,7 +5370,7 @@ export const productsData = {
     title: 'Harness Mounted Self Retracting Life Line',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sbc-content.s3.amazonaws.com/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/H/o/How_does_a_Self-Retracting_Lifeline_Work-_1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6c17f7f91038-how-does-a-self-retracting-lifeline-work.jpg',
     desc: 'Harness Mounted Self Retracting Lifeline (SRL) attaches directly to dorsal D-ring.\n' +
           'Automatic retraction eliminates slack and trip hazards.\n' +
           'Internal energy absorber limits fall arrest forces to safe levels.\n' +
@@ -5395,7 +5395,7 @@ export const productsData = {
     title: 'hock-Absorbing Lanyard',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://reliable-electric.com/media/catalog/product/cache/dd4850ad4231b6306bceadf38a0bbeed/1/2/1247553.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/hock-absorbing-lanyard.jpg',
     desc: 'Shock-Absorbing Lanyard limits fall arrest forces to protect the user.\n' +
           'Tear-away energy absorber deploys to keep forces below 6 kN.\n' +
           'Double-locking snap hooks or scaffold hooks at each end.\n' +
@@ -5420,7 +5420,7 @@ export const productsData = {
     title: 'LADDER BELT',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.shgcdn.com/4ff8179f-3f32-4a39-ba84-dca3f664c991/-/format/auto/-/preview/3000x3000/-/quality/lighter/',
+    image: 'https://images.sssafetysolutions.pk/images/external/f12e519bdfa5-lighter.jpg',
     desc: 'Ladder Belt provides work positioning and restraint on ladders and poles.\n' +
           'Wide padded belt with quick-release buckle for fast use.\n' +
           'Adjustable side D-rings for rope or strap attachment.\n' +
@@ -5445,7 +5445,7 @@ export const productsData = {
     title: 'LANYARD',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn4.volusion.store/mmmar-lwpuu/v/vspfiles/photos/21300-2.jpg?v-cache=1556100796',
+    image: 'https://images.sssafetysolutions.pk/images/external/c332767633a3-21300-2.jpg',
     desc: 'Lanyard is a standard fixed-length fall arrest connecting device.\n' +
           '1.8 m or 2 m length with shock-absorbing inner core.\n' +
           'Limits fall arrest forces to under 6 kN for user safety.\n' +
@@ -5470,7 +5470,7 @@ export const productsData = {
     title: 'LIFESAVER VICTIM CHEST HARNESS',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.cmcpro.com/wp-content/uploads/wd/products/500108_Victim_Pick-Off_Kit-1024x791.jpg?ver=1667516333',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/lifesaver-victim-chest-harness.jpg',
     desc: 'Lifesaver Victim Chest Harness enables safe and rapid victim extraction.\n' +
           'Quick-donning chest harness with fast-adjust buckles.\n' +
           'Multiple attachment points for rope, stretcher, or drag strap.\n' +
@@ -5495,7 +5495,7 @@ export const productsData = {
     title: 'Load Arrestor',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.ashsafety.com/images/products/loadArrestor/la-10.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/load-arrestor.jpg',
     desc: 'Load Arrestor automatically stops falling loads to prevent injury or damage.\n' +
           'Self-retracting cable with inertial locking mechanism.\n' +
           'Capacity from 300 kg to 2000 kg depending on model.\n' +
@@ -5520,7 +5520,7 @@ export const productsData = {
     title: 'Protecta Pro Harness',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.worksitesafety.ca/app/20231129092559/Protecta-Pro-Full-Body-Harness-Class-A.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/f10a14ba0613-protecta-pro-full-body-harness-class-a.png',
     desc: 'Protecta Pro Harness is a durable full-body fall arrest harness.\n' +
           'Tongue buckle leg straps and quick-connect chest strap for fast fit.\n' +
           'Padded shoulder straps and back pad for all-day comfort.\n' +
@@ -5545,7 +5545,7 @@ export const productsData = {
     title: 'RANGER HARNESS',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.columbussupply.com/wp-content/uploads/2021/03/w-out_RangerQuickHarness_05-600x487.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/148e9f621969-w-out-rangerquickharness-05-600x487.png',
     desc: 'Ranger Harness is a rugged full-body fall arrest harness for tough conditions.\n' +
           'Quick-connect buckles and adjustable straps for fast donning.\n' +
           'Padded back pad and shoulder straps reduce fatigue.\n' +
@@ -5570,7 +5570,7 @@ export const productsData = {
     title: 'Safety Harness',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.worksitesafety.ca/app/20230111142657/CHK201-Main-Image.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/538170570ad1-chk201-main-image.jpg',
     desc: 'Safety Harness is a general-purpose full-body fall arrest harness.\n' +
           'Adjustable leg and shoulder straps with tongue or quick-connect buckles.\n' +
           'Dorsal D-ring for standard fall arrest connection.\n' +
@@ -5595,7 +5595,7 @@ export const productsData = {
     title: 'Safety Lane Yard',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ils.org.uk/wordpress/wp-content/uploads/2023/11/1.-WHAT-IS-A-FALL-ARREST-SYSTEM.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/a1c1d6795d49-1-what-is-a-fall-arrest-system.jpg',
     desc: 'Safety Lanyard is a standard connecting device for fall arrest systems.\n' +
           'Fixed-length 1.8 m or 2 m webbing with energy-absorbing core.\n' +
           'Limits fall arrest forces to safe levels (≤6 kN).\n' +
@@ -5620,7 +5620,7 @@ export const productsData = {
     title: 'SELF RETRACTING LIFELINE',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.engineeredfallprotection.com/images/guardian-diablo-side-extended-view-thumb.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/15a2748fe491-guardian-diablo-side-extended-view-thumb.jpg',
     desc: 'Self Retracting Lifeline (SRL) automatically retracts to eliminate slack.\n' +
           'Internal energy absorber limits fall arrest forces to under 6 kN.\n' +
           'Steel or Kevlar cable lengths from 3 m to 20 m.\n' +
@@ -5645,7 +5645,7 @@ export const productsData = {
     title: 'SHOCK ABSORBER',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://blog.falltech.com/hubfs/Free%20Fall%20Clearance%20EAL%20v2%203-21.svg',
+    image: 'https://images.sssafetysolutions.pk/images/external/72a662539d97-free-20fall-20clearance-20eal-20v2-203-2.svg',
     desc: 'Shock Absorber is a standalone energy-absorbing device for fall arrest.\n' +
           'Tear-web or rip-stitch design deploys to limit forces to ≤6 kN.\n' +
           'Compatible with fixed lanyards, rope grabs, and positioning lines.\n' +
@@ -5670,7 +5670,7 @@ export const productsData = {
     title: 'SPREADER BAR',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.ferno.com.au/media/0wxjnj0d/ferno-spreader-bar.jpg?rmode=max&width=1000&height=1000',
+    image: 'https://images.sssafetysolutions.pk/images/external/8509423559d0-ferno-spreader-bar.jpg',
     desc: 'Spreader Bar is used in rescue to keep harness straps apart during lift.\n' +
           'Aluminum or steel bar with multiple attachment points.\n' +
           'Prevents compression injury to chest and shoulders during extraction.\n' +
@@ -5695,7 +5695,7 @@ export const productsData = {
     title: 'STEEL TWO-STAGE QUIK-LOK CARABINER',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://backyardziplines.com/cdn/shop/products/db_file_img_1654_1020x765_1400x_bbdc006d-3dc6-4f60-a206-322a994658db.jpg?v=1510163564',
+    image: 'https://images.sssafetysolutions.pk/images/external/af207ef743d0-db-file-img-1654-1020x765-1400x-bbdc006d.jpg',
     desc: 'Steel Two-Stage Quik-Lok Carabiner offers fast, secure connection.\n' +
           'Double-auto-locking gate with two-stage push-and-twist mechanism.\n' +
           'High-strength forged steel with zinc plating for corrosion resistance.\n' +
@@ -5720,7 +5720,7 @@ export const productsData = {
     title: 'TIE-BACK LANYARD',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-e163lt99/images/stencil/1280x1280/products/5012/10209/940B_6FTGN.jpg__14952.1470258364.jpg?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/a9e6428a4f83-940b-6ftgn-jpg-14952-1470258364.jpg',
     desc: 'Tie-Back Lanyard features large snap hook that wraps around beams and columns.\n' +
           'Eliminates need for separate anchorage connector in many situations.\n' +
           'Shock-absorbing inner core limits fall arrest forces to ≤6 kN.\n' +
@@ -5745,7 +5745,7 @@ export const productsData = {
     title: 'Tower Climbing Harness',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://pksafety.com/cdn/shop/articles/Blog_TowerClimbingHarnessFC_1_2f73d91f-1a63-445a-8e25-8d9b67be3658.png?v=1765860613&width=800',
+    image: 'https://images.sssafetysolutions.pk/images/external/d7e50241cebd-blog-towerclimbingharnessfc-1-2f73d91f-1.png',
     desc: 'Tower Climbing Harness is specialized for vertical work on towers and masts.\n' +
           'Multiple D-rings: dorsal, front, side, and waist for versatile positioning.\n' +
           'Padded shoulder straps and seat board for long-duration comfort.\n' +
@@ -5770,7 +5770,7 @@ export const productsData = {
     title: 'X-LARGE STEEL D CARABINER',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://myalphapak.com/cdn/shop/products/Large_carabiner.jpg?v=1581916103',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/x-large-steel-d-carabiner.webp',
     desc: 'X-Large Steel D Carabiner is designed for large connections and heavy loads.\n' +
           'Extra-wide gate opening for thick ropes, beams, and anchor points.\n' +
           'High-strength forged steel with auto-locking or screw-lock gate.\n' +
@@ -5795,7 +5795,7 @@ export const productsData = {
     title: 'Y-SHOK LANYARD',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-e163lt99/images/stencil/1280x1280/products/8154/21879/1342250__24663.1496234784.jpg?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/32a17d3cfcc4-1342250-24663-1496234784.jpg',
     desc: 'Y-Shok Lanyard provides dual anchorage with Y-shaped energy-absorbing design.\n' +
           'Two legs allow 100% tie-off – one leg always connected during movement.\n' +
           'Shock-absorbing pack limits fall forces to under 6 kN.\n' +
@@ -5825,7 +5825,7 @@ export const productsData = {
     title: 'Aluminize Fire Suit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://upload.wikimedia.org/wikipedia/commons/5/53/Fire_fighters_practice_with_spraying_equipment%2C_March_1981.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/edaf9d52fe55-fire-fighters-practice-with-spraying-equ.jpg',
     desc: 'Aluminized Fire Suit provides extreme radiant heat protection for high-temperature environments.\n' +
           'Multi-layer construction with aluminized outer fabric reflects up to 95% of radiant heat.\n' +
           'Inner thermal barrier and moisture barrier prevent heat transfer and steam burns.\n' +
@@ -5850,7 +5850,7 @@ export const productsData = {
     title: 'Chemical Disposable Dress',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.medicalkingfa.com/u_file/fileUpload/2025-06/26/2025062674074.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/334f39167c23-2025062674074.jpg',
     desc: 'Chemical Disposable Dress offers single-use protection against hazardous liquids and splashes.\n' +
           'Lightweight microporous or laminated fabric blocks chemicals and particulates.\n' +
           'Elastic cuffs, hood, and boot covers for full-body coverage.\n' +
@@ -5875,7 +5875,7 @@ export const productsData = {
     title: 'Chemical resistant suit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.kappler.com/img/main-suit-image.png',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/chemical-resistant-suit.png',
     desc: 'Chemical Resistant Suit provides full-body barrier against hazardous chemicals and gases.\n' +
           'Multi-layer fabric (PVC, neoprene, or Viton) resists permeation of acids, alkalis, and solvents.\n' +
           'Fully sealed seams and taped zippers prevent liquid ingress.\n' +
@@ -5900,7 +5900,7 @@ export const productsData = {
     title: 'Cold Suit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.occunomix.com/cdn/shop/files/c1a87d0f03a376083fe4ba676233.webp?v=1748446151',
+    image: 'https://images.sssafetysolutions.pk/images/external/561592bcc6b8-c1a87d0f03a376083fe4ba676233.webp',
     desc: 'Cold Suit delivers thermal insulation for extreme low-temperature environments.\n' +
           'Multi-layer design with synthetic insulation and windproof outer shell.\n' +
           'Water-repellent and breathable fabric prevents moisture buildup.\n' +
@@ -5925,7 +5925,7 @@ export const productsData = {
     title: 'Cotton Cover All',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://assets.fishersci.com/TFS-Assets/CCG/product-images/DSC01462-F.JPG-650.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/a7872a90b0ce-dsc01462-f-jpg-650.jpg',
     desc: 'Cotton Cover All provides basic protection against dirt, dust, and light splashes.\n' +
           'Breathable 100% cotton fabric for comfort in warm environments.\n' +
           'Full-length zipper front with snap closures for easy wear.\n' +
@@ -5950,7 +5950,7 @@ export const productsData = {
     title: 'Fire Entry suit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://upload.wikimedia.org/wikipedia/commons/5/53/Fire_fighters_practice_with_spraying_equipment%2C_March_1981.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/edaf9d52fe55-fire-fighters-practice-with-spraying-equ.jpg',
     desc: 'Fire Entry Suit allows brief entry into intense fire environments for rescue or shutdown.\n' +
           'Multi-layer aluminized outer shell reflects extreme radiant heat.\n' +
           'Nomex inner layers and thermal barrier protect against conductive heat.\n' +
@@ -5975,7 +5975,7 @@ export const productsData = {
     title: 'Fire fighting suit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-rv2sbmgv37/images/stencil/original/image-manager/veridian-firefighter-turnout-gear.jpg?t=1674655816',
+    image: 'https://images.sssafetysolutions.pk/images/external/cb52ea769713-veridian-firefighter-turnout-gear.jpg',
     desc: 'Fire Fighting Suit (turnout gear) protects firefighters during structural firefighting.\n' +
           'Three-layer system: outer shell, moisture barrier, and thermal liner.\n' +
           'Nomex, Kevlar, or PBI fabric resists flame, heat, and abrasion.\n' +
@@ -6000,7 +6000,7 @@ export const productsData = {
     title: 'Fire Retardant',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.hazchemsafety.com/wp-content/uploads/2023/03/flame-retardant-overalls-standards.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/d984615b4ae3-flame-retardant-overalls-standards.jpg',
     desc: 'Fire Retardant clothing resists ignition and self-extinguishes small flames.\n' +
           'Inherently flame-resistant fabrics like Nomex or treated cotton blends.\n' +
           'Coveralls, jackets, or pants with high-visibility reflective strips.\n' +
@@ -6025,7 +6025,7 @@ export const productsData = {
     title: 'Nomex Coverall',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.cgprotection.com/d/file/knowledge/2017-11-21/bb9fa2be4861b4e046c4ca75ce04b192.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/0de1a32d074b-bb9fa2be4861b4e046c4ca75ce04b192.webp',
     desc: 'Nomex Coverall is made from inherently flame-resistant Nomex fabric.\n' +
           'Does not melt, drip, or support combustion when exposed to flame.\n' +
           'Two-way zipper front with snap storm flap for secure closure.\n' +
@@ -6050,7 +6050,7 @@ export const productsData = {
     title: 'Rain Coat',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.safetywearhouse.net/media/catalog/product/cache/9c412636ba548b811054aafc7c3f6c07/rdi/rdi/portwest-s438-classic-raincoat-s438-c_1.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/a30287f9c91e-portwest-s438-classic-raincoat-s438-c-1.png',
     desc: 'Rain Coat provides waterproof protection against rain and light chemical splashes.\n' +
           'PVC-coated polyester fabric with welded seams for complete water resistance.\n' +
           'Attached hood with drawstring and storm flap over zipper.\n' +
@@ -6075,7 +6075,7 @@ export const productsData = {
     title: 'Rain Suit /Chemical Suit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61z0UOPJRDL.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/adb713f50e38-61z0uopjrdl.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg',
     desc: 'Rain Suit / Chemical Suit offers dual protection from water and light chemicals.\n' +
           'Heavy-duty PVC or PU-coated fabric with sealed seams.\n' +
           'Two-piece design (jacket + bib pants) for easy donning.\n' +
@@ -6100,7 +6100,7 @@ export const productsData = {
     title: 'reflective Jacket',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.hivissupply.com/media/wysiwyg/HVS_Landing_Pages/Category-Banner-Long-Coats-Parkas-MOB_-COLORCORRECTED.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/reflective-jacket.jpg',
     desc: 'Reflective Jacket provides high-visibility protection for low-light work environments.\n' +
           'Fluorescent background with wide retro-reflective strips on shoulders, sleeves, and torso.\n' +
           'Durable polyester or PU-coated fabric resists water and abrasion.\n' +
@@ -6129,7 +6129,7 @@ export const productsData = {
     title: 'Automatic Digital Bp Monitor',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/818uE57mT8L._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/2931aad292b0-818ue57mt8l-ac-uf1000-1000-ql80.jpg',
     desc: 'Automatic Digital BP Monitor delivers fast, accurate blood pressure readings in emergency settings.\n' +
           'One-touch operation with large backlit LCD display for quick viewing in low-light ambulances.\n' +
           'Oscillometric measurement technology ensures reliable systolic, diastolic, and pulse readings.\n' +
@@ -6154,7 +6154,7 @@ export const productsData = {
     title: 'Blood Pressure Monitor',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71BvvTFOFaL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/eda2365fa229-71bvvtfofal-ac-uf894-1000-ql80.jpg',
     desc: 'Blood Pressure Monitor is a compact, reliable device for rapid patient assessment in ambulances.\n' +
           'Fully automatic inflation and deflation for hands-free operation during transport.\n' +
           'Clear digital readout shows systolic, diastolic, pulse rate, and time stamp.\n' +
@@ -6179,7 +6179,7 @@ export const productsData = {
     title: 'Bp Apparatus',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.prestigemedical.com/products/gallery/882-th_01.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/bp-apparatus.webp',
     desc: 'BP Apparatus is a classic manual sphygmomanometer for accurate blood pressure measurement.\n' +
           'High-quality aneroid gauge with large, easy-to-read dial for quick readings.\n' +
           'Durable nylon cuff with Velcro closure fits adult arms comfortably.\n' +
@@ -6204,7 +6204,7 @@ export const productsData = {
     title: 'Cardiac Powerheart ST-G5 AED',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://tigermedical.com/cdn/shop/files/CARG5A-80A-P-20160827-144649-713_868x700.jpg?v=1756199670',
+    image: 'https://images.sssafetysolutions.pk/images/external/6c89fc744ab8-carg5a-80a-p-20160827-144649-713-868x700.jpg',
     desc: 'Cardiac Powerheart ST-G5 AED is a fully automatic defibrillator for sudden cardiac arrest.\n' +
           'Real-time CPR feedback guides rescuers on compression rate and depth.\n' +
           'Intuitive voice and visual prompts for easy use by laypersons or professionals.\n' +
@@ -6229,7 +6229,7 @@ export const productsData = {
     title: 'Diagnostic Wall Unit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://tigermedical.com/cdn/shop/files/AMIDS-ULG-CHFH-DXX--20191224-002949-177_868x700.jpg?v=1692087678',
+    image: 'https://images.sssafetysolutions.pk/images/external/fda5715c7bf0-amids-ulg-chfh-dxx-20191224-002949-177-8.jpg',
     desc: 'Diagnostic Wall Unit integrates essential tools for quick patient assessment in ambulances.\n' +
           'Includes otoscope, ophthalmoscope, thermometer, and BP gauge mounts.\n' +
           'Wall-mounted or portable design saves space in tight ambulance interiors.\n' +
@@ -6254,7 +6254,7 @@ export const productsData = {
     title: 'ECG Machine ST402',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.creative-sz.com/uploads/image/20230505/11/hand-held-ecg-reader.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/2a0e022a0a89-hand-held-ecg-reader.webp',
     desc: 'ECG Machine ST402 is a portable 12-lead electrocardiograph for ambulance use.\n' +
           'High-resolution color touchscreen displays real-time ECG waveforms.\n' +
           'Automatic interpretation with arrhythmia detection and STEMI alerts.\n' +
@@ -6279,7 +6279,7 @@ export const productsData = {
     title: 'Emergency Portable Suction Unit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-iesovaw/images/stencil/original/products/113/625/DUET-with-duet-content-charging-statement__34670.1729409923.png?c=2&imbypass=on&imbypass=on',
+    image: 'https://images.sssafetysolutions.pk/images/external/99dc140b1933-duet-with-duet-content-charging-statemen.png',
     desc: 'Emergency Portable Suction Unit clears airways quickly in pre-hospital care.\n' +
           'Powerful vacuum up to 600 mmHg for effective secretion removal.\n' +
           'Rechargeable battery or 12V vehicle power for continuous use.\n' +
@@ -6304,7 +6304,7 @@ export const productsData = {
     title: 'First Aid Ambulance Ventilator',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJwYXRoIjoiaGFtaWx0b24tbWVkaWNhbC1hZ1wvZmlsZVwvNkhUelk3U1o4WURFZWdTa0pRengucG5nIn0:hamilton-medical-ag:4jCKC4WWYw96vauJVopCcdRWA0YGg-p0hREfnRvinnQ?width=640&quality=50',
+    image: 'https://images.sssafetysolutions.pk/images/external/8d506feeec0d-eyjwyxroijoiagftawx0b24tbwvkawnhbc1hz1wv.png',
     desc: 'First Aid Ambulance Ventilator provides emergency mechanical ventilation on scene.\n' +
           'Simple controls with volume-controlled or pressure-controlled modes.\n' +
           'Built-in turbine for air supply – no oxygen tank required for basic use.\n' +
@@ -6329,7 +6329,7 @@ export const productsData = {
     title: 'PAD ST500P AED Defibrillator',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.redcross.org/content/dam/redcross/training-services/b2b/AEDs-Collage-updated-071823.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/b25761c5b28b-aeds-collage-updated-071823.jpg',
     desc: 'PAD ST500P AED Defibrillator is designed for public access and ambulance use.\n' +
           'Fully automatic or semi-automatic operation with clear voice prompts.\n' +
           'Biphasic waveform delivers effective shocks with low energy.\n' +
@@ -6354,7 +6354,7 @@ export const productsData = {
     title: 'Physio-Control Lifepak CR AED',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i1.wp.com/northwestmaritimeacademy.com/wp-content/uploads/2016/11/LPCRP_ffw.jpg?ssl=1',
+    image: 'https://images.sssafetysolutions.pk/images/external/1565f65f44c7-lpcrp-ffw.jpg',
     desc: 'Physio-Control Lifepak CR AED is a rugged, reliable defibrillator for emergency use.\n' +
           'Fully automatic shock delivery with simple 1-2-3 operation.\n' +
           'Biphasic waveform with escalating energy for better conversion rates.\n' +
@@ -6379,7 +6379,7 @@ export const productsData = {
     title: 'Portable Ambulance Ventilator 812A',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJwYXRoIjoiaGFtaWx0b24tbWVkaWNhbC1hZ1wvZmlsZVwvNkhUelk3U1o4WURFZWdTa0pRengucG5nIn0:hamilton-medical-ag:4jCKC4WWYw96vauJVopCcdRWA0YGg-p0hREfnRvinnQ?width=640&quality=50',
+    image: 'https://images.sssafetysolutions.pk/images/external/8d506feeec0d-eyjwyxroijoiagftawx0b24tbwvkawnhbc1hz1wv.png',
     desc: 'Portable Ambulance Ventilator 812A provides advanced ventilation in compact form.\n' +
           'Pressure-controlled and volume-controlled modes for adult and pediatric use.\n' +
           'Built-in compressor eliminates need for oxygen tanks in basic mode.\n' +
@@ -6404,7 +6404,7 @@ export const productsData = {
     title: 'Portable Biphasic AED Defibrillator',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.orthopedicdrills.com/wp-content/uploads/2020/03/Xpress-is-a-defibrillator-Monitor.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/portable-biphasic-aed-defibrillator.webp',
     desc: 'Portable Biphasic AED Defibrillator combines AED and manual defibrillation modes.\n' +
           'Biphasic truncated exponential waveform for effective shock delivery.\n' +
           'Color touchscreen for clear ECG display and operation guidance.\n' +
@@ -6434,7 +6434,7 @@ export const productsData = {
     title: 'BULLDOG PUPS SAFETY GLASSES',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.uvex-safety.com/blog/wp-content/uploads/2020/02/UK3-uai-2064x1378.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/2238e01a8bb6-uk3-uai-2064x1378.jpg',
     desc: 'Bulldog Pups Safety Glasses combine fun design with serious eye protection.\n' +
           'Impact-resistant polycarbonate lenses meet ANSI Z87.1 and EN166 standards.\n' +
           'UV400 protection blocks 99.9% of harmful UVA/UVB rays.\n' +
@@ -6459,7 +6459,7 @@ export const productsData = {
     title: 'Construction Safety Helmets',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://defendersafety.com/cdn/shop/articles/new-generation-of-hard-hats-is-here-theyre-safety-helmets-433561.jpg?v=1690825108&width=2048',
+    image: 'https://images.sssafetysolutions.pk/images/external/4409952052af-new-generation-of-hard-hats-is-here-they.jpg',
     desc: 'Construction Safety Helmets provide reliable head protection on demanding job sites.\n' +
           'High-density polyethylene shell resists penetration and impact up to 50J.\n' +
           '6-point textile suspension system absorbs shock and improves comfort.\n' +
@@ -6484,7 +6484,7 @@ export const productsData = {
     title: 'Double Filter Face Mask',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/41u0SylnevL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/1ce4d10320ff-41u0sylnevl-ac-uf894-1000-ql80.jpg',
     desc: 'Double Filter Face Mask offers enhanced filtration for dust, fumes, and particles.\n' +
           'Dual-layer filter system with activated carbon and electrostatic media.\n' +
           'Adjustable nose clip and soft ear loops for secure, comfortable fit.\n' +
@@ -6509,7 +6509,7 @@ export const productsData = {
     title: 'Dust Mask',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Cone-88240_1920.jpg/1200px-Cone-88240_1920.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/dust-mask.webp',
     desc: 'Dust Mask provides basic, affordable protection against non-toxic dust and particles.\n' +
           'Lightweight cone shape with adjustable aluminum nose bridge for fit.\n' +
           'Elastic ear loops or head straps for secure wear.\n' +
@@ -6534,7 +6534,7 @@ export const productsData = {
     title: 'Ear Muff',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.echo-usa.com/getattachment/ee7422ec-e220-4ec5-bee2-22925f01d344/v2_ECHO_PersonalProtection_99988801520_StaticShot1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/9610e46dbb61-v2-echo-personalprotection-99988801520-s.jpg',
     desc: 'Ear Muff provides reliable hearing protection in noisy work environments.\n' +
           'Over-the-head design with soft foam cushions for comfort.\n' +
           'NRR 25–30 dB noise reduction rating depending on model.\n' +
@@ -6559,7 +6559,7 @@ export const productsData = {
     title: 'Ear Muff H10',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.industrialsolution.ae/media_library/original_industrial-product-erop85.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/ear-muff-h10.webp',
     desc: 'Ear Muff H10 delivers high-attenuation hearing protection for extreme noise.\n' +
           'SNR 30–35 dB reduction for very loud industrial environments.\n' +
           'Large ear cups with thick foam cushions for superior comfort.\n' +
@@ -6584,7 +6584,7 @@ export const productsData = {
     title: 'Ear plug',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71-9mJKFe7L._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/12a80ef3474e-71-9mjkfe7l-ac-uf1000-1000-ql80.jpg',
     desc: 'Ear Plug is a disposable foam earplug for effective hearing protection.\n' +
           'High NRR 32–33 dB noise reduction for loud environments.\n' +
           'Slow-recovery foam expands to fit ear canal comfortably.\n' +
@@ -6609,7 +6609,7 @@ export const productsData = {
     title: 'ECONOMY GOGGLES',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.coopersafety.com/pub/media/catalog/product/cache/0f2e77eff41cbf2d08923f74a2a4bc21/2/2/2220.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/ab1659f26924-2220.jpg',
     desc: 'Economy Goggles offer affordable eye protection for light-duty tasks.\n' +
           'Impact-resistant polycarbonate lens meets ANSI Z87.1 standards.\n' +
           'Indirect vent design reduces fogging in humid conditions.\n' +
@@ -6634,7 +6634,7 @@ export const productsData = {
     title: 'Electrical Rubber Hand Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ils.org.uk/wordpress/wp-content/uploads/2024/04/electrical-insulation-gloves.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/5e7f381c06e2-electrical-insulation-gloves.jpg',
     desc: 'Electrical Rubber Hand Gloves provide dielectric protection against electric shock.\n' +
           'Natural latex with rolled cuff for secure fit and easy donning.\n' +
           'Class 00 to Class 4 ratings (up to 36,000V AC) for different voltage levels.\n' +
@@ -6659,7 +6659,7 @@ export const productsData = {
     title: 'Face Protection Shield',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://esseyepro.com/media/catalog/product/cache/e26e41ce13fc7450224a4a65305930ca/e/s/ess_face_shield_ppe_down_1.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/2c20247a40ed-ess-face-shield-ppe-down-1.png',
     desc: 'Face Protection Shield guards against flying debris, splashes, and UV exposure.\n' +
           'Clear polycarbonate visor with anti-fog and anti-scratch coating.\n' +
           'Adjustable ratchet headgear for secure, comfortable fit.\n' +
@@ -6684,7 +6684,7 @@ export const productsData = {
     title: 'Full Face Mask',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/41SjgT8vM9L._AC_UY1000_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7f0089923eab-41sjgt8vm9l-ac-uy1000.jpg',
     desc: 'Full Face Mask provides complete respiratory and eye protection in one unit.\n' +
           'Panoramic visor offers wide field of vision with anti-fog coating.\n' +
           'Silicone face seal conforms to face for secure, comfortable fit.\n' +
@@ -6709,7 +6709,7 @@ export const productsData = {
     title: 'German Helmet',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.elite-gss.com/wp-content/uploads/2023/12/JSP-EVO2%C2%AE-Vented-Safety-Helmet-with-Slip-Ratchet-White.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/d810b50f1111-jsp-evo2-c2-ae-vented-safety-helmet-with.webp',
     desc: 'German Helmet (JSP EVO2 style) offers advanced head protection with modern design.\n' +
           'High-impact ABS shell with 6-point terylene suspension system.\n' +
           'Slip ratchet adjustment for precise, secure fit.\n' +
@@ -6734,7 +6734,7 @@ export const productsData = {
     title: 'Headband Earmuff H9A',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://syndicate.synthrone.com/ce0gp5ri2yb3/V000062875/latest/assets/6022_opt.png',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/headband-earmuff-h9a.jpg',
     desc: 'Headband Earmuff H9A delivers high-performance hearing protection.\n' +
           'SNR 28–30 dB noise reduction for medium to high noise levels.\n' +
           'Large ear cups with soft foam cushions for superior comfort.\n' +
@@ -6759,7 +6759,7 @@ export const productsData = {
     title: 'Heat Resistant Knitted Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.airgas.com/medias/1200Wx1200H-Ansell-43-113.png?context=bWFzdGVyfHByb2R1Y3R8ODg2NzAzfGltYWdlL3BuZ3xwcm9kdWN0L2hmZS9oNTMvMTIxMzM1OTY3OTA4MTQucG5nfGEzYzk3YjlkNWIzMDUyOGJjZGM5NjBiNGVlOThlODk5YjA5NDQ2MzFhMmVkMDNjZDY3ODlmYzIzNGI3MzUzNWQ>',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/heat-resistant-knitted-gloves.webp',
     desc: 'Heat Resistant Knitted Gloves protect hands from high temperatures and sparks.\n' +
           'Kevlar or fiberglass core yarn with cotton/aramid blend for comfort.\n' +
           'Withstands contact heat up to 250–500°C depending on model.\n' +
@@ -6784,7 +6784,7 @@ export const productsData = {
     title: 'Helmet with torch',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.fenixlighting.com/cdn/shop/products/fenix-ald-05-helmet-flashlight-holder-plus-flashlight.jpg?v=1664307551',
+    image: 'https://images.sssafetysolutions.pk/images/external/c6d53dc5bdbe-fenix-ald-05-helmet-flashlight-holder-pl.jpg',
     desc: 'Helmet with Torch integrates a powerful LED light for hands-free illumination.\n' +
           'ABS safety shell with 6-point suspension and ratchet adjustment.\n' +
           'Built-in or clip-on torch with 200–1000 lumens output options.\n' +
@@ -6809,7 +6809,7 @@ export const productsData = {
     title: 'Knitted Hand Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://eco-mdsassociates.com/cdn/shop/products/S7NT.jpg?v=1712334314',
+    image: 'https://images.sssafetysolutions.pk/images/external/97ee20997537-s7nt.jpg',
     desc: 'Knitted Hand Gloves offer basic protection with excellent dexterity.\n' +
           'Seamless cotton or polyester knit for breathable comfort.\n' +
           'PVC or nitrile dotted palm for improved grip on dry surfaces.\n' +
@@ -6834,7 +6834,7 @@ export const productsData = {
     title: 'Leather Heat Resistance Hand Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: '/images/products/infographics/leather-heat-resistance-hand-gloves.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/infographics/leather-heat-resistance-hand-gloves.jpg',
     desc: 'Leather Heat Resistance Hand Gloves protect against high temperatures and sparks.\n' +
           'Premium split cowhide leather with reinforced palm and thumb.\n' +
           'Withstands contact heat up to 250–350°C for short durations.\n' +
@@ -6859,7 +6859,7 @@ export const productsData = {
     title: 'Leather Reversible Hand Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://beyondclothing.com/cdn/shop/products/GuideLite_Coy_CowbellyLeather_ConductiveGoatLeather_WEB.jpg?v=1605235549&width=1445',
+    image: 'https://images.sssafetysolutions.pk/images/external/561a292d4a94-guidelite-coy-cowbellyleather-conductive.jpg',
     desc: 'Leather Reversible Hand Gloves offer dual-sided wear for extended life.\n' +
           'Full-grain leather on one side, split leather on reverse.\n' +
           'Reversible design doubles glove lifespan by switching sides.\n' +
@@ -6884,7 +6884,7 @@ export const productsData = {
     title: 'Leather Welding Hand Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://store.eos.info/cdn/shop/products/1WEP3rPJLxim45CruChbdUU1TtP-z-lB0.jpg?v=1745941965',
+    image: 'https://images.sssafetysolutions.pk/images/external/2e1df8eaa680-1wep3rpjlxim45cruchbduu1ttp-z-lb0.jpg',
     desc: 'Leather Welding Hand Gloves protect against sparks, slag, and high heat.\n' +
           'Heavy-duty cowhide leather with double palm reinforcement.\n' +
           'Kevlar stitching withstands molten metal splatter.\n' +
@@ -6909,7 +6909,7 @@ export const productsData = {
     title: 'Mask N95',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://envomask.com/cdn/shop/files/d47be859-ventless_respiratorkit_03_noBGR2.png?v=1731069021&width=1445',
+    image: 'https://images.sssafetysolutions.pk/images/external/5e305854ec32-d47be859-ventless-respiratorkit-03-nobgr.png',
     desc: 'Mask N95 filters at least 95% of airborne particles including dust and aerosols.\n' +
           'NIOSH-approved N95 respirator with head straps for secure fit.\n' +
           'Molded shape with adjustable nose clip for comfort and seal.\n' +
@@ -6934,7 +6934,7 @@ export const productsData = {
     title: 'Metal Mesh Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.cfsbrands.com/_next/image?url=https%3A%2F%2Fthewalkin.cfsbrands.com%2Ftransform%2FProductPage655x658%2Fbceeee79-fe5f-46e0-8d50-eeea27494496%2FMGA515-tif&w=2048&q=75',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/metal-mesh-gloves.webp',
     desc: 'Metal Mesh Gloves provide maximum cut and puncture resistance.\n' +
           'Stainless steel ring mesh construction for superior protection.\n' +
           'Cut level 5 / A5 resistance to knives, blades, and sharp edges.\n' +
@@ -6959,7 +6959,7 @@ export const productsData = {
     title: 'MSA Classic Mask',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-mb827g/images/stencil/1280x1280/products/1278/1598/thumbs.aspx_rel_path_hiresimages%252frespiratory_protection%252fair-purifying%252fadvantage%252fadvantage_200_ls%252f815452_adv_200_ls__71494.1447695478.jpg?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/8a76f29121bb-thumbs-aspx-rel-path-hiresimages-252fres.jpg',
     desc: 'MSA Classic Mask is a reusable half-face respirator for reliable protection.\n' +
           'Soft silicone facepiece conforms to face for excellent seal.\n' +
           'Cradle suspension head harness for secure, comfortable fit.\n' +
@@ -6984,7 +6984,7 @@ export const productsData = {
     title: 'Neoprene Dipped Supported Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-y180xghw1r/images/stencil/1080w/products/34955/46626/08-352__97714.1673041495.png>',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/neoprene-dipped-supported-gloves.jpg',
     desc: 'Neoprene Dipped Supported Gloves provide excellent chemical and abrasion resistance.\n' +
           'Cotton jersey liner with full neoprene coating for liquid protection.\n' +
           'Good grip in wet and oily conditions with textured palm.\n' +
@@ -7009,7 +7009,7 @@ export const productsData = {
     title: 'Nitrile Hand Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img.uline.com/is/image/uline/S-7964XX?$Mobile_Zoom$',
+    image: 'https://images.sssafetysolutions.pk/images/external/f3d6f202d68a-s-7964xx.jpg',
     desc: 'Nitrile Hand Gloves offer superior chemical and puncture resistance.\n' +
           'Powder-free nitrile provides excellent dexterity and tactile sensitivity.\n' +
           'Textured fingertips ensure secure grip in wet or oily conditions.\n' +
@@ -7034,7 +7034,7 @@ export const productsData = {
     title: 'PVC Hand Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.labsource.com/PHOTOS/media/catalog/product/0202100.JPG',
+    image: 'https://images.sssafetysolutions.pk/images/external/de2e79656811-0202100.jpg',
     desc: 'PVC Hand Gloves provide economical liquid and chemical splash protection.\n' +
           'Fully coated PVC with cotton interlock liner for comfort.\n' +
           'Sandy finish palm for excellent wet and dry grip.\n' +
@@ -7059,7 +7059,7 @@ export const productsData = {
     title: 'Respirator Mask',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/41u0SylnevL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/1ce4d10320ff-41u0sylnevl-ac-uf894-1000-ql80.jpg',
     desc: 'Respirator Mask is a reusable half-face piece for protection against gases and vapors.\n' +
           'Soft silicone face seal conforms to face for excellent fit and comfort.\n' +
           'Bayonet cartridge connection for quick, secure filter changes.\n' +
@@ -7084,7 +7084,7 @@ export const productsData = {
     title: 'Safety Belt',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.degemmill.com/wp-content/uploads/2019/09/850AB-600x494.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/safety-belt.jpg',
     desc: 'Safety Belt is a full-body harness designed for fall arrest and work positioning.\n' +
           'Quick-connect buckles and adjustable straps for fast, secure fit.\n' +
           'Dorsal D-ring for fall arrest and side D-rings for positioning.\n' +
@@ -7109,7 +7109,7 @@ export const productsData = {
     title: 'Safety Glasses',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.coopersafety.com/pub/media/catalog/product/cache/0f2e77eff41cbf2d08923f74a2a4bc21/2/2/2220.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/ab1659f26924-2220.jpg',
     desc: 'Safety Glasses offer reliable eye protection against impact and dust.\n' +
           'Impact-resistant polycarbonate lenses meet ANSI Z87.1 standards.\n' +
           'Wrap-around frame with soft temple tips for all-day comfort.\n' +
@@ -7134,7 +7134,7 @@ export const productsData = {
     title: 'Safety Goggles',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-wtulnkmvw7/images/stencil/1280x1280/products/20029/77771/Safety-Glasses-Vented-Impact-Resistant-Polycarbonate-Lens-224890-224890_41141__59550.1716670480.jpg?c=1',
+    image: 'https://images.sssafetysolutions.pk/images/external/cbd61c1ed761-safety-glasses-vented-impact-resistant-p.jpg',
     desc: 'Safety Goggles protect eyes from splashes, dust, and flying debris.\n' +
           'Impact-resistant polycarbonate lens meets ANSI Z87.1 standards.\n' +
           'Indirect ventilation reduces fogging while blocking liquid entry.\n' +
@@ -7159,7 +7159,7 @@ export const productsData = {
     title: 'Safety Helmet',
     price: 'Contact for Price',
     originalPrice: null,
-    image: '/images/products/infographics/tactical-ballistic-helmet.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/infographics/tactical-ballistic-helmet.jpg',
     desc: 'Safety Helmet provides essential head protection for industrial and construction sites.\n' +
           'High-impact ABS or HDPE shell resists penetration and shock.\n' +
           '6-point suspension system with ratchet or slip adjustment.\n' +
@@ -7184,7 +7184,7 @@ export const productsData = {
     title: 'Safety Shoes',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.shoesforcrews.com/shared-imgs/productimages/US_en/79333/0000-1024.webp',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/safety-shoes.webp',
     desc: 'Safety Shoes protect feet from impacts, punctures, and slips in hazardous environments.\n' +
           'Steel or composite toe cap meets 200 joule impact standard.\n' +
           'Anti-slip rubber outsole provides grip on wet/oily floors.\n' +
@@ -7209,7 +7209,7 @@ export const productsData = {
     title: 'Welding Gloves',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://store.cyberweld.com/cdn/shop/products/gloves-lincoln-heavy-duty-welding-gloves-k4082-1205648550.jpg?v=1763517844',
+    image: 'https://images.sssafetysolutions.pk/images/external/c0668d299f86-gloves-lincoln-heavy-duty-welding-gloves.jpg',
     desc: 'Welding Gloves protect hands from sparks, slag, and high heat during welding.\n' +
           'Heavy-duty cowhide leather with double palm reinforcement.\n' +
           'Kevlar stitching withstands molten metal and high temperatures.\n' +
@@ -7234,7 +7234,7 @@ export const productsData = {
     title: 'Welding Goggles',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/51QiUJryEPL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/3f451c32583a-51qiujryepl-ac-uf1000-1000-ql80.jpg',
     desc: 'Welding Goggles protect eyes from UV/IR rays, sparks, and flying debris.\n' +
           'Shade 5–11 filter lenses block harmful welding arcs.\n' +
           'Impact-resistant polycarbonate or glass lens options.\n' +
@@ -7259,7 +7259,7 @@ export const productsData = {
     title: 'Welding Helmet',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-u3hf7jh4/images/stencil/1280x1280/products/786637/1170189/supremeview-auto-darkening-helmet__46272.1704477425.jpg?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/6da0d7461934-supremeview-auto-darkening-helmet-46272-.jpg',
     desc: 'Welding Helmet features auto-darkening lens for hands-free protection.\n' +
           'Shade 4–13 adjustable filter with fast 1/25,000 sec switching speed.\n' +
           'True color technology for natural view of weld puddle.\n' +
@@ -7284,7 +7284,7 @@ export const productsData = {
     title: 'Honeywell XV100 Safety Glasses – Affordable UV Protection (Clear)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://assets.fishersci.com/TFS-Assets/CCG/EU/Honeywell-Safety-Products/product-images/IBSNo12677443.jpg-650.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/2618560c2406-ibsno12677443-jpg-650.jpg',
     desc: 'Honeywell XV100 Safety Glasses provide affordable, reliable eye protection.\n' +
           'Clear polycarbonate lens blocks 99.9% UV rays with impact resistance.\n' +
           'Wrap-around design offers wide field of view and side protection.\n' +
@@ -7309,7 +7309,7 @@ export const productsData = {
     title: 'Tsavo Safety Glasses – Rugged Protection with All-Day Comfort (Black)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.vimeocdn.com/video/1699498068-643c7cfb9a7f92beff9523630802e655f9ce59199cba20b507237b77268675a3-d.jpg?mw=1100&mh=619&q=70',
+    image: 'https://images.sssafetysolutions.pk/images/external/f59aed5ef923-1699498068-643c7cfb9a7f92beff9523630802e.jpg',
     desc: 'Tsavo Safety Glasses offer rugged protection with all-day comfort in black frame.\n' +
           'Removable foam padding seals against dust and provides cushioning.\n' +
           'Impact-resistant polycarbonate lens meets ANSI Z87.1 standards.\n' +
@@ -7334,7 +7334,7 @@ export const productsData = {
     title: 'Tsavo Safety Glasses – Rugged Protection with All-Day Comfort (White)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.horme.com.sg/images/product/20240328143708PPC4DP18735364_220x160.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/340cbbe0bb38-20240328143708ppc4dp18735364-220x160.jpg',
     desc: 'Tsavo Safety Glasses in white provide rugged protection with superior comfort.\n' +
           'Removable foam gasket blocks dust and enhances fit.\n' +
           'Impact-resistant polycarbonate lens with anti-fog and UV protection.\n' +
@@ -7359,7 +7359,7 @@ export const productsData = {
     title: 'Honeywell A700 Safety Glasses – Durable UV Protection (Clear)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://honeywell.scene7.com/is/image/Honeywell65/sps-his-1015360-hon-clear-a700',
+    image: 'https://images.sssafetysolutions.pk/images/external/54d9239835a4-sps-his-1015360-hon-clear-a700.webp',
     desc: 'Honeywell A700 Safety Glasses deliver durable UV and impact protection.\n' +
           'Clear hard-coated polycarbonate lens blocks 99.9% UV rays.\n' +
           'Wrap-around frame with integrated side shields for full coverage.\n' +
@@ -7384,7 +7384,7 @@ export const productsData = {
     title: 'Honeywell A700 Safety Glasses – Durable UV Protection (Black)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/images/g/HOEAAOSwShhiTdrO/s-l400.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/c4d1a5f1fb66-s-l400.jpg',
     desc: 'Honeywell A700 Safety Glasses in black frame offer durable UV protection.\n' +
           'Tinted or clear lens options with 99.9% UV blocking.\n' +
           'Wrap-around design with side shields for maximum coverage.\n' +
@@ -7409,7 +7409,7 @@ export const productsData = {
     title: 'Honeywell A700 Safety Glasses – Durable UV Protection (Gray)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://s7d1.scene7.com/is/image/Honeywell65/sps-his-ssw-a701-rws-51034-npid63598',
+    image: 'https://images.sssafetysolutions.pk/images/external/56f6af5c58ba-sps-his-ssw-a701-rws-51034-npid63598.jpg',
     desc: 'Honeywell A700 Safety Glasses in gray provide durable UV and glare protection.\n' +
           'Gray lens reduces brightness while blocking 99.9% UV rays.\n' +
           'Wrap-around frame with integrated side shields for full coverage.\n' +
@@ -7434,7 +7434,7 @@ export const productsData = {
     title: 'Honeywell A700 Safety Glasses – Durable UV Protection (Yellow)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/images/g/ohQAAOSwv5phaZAF/s-l1200.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8e0aa05a541a-s-l1200.jpg',
     desc: 'Honeywell A700 Safety Glasses in yellow enhance visibility in low-light conditions.\n' +
           'Amber/yellow lens improves contrast and reduces blue light.\n' +
           '99.9% UV protection with impact-resistant polycarbonate.\n' +
@@ -7459,7 +7459,7 @@ export const productsData = {
     title: 'Sporty Safety Spectacle Honeywell (Gray)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-e163lt99/images/stencil/1280x1280/products/13762/65310/61XsoeixDxL._SL1500___24651.1697216226.jpg?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/6be6d471fb12-61xsoeixdxl-sl1500-24651-1697216226.jpg',
     desc: 'Sporty Safety Spectacle Honeywell in gray combines style with protection.\n' +
           'Gray lens reduces glare while blocking 99.9% UV rays.\n' +
           'Impact-resistant polycarbonate with wrap-around coverage.\n' +
@@ -7484,7 +7484,7 @@ export const productsData = {
     title: 'Honeywell XV100 Safety Glasses – Affordable UV Protection (Gray)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://s7d1.scene7.com/is/image/Honeywell65/sps-his-north-xv101-xv108-npid44806',
+    image: 'https://images.sssafetysolutions.pk/images/external/0f728c7b1fec-sps-his-north-xv101-xv108-npid44806.jpg',
     desc: 'Honeywell XV100 Safety Glasses in gray offer affordable UV and glare protection.\n' +
           'Gray lens reduces brightness while blocking 99.9% UV rays.\n' +
           'Impact-resistant wrap-around design with side shields.\n' +
@@ -7509,7 +7509,7 @@ export const productsData = {
     title: 'Safety Spectacles Grey',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://industrialsafetygear.com/assets/images/S2520S_34F.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/808ad8d4f956-s2520s-34f.jpg',
     desc: 'Safety Spectacles Grey provide basic impact and glare protection.\n' +
           'Gray lens reduces brightness and blocks UV rays.\n' +
           'Impact-resistant polycarbonate meets ANSI Z87.1 standards.\n' +
@@ -7534,7 +7534,7 @@ export const productsData = {
     title: 'Safety Spectacles Clear',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://industrialsafetygear.com/assets/images/S2510S_34F.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7cab80ad0d0f-s2510s-34f.jpg',
     desc: 'Safety Spectacles Clear offer reliable, everyday eye protection at low cost.\n' +
           'Crystal-clear polycarbonate lens provides 99.9% UVA/UVB blocking.\n' +
           'Impact-resistant design meets ANSI Z87.1 high-impact standard.\n' +
@@ -7559,7 +7559,7 @@ export const productsData = {
     title: 'MULTI OVER SPECTACLE HS-2211',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.msesupplies.com/cdn/shop/files/pyramex-over-the-spectacle-ots-safety-glasses-pk-of-12-black-clear-no-anti-fog-pyramex-laboratory-supplies-22384461348922_1024x1024.jpg?v=1752499650',
+    image: 'https://images.sssafetysolutions.pk/images/external/c2c950c28975-pyramex-over-the-spectacle-ots-safety-gl.jpg',
     desc: 'Multi Over Spectacle HS-2211 is designed to be worn comfortably over prescription glasses.\n' +
           'Extra-large frame fits most standard eyeglasses without pressure.\n' +
           'Clear impact-resistant polycarbonate lens meets ANSI Z87.1 standard.\n' +
@@ -7584,7 +7584,7 @@ export const productsData = {
     title: 'FLEX HS-2272',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img.uline.com/is/image/uline/S-20752?$ZoomHD$',
+    image: 'https://images.sssafetysolutions.pk/images/external/6f4f2aa3731a-s-20752.jpg',
     desc: 'Flex HS-2272 safety goggles provide excellent splash and dust protection with flexible comfort.\n' +
           'Soft flexible PVC frame conforms to face shape for better seal.\n' +
           'Clear polycarbonate lens offers impact resistance and wide vision.\n' +
@@ -7609,7 +7609,7 @@ export const productsData = {
     title: 'ULTRA HS-2271',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.msesupplies.com/cdn/shop/files/S510SJ_1024x1024.jpg?v=1730118889',
+    image: 'https://images.sssafetysolutions.pk/images/external/d40ae0ead926-s510sj-1024x1024.jpg',
     desc: 'Ultra HS-2271 over-spectacle safety glasses fit comfortably over most prescription eyewear.\n' +
           'Extra-large clear polycarbonate lens provides full impact protection.\n' +
           'Soft rubber frame seals against dust and light splashes.\n' +
@@ -7634,7 +7634,7 @@ export const productsData = {
     title: 'ULTIMA HS-2253',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.truevalue.com/wp-content/uploads/2025/12/image-35371.jpeg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/ultima-hs-2253.webp',
     desc: 'Ultima HS-2253 over-spectacle safety glasses deliver excellent coverage over prescription lenses.\n' +
           'Clear impact-resistant polycarbonate lens with anti-scratch coating.\n' +
           'Soft flexible frame conforms comfortably around most eyeglasses.\n' +
@@ -7659,7 +7659,7 @@ export const productsData = {
     title: 'UNIVERSAL OVER SPECTACLE HS-2252',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.msesupplies.com/cdn/shop/files/pyramex-over-the-spectacle-ots-safety-glasses-pk-of-12-black-clear-no-anti-fog-pyramex-laboratory-supplies-22384461348922_1024x1024.jpg?v=1752499650',
+    image: 'https://images.sssafetysolutions.pk/images/external/c2c950c28975-pyramex-over-the-spectacle-ots-safety-gl.jpg',
     desc: 'Universal Over Spectacle HS-2252 fits comfortably over nearly all prescription eyewear.\n' +
           'Extra-large clear lens provides wide field of view and impact protection.\n' +
           'Soft rubber frame creates effective dust and splash seal.\n' +
@@ -7684,7 +7684,7 @@ export const productsData = {
     title: 'HARDY HS-2251',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://uploads.prod01.oregon.platform-os.com/instances/1774/assets/includes/images/products/bkdst-1040n/bkdst-1040n.jpg?updated=1606490406',
+    image: 'https://images.sssafetysolutions.pk/images/external/6bc640da186e-bkdst-1040n.jpg',
     desc: 'Hardy HS-2251 safety spectacles are built tough for rugged daily use.\n' +
           'Impact-resistant clear polycarbonate lens meets ANSI Z87.1 high-impact.\n' +
           'Durable wrap-around frame with integrated side protection.\n' +
@@ -7709,7 +7709,7 @@ export const productsData = {
     title: 'MANAGERS HS-2215',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://assets.fishersci.com/TFS-Assets/CCG/product-images/CH0619A_Image_01.jpg-650.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/c3706fc82463-ch0619a-image-01-jpg-650.jpg',
     desc: 'Managers HS-2215 safety spectacles offer clean, professional look with protection.\n' +
           'Clear impact-resistant polycarbonate lens meets ANSI Z87.1 standard.\n' +
           'Slim, lightweight metal frame with integrated side shields.\n' +
@@ -7734,7 +7734,7 @@ export const productsData = {
     title: 'BESTFIT HS-2210',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://industrialsafetygear.com/assets/images/S2510S_34F.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7cab80ad0d0f-s2510s-34f.jpg',
     desc: 'Bestfit HS-2210 safety spectacles combine ergonomic design with solid protection.\n' +
           'Clear impact-resistant polycarbonate lens meets ANSI Z87.1 standard.\n' +
           'Ergonomic wrap-around frame reduces pressure on temples and nose.\n' +
@@ -7759,7 +7759,7 @@ export const productsData = {
     title: 'PETERSAFE HS-1052',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://industrialsafetygear.com/assets/images/S2520S_34F.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/808ad8d4f956-s2520s-34f.jpg',
     desc: 'Petersafe HS-1052 safety spectacles deliver budget-friendly eye protection.\n' +
           'Clear polycarbonate lens provides impact resistance and UV blocking.\n' +
           'Classic wrap-around frame with basic side shield protection.\n' +
@@ -7784,7 +7784,7 @@ export const productsData = {
     title: 'Honeywell XV100 Safety Glasses – Affordable UV Protection (Silver)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.alldataresource.com/thumbnail.asp?file=assets/Honeywell_Safety_Products/Honeywell-Safety-Products-XV107-Xv100-Series-Frost-Cl-Lens-Uc-Main.jpg&maxx=500&maxy=400',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/honeywell-xv100-safety-glasses-affordable-uv-protection-silver.jpg',
     desc: 'Honeywell XV100 Safety Glasses in silver/frost finish offer stylish affordable protection.\n' +
           'Clear or light-tint lens blocks 99.9% UV with impact resistance.\n' +
           'Modern wrap-around frame with soft temple tips for comfort.\n' +
@@ -7809,7 +7809,7 @@ export const productsData = {
     title: 'Sporty Safety Spectacle Honeywell (Clear)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-e163lt99/images/stencil/1280x1280/products/13758/51892/sps-his-north-eye-a806-npid44472__25937.1622222481.jpg?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/7f4668b43e97-sps-his-north-eye-a806-npid44472-25937-1.jpg',
     desc: 'Sporty Safety Spectacle Honeywell (Clear) blends active style with solid protection.\n' +
           'Crystal-clear polycarbonate lens offers impact resistance and full UV blocking.\n' +
           'Sporty wrap-around frame with soft temple grips for secure fit.\n' +
@@ -7834,7 +7834,7 @@ export const productsData = {
     title: 'Honeywell V-Maxx Goggles',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.aramsco.com/media/catalog/product/2/4/2489.jpg?store=default&image-type=image',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/honeywell-v-maxx-goggles.jpg',
     desc: 'Honeywell V-Maxx Goggles provide excellent indirect-vent impact and splash protection.\n' +
           'Clear polycarbonate lens with anti-fog coating for clear vision.\n' +
           'Soft flexible frame conforms to face for better seal and comfort.\n' +
@@ -7859,7 +7859,7 @@ export const productsData = {
     title: 'Honeywell DuraMaxx OTG Goggles',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://honeywell.scene7.com/is/image/Honeywell65/sps-his-1017750-1017751-1030308-8030308-hon-duramaxx-goggles',
+    image: 'https://images.sssafetysolutions.pk/images/external/3c9455fa64df-sps-his-1017750-1017751-1030308-8030308-.webp',
     desc: 'Honeywell DuraMaxx OTG Goggles are built for heavy-duty use over prescription glasses.\n' +
           'Extra-large clear lens provides full impact and splash protection.\n' +
           'Soft flexible frame fits comfortably around most eyeglasses.\n' +
@@ -7884,7 +7884,7 @@ export const productsData = {
     title: 'Impact & Dust Goggle SG-154',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61cEWgx1ioL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/640691be535f-61cewgx1iol-ac-uf1000-1000-ql80.jpg',
     desc: 'Impact & Dust Goggle SG-154 protects eyes from flying particles and fine dust.\n' +
           'Clear polycarbonate lens meets high-impact ANSI Z87.1 standard.\n' +
           'Indirect ventilation reduces fogging while blocking dust entry.\n' +
@@ -7909,7 +7909,7 @@ export const productsData = {
     title: 'Chemical Goggle NP-104',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61cEWgx1ioL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/640691be535f-61cewgx1iol-ac-uf1000-1000-ql80.jpg',
     desc: 'Chemical Goggle NP-104 provides sealed protection against liquid splashes and vapors.\n' +
           'Clear impact-resistant polycarbonate lens with anti-fog coating.\n' +
           'Soft flexible PVC frame creates tight seal around eyes.\n' +
@@ -7934,7 +7934,7 @@ export const productsData = {
     title: 'Dust Goggle NP-102',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://uploads.prod01.oregon.platform-os.com/instances/1774/assets/includes/images/products/bkdst-1040n/bkdst-1040n.jpg?updated=1606490406',
+    image: 'https://images.sssafetysolutions.pk/images/external/6bc640da186e-bkdst-1040n.jpg',
     desc: 'Dust Goggle NP-102 offers basic, economical protection against fine particles.\n' +
           'Clear polycarbonate lens provides impact resistance and wide vision.\n' +
           'Soft PVC frame with indirect vents reduces fogging.\n' +
@@ -7958,7 +7958,7 @@ id: 'bls-zero-33-face-mask',
 title: 'BLS Zero 33 Face mask',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.it/wp-content/uploads/2023/02/ZERO-33-800x800-1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/bls-zero-33-face-mask.png',
 desc: 'BLS Zero 33 Full Face Mask offers panoramic vision and superior respiratory protection.\n' +
 'Wide polycarbonate visor provides excellent field of view with anti-fog coating.\n' +
 'Soft hypoallergenic silicone face seal conforms comfortably to face.\n' +
@@ -7983,7 +7983,7 @@ id: 'bls-680-next-ffp2-mask',
 title: 'BLS 680 NEXT FFP2 mask',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.it/wp-content/uploads/2024/03/680-NEXT-800x800-1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/bls-680-next-ffp2-mask.jpg',
 desc: 'BLS 680 NEXT FFP2 Mask is a premium disposable respirator with high filtration efficiency.\n' +
 'Fold-flat design with exhalation valve reduces breathing resistance.\n' +
 'Soft inner nose foam and adjustable nose clip for comfortable seal.\n' +
@@ -8008,7 +8008,7 @@ id: 'bls-129bw-face-mask',
 title: 'BLS 129BW Face Mask',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.it/wp-content/uploads/2021/11/129-BW-800x800-1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/bls-129bw-face-mask.webp',
 desc: 'BLS 129BW Face Mask is a valved FFP2 disposable respirator with excellent comfort.\n' +
 'Exhalation valve reduces heat and moisture buildup inside mask.\n' +
 'Pre-formed nose bridge and soft inner seal for secure fit.\n' +
@@ -8033,7 +8033,7 @@ id: 'bls-128bw-face-mask',
 title: 'BLS 128BW Face Mask',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.it/wp-content/uploads/2021/11/128-BW-800x800-1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/bls-128bw-face-mask.jpg',
 desc: 'BLS 128BW Face Mask is a high-breathability FFP2 disposable respirator.\n' +
 'Low breathing resistance thanks to advanced filter media.\n' +
 'Soft inner nose foam and adjustable nose clip for good seal.\n' +
@@ -8058,7 +8058,7 @@ id: 'aura-disposable-respirator-9332-ffp3-valved',
 title: 'Aura™ Disposable Respirator 9332+, FFP3, Valved',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://reemster.com/cdn/shop/products/3m-aura-particulate-respirator.jpg?v=1641664361&width=692',
+image: 'https://images.sssafetysolutions.pk/images/products/found/aura-disposable-respirator-9332-ffp3-valved.jpg',
 desc: '3M Aura 9332+ FFP3 Valved Respirator provides highest filtration efficiency.\n' +
 'Advanced 3-panel design conforms to face for excellent seal and comfort.\n' +
 'Exhalation valve reduces heat and moisture inside mask.\n' +
@@ -8083,7 +8083,7 @@ id: 'particulate-respirator-p2-valved',
 title: 'Particulate Respirator P2, valved',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://hlpmedical.net/cdn/shop/files/ValveExtended3_1024x1024_2x_0d44eb63-2795-4ce3-9c3c-77a5132056c7.webp?v=1686624573&width=1946',
+image: 'https://images.sssafetysolutions.pk/images/external/3ff62f1dca7a-valveextended3-1024x1024-2x-0d44eb63-279.webp',
 desc: 'Particulate Respirator P2 Valved provides effective protection against dust and mists.\n' +
 'Valved design reduces breathing resistance and heat buildup.\n' +
 'Soft inner nose foam and adjustable nose clip for good seal.\n' +
@@ -8108,7 +8108,7 @@ id: 'particulate-respirator-8210-n95',
 title: 'Particulate Respirator 8210 N95',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://media.granquartz.com/pearlman-production/catalog/product/6/9/696109-BX_a_b6fecf674ffbf82810b06308f5cee113.jpg?tr=n-gq_lrg',
+image: 'https://images.sssafetysolutions.pk/images/external/50978db0b83d-696109-bx-a-b6fecf674ffbf82810b06308f5ce.jpg',
 desc: 'Particulate Respirator 8210 N95 is the classic disposable dust mask.\n' +
 'NIOSH-approved N95 filters ≥95% of non-oil airborne particles.\n' +
 'Molded cup shape with adjustable nose clip for secure fit.\n' +
@@ -8133,7 +8133,7 @@ id: 'dust-pre-filters',
 title: 'Dust Pre-Filters',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.airpurifierfirst.com/wp-content/uploads/2021/03/Dusty-pre-filters-after-some-time-of-usage-1024x768.png',
+image: 'https://images.sssafetysolutions.pk/images/external/cbcd791f18c1-dusty-pre-filters-after-some-time-of-usa.png',
 desc: 'Dust Pre-Filters extend the life of main respirator cartridges.\n' +
 'High-efficiency pre-filter captures large dust and particulate matter.\n' +
 'Attaches easily to compatible cartridge/filter holders.\n' +
@@ -8158,7 +8158,7 @@ id: 'ammonia-cartirage-k2-bls',
 title: 'Ammonia Cartirage K2 BLS',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://stafit.ee/wp-content/uploads/2025/01/BLS_413-K2_0188.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/5813c645e800-bls-413-k2-0188.jpg',
 desc: 'Ammonia Cartridge K2 BLS protects against ammonia and ammonia derivatives.\n' +
 'High-capacity activated carbon filter for extended service life.\n' +
 'Bayonet connection for quick, secure attachment to compatible masks.\n' +
@@ -8183,7 +8183,7 @@ id: 'multi-purpose-cartirage-abek2-bls',
 title: 'Multi Purpose Cartirage ABEK2 BLS',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'http://arete.com.mt/wp-content/uploads/2022/06/Screen-Shot-2022-06-09-at-2.35.38-PM.png',
+image: 'https://images.sssafetysolutions.pk/images/external/43a8d842a2be-screen-shot-2022-06-09-at-2-35-38-pm.png',
 desc: 'Multi Purpose Cartridge ABEK2 BLS protects against multiple gas and vapor types.\n' +
 'ABEK2 rated for organic vapors, inorganic gases, acid gases, and ammonia.\n' +
 'High-capacity activated carbon and chemical absorbent media.\n' +
@@ -8208,7 +8208,7 @@ id: 'ffp2-disposable-mask-128bw-r-d',
 title: 'FFP2 Disposable Mask 128BW R D',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.com/wp-content/uploads/2020/12/BLS_128BW_-1547-ELASTICI-VERDI.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/4944e266d965-bls-128bw-1547-elastici-verdi.jpg',
 desc: 'FFP2 Disposable Mask 128BW R D is reusable style with excellent breathability.\n' +
 'Valved design significantly reduces heat and moisture buildup.\n' +
 'Dolomite (D) tested for low breathing resistance in humid conditions.\n' +
@@ -8233,7 +8233,7 @@ id: 'ffp3-disposable-mask-bls-800-flickit',
 title: 'FFP3 Disposable Mask BLS 800 Flickit',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.com/wp-content/uploads/2022/03/bls_product_donninginstructions_800flickit_HEADER_DEF@05x.png',
+image: 'https://images.sssafetysolutions.pk/images/external/488c5d33589a-bls-product-donninginstructions-800flick.png',
 desc: 'FFP3 Disposable Mask BLS 800 Flickit features innovative folding design.\n' +
 'Flick-open shape maintains mask hygiene and makes donning easier.\n' +
 'Highest filtration efficiency – protects against very fine dust, fumes, and aerosols.\n' +
@@ -8258,7 +8258,7 @@ id: 'ffp2-disposable-mask-bls-700',
 title: 'FFP2 Disposable Mask BLS 700',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.com/wp-content/uploads/2020/12/BLS_129_BW_1-1647-ELASTICI-VERDI.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/2939d8184707-bls-129-bw-1-1647-elastici-verdi.jpg',
 desc: 'FFP2 Disposable Mask BLS 700 offers high comfort and reliable filtration.\n' +
 'Molded shape with soft inner nose seal for excellent fit.\n' +
 'Low breathing resistance thanks to advanced filter media.\n' +
@@ -8283,7 +8283,7 @@ id: 'n95-non-oil-particulate-filter-7506n95-honeywell',
 title: 'N95 Non-Oil Particulate Filter 7506N95 Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://i.ebayimg.com/images/g/Zn8AAOSwrAxncyJc/s-l1200.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/65c8bee738cb-s-l1200.jpg',
 desc: 'N95 Non-Oil Particulate Filter 7506N95 Honeywell filters dust and aerosols.\n' +
 'NIOSH-approved N95 filtration efficiency ≥95% for non-oil particles.\n' +
 'Compatible with Honeywell North half-face and full-face respirators.\n' +
@@ -8308,7 +8308,7 @@ id: 'flexible-low-profile-p100-filter-75ffp100-honeywell',
 title: 'Flexible, Low Profile P100 Filter 75FFP100 Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://static.grainger.com/rp/s/is/image/Grainger/16M237_AS01',
+image: 'https://images.sssafetysolutions.pk/images/external/09b2719e3591-16m237-as01.jpg',
 desc: 'Flexible Low Profile P100 Filter 75FFP100 Honeywell offers highest filtration efficiency.\n' +
 'P100 filters ≥99.97% of oil- and non-oil particulates.\n' +
 'Flexible, low-profile design improves downward visibility.\n' +
@@ -8333,7 +8333,7 @@ id: 'organic-vapor-cartridge-n75001l-honeywell',
 title: 'Organic Vapor Cartridge N75001L Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://static.grainger.com/rp/s/is/image/Grainger/16M239_AS01',
+image: 'https://images.sssafetysolutions.pk/images/external/da18557cafe2-16m239-as01.jpg',
 desc: 'Organic Vapor Cartridge N75001L Honeywell protects against organic vapors.\n' +
 'Activated carbon filter removes benzene, toluene, xylene, and many solvents.\n' +
 'Bayonet connection for quick, secure attachment to Honeywell masks.\n' +
@@ -8358,7 +8358,7 @@ id: 'organic-vapor-acid-gas-cartridge-n75003l-honeywell',
 title: 'Organic Vapor & Acid Gas Cartridge N75003L Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://us.evocdn.io/supplier/catalog/1252/product/original/nr-75SCL.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/9863c7b46d95-nr-75scl.jpg',
 desc: 'Organic Vapor & Acid Gas Cartridge N75003L Honeywell protects against multiple hazards.\n' +
 'Filters organic vapors plus chlorine, hydrogen chloride, sulfur dioxide, and chlorine dioxide.\n' +
 'Activated carbon and chemical absorbent media for broad protection.\n' +
@@ -8383,7 +8383,7 @@ id: 'multi-gas-vapor-cartridge-75scl-honeywell',
 title: 'Multi-Gas Vapor Cartridge 75SCL Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.grainger.com/product/16M240_AS01',
+image: 'https://images.sssafetysolutions.pk/images/products/found/multi-gas-vapor-cartridge-75scl-honeywell.jpg',
 desc: 'Multi-Gas Vapor Cartridge 75SCL Honeywell protects against wide range of gases.\n' +
 'ABEK rated for organic, inorganic, acid gases, ammonia, and derivatives.\n' +
 'High-capacity media extends service life in mixed atmospheres.\n' +
@@ -8408,7 +8408,7 @@ id: 'ammonia-and-methylamine-respirator-cartridges-n75004l-honeywell',
 title: 'Ammonia And Methylamine Respirator Cartridges N75004L Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://static.grainger.com/rp/s/is/image/Grainger/16M238_AS01',
+image: 'https://images.sssafetysolutions.pk/images/external/816321ae1857-16m238-as01.jpg',
 desc: 'Ammonia and Methylamine Cartridge N75004L Honeywell protects against ammonia and methylamine.\n' +
 'Specialized chemical absorbent media for effective gas removal.\n' +
 'Bayonet connection for quick, secure attachment to Honeywell masks.\n' +
@@ -8433,7 +8433,7 @@ id: 'acid-gases-cartridge-n75002l-honeywell',
 title: 'Acid Gases Cartridge N75002L Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://cdn11.bigcommerce.com/s-8715e/images/stencil/1280x1280/products/559/381562/381562__04666.1683663738.png?c=2?imbypass=on',
+image: 'https://images.sssafetysolutions.pk/images/products/found/acid-gases-cartridge-n75002l-honeywell.jpg',
 desc: 'Acid Gases Cartridge N75002L Honeywell protects against acid gases and vapors.\n' +
 'Filters chlorine, hydrogen chloride, sulfur dioxide, chlorine dioxide, hydrogen sulfide.\n' +
 'Activated carbon and chemical absorbent media for effective gas removal.\n' +
@@ -8458,7 +8458,7 @@ id: 'full-face-mask-5400-series-honeywell',
 title: 'Full Face Mask 5400 Series Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.com/wp-content/uploads/2024/03/5000en.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/0f5b05b9b906-5000en.jpg',
 desc: 'Full Face Mask 5400 Series Honeywell is an economical full-face respirator.\n' +
 'Panoramic polycarbonate visor offers wide field of view with good optics.\n' +
 'Soft silicone face seal provides secure, comfortable fit.\n' +
@@ -8486,7 +8486,7 @@ id: 'full-face-mask-5000-series-bls',
 title: 'Full Face Mask 5000 Series BLS',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.com/wp-content/uploads/2020/12/BLS_3150_0076.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/05cd6b52baa9-bls-3150-0076.jpg',
 desc: 'Full Face Mask 5000 Series BLS offers premium protection with wide visor.\n' +
 'Large polycarbonate lens provides excellent field of vision and optics.\n' +
 'Soft hypoallergenic silicone seal conforms comfortably to face.\n' +
@@ -8499,7 +8499,7 @@ id: 'full-face-mask-3000-series-bls',
 title: 'Full Face Mask 3000 Series BLS',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.com/wp-content/uploads/2020/12/BLS_3150next_0497.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/4e920bc12222-bls-3150next-0497.jpg',
 desc: 'Full Face Mask 3000 Series BLS provides excellent vision and reliable protection.\n' +
 'Panoramic visor offers wide, distortion-free field of view.\n' +
 'Soft silicone face seal ensures comfortable, secure fit.\n' +
@@ -8524,7 +8524,7 @@ id: 'full-face-mask-2000-series-bls',
 title: 'Full Face Mask 2000 Series BLS',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.blsgroup.com/wp-content/uploads/2023/10/BLS_2000_32_livelli_ST.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/3f758652d5d7-bls-2000-32-livelli-st.jpg',
 desc: 'Full Face Mask 2000 Series BLS is a comfortable, reliable full-face respirator.\n' +
 'Clear polycarbonate visor provides good field of view.\n' +
 'Soft silicone face seal conforms well for secure fit.\n' +
@@ -8549,7 +8549,7 @@ id: 'comfortable-half-face-mask-7700-series-honeywell',
 title: 'Comfortable Half Face Mask 7700 Series Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://m.media-amazon.com/images/I/41u0SylnevL._AC_UF894,1000_QL80_.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/1ce4d10320ff-41u0sylnevl-ac-uf894-1000-ql80.jpg',
 desc: 'Comfortable Half Face Mask 7700 Series Honeywell is designed for all-day wear.\n' +
 'Premium silicone facepiece provides exceptional seal and comfort.\n' +
 'Low-profile design improves downward visibility.\n' +
@@ -8574,7 +8574,7 @@ id: 'economical-half-face-mask-hm-500-series-honeywell',
 title: 'Economical Half Face Mask HM 500 Series Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://assets.fishersci.com/TFS-Assets/CCG/Honeywell/product-images/HM501.jpg-650.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/5b8b74ad074b-hm501-jpg-650.jpg',
 desc: 'Economical Half Face Mask HM 500 Series Honeywell offers reliable protection at low cost.\n' +
 'Soft thermoplastic elastomer facepiece provides good seal and comfort.\n' +
 'Twin bayonet connection for fast cartridge/filter attachment.\n' +
@@ -8599,7 +8599,7 @@ id: 'half-face-mask',
 title: 'Half Face Mask',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://cdn11.bigcommerce.com/s-1gtbylhith/images/stencil/1280x1280/products/31923/64080/3m-personal-safety-division-3m-half-facepiece-reusable-respirator-750137081aad__09869.1734371945.jpg?c=1',
+image: 'https://images.sssafetysolutions.pk/images/external/d28cdd3b7b80-3m-personal-safety-division-3m-half-face.jpg',
 desc: 'Half Face Mask provides reusable respiratory protection with excellent comfort.\n' +
 'Premium silicone facepiece conforms to face for secure seal.\n' +
 'Twin bayonet cartridge connection for quick filter changes.\n' +
@@ -8624,7 +8624,7 @@ id: 'fenzy-aeris-mini-scba-honeywell',
 title: 'Fenzy Aeris Mini SCBA Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://cdn11.bigcommerce.com/s-48a5mdsq3u/images/stencil/1280x1280/products/1492/6624/Honeywell-Fenzy-Aeris-Confort-Type-2-SCBA-SX-P-producttype_2797__71799.1680989808.JPG?c=2?imbypass=on',
+image: 'https://images.sssafetysolutions.pk/images/external/5f07a552cf06-honeywell-fenzy-aeris-confort-type-2-scb.jpg',
 desc: 'Fenzy Aeris Mini SCBA Honeywell is a compact self-contained breathing apparatus.\n' +
 'Lightweight design with reduced profile for better mobility.\n' +
 '30-minute air cylinder (or optional 15/20 min) for escape or short entry.\n' +
@@ -8649,7 +8649,7 @@ id: 'bio-s-cape-with-3l-composite-air-cylinder-honeywell',
 title: 'Bio-S-Cape with 3L Composite Air Cylinder Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://static.grainger.com/rp/s/is/image/Grainger/3TAV2_AS01',
+image: 'https://images.sssafetysolutions.pk/images/products/found/bio-s-cape-with-3l-composite-air-cylinder-honeywell.jpg',
 desc: 'Bio-S-Cape with 3L Composite Air Cylinder Honeywell is an emergency escape breathing device.\n' +
 'Lightweight composite cylinder provides 15–20 minutes of air supply.\n' +
 'Hood-style full-face piece with wide visor for easy donning.\n' +
@@ -8674,7 +8674,7 @@ id: 'aeris-scba-1823231-honeywell',
 title: 'AERIS SCBA 1823231 Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.hacsons.com/wp-content/uploads/2022/02/Honeywell-Fenzy-Aeris-Confort-Type-2-SCBA-SX-P__23938.1634804566-1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/aeris-scba-1823231-honeywell.webp',
 desc: 'AERIS SCBA 1823231 Honeywell is a professional self-contained breathing apparatus.\n' +
 '30-minute or 45-minute cylinder options for extended entry.\n' +
 'Backplate with harness system distributes weight evenly.\n' +
@@ -8699,7 +8699,7 @@ id: 'dust-mask-hm-102',
 title: 'DUST MASK HM 102',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://m.media-amazon.com/images/I/61fZ9Z9Z9ZL._AC_UF1000,1000_QL80_.jpg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/dust-mask-hm-102.jpg',
 desc: 'Dust Mask HM 102 is a basic, low-cost disposable mask for light dust.\n' +
 'Cone shape with adjustable aluminum nose bridge for better fit.\n' +
 'Elastic ear loops or head straps for secure wear.\n' +
@@ -8724,7 +8724,7 @@ id: 'surgical-face-mask-hs-1101',
 title: 'SURGICAL FACE MASK HS-1101',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://m.media-amazon.com/images/I/71fZ9Z9Z9ZL._AC_UF1000,1000_QL80_.jpg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/surgical-face-mask-hs-1101.png',
 desc: 'Surgical Face Mask HS-1101 provides 3-ply medical-grade protection.\n' +
 'Fluid-resistant outer layer, melt-blown filter middle layer, soft inner layer.\n' +
 'High filtration efficiency against droplets, dust, and bacteria.\n' +
@@ -8749,7 +8749,7 @@ id: 'sandblast-hood-np-503',
 title: 'Sandblast Hood NP-503',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.duniasafety.com/wp-content/uploads/2017/12/Sanblast-Hood-NP503-1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/5f226109c409-sanblast-hood-np503-1.jpg',
 desc: 'Sandblast Hood NP-503 provides full head and face protection during abrasive blasting.\n' +
 'Heavy-duty vinyl hood with large clear visor for good visibility.\n' +
 'Inner cape protects neck and shoulders from rebound media.\n' +
@@ -8774,7 +8774,7 @@ id: 'chemical-hood-np-312',
 title: 'Chemical Hood NP-312',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.duniasafety.com/wp-content/uploads/2017/12/Sanblast-Safety-Hood-NP312.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/6dba27529b8b-sanblast-safety-hood-np312.jpg',
 desc: 'Chemical Hood NP-312 protects head, face, and neck from chemical splashes and vapors.\n' +
 'Clear PVC visor with anti-fog coating for good visibility.\n' +
 'Flexible vinyl hood with extended cape for shoulder coverage.\n' +
@@ -8799,7 +8799,7 @@ id: 'single-respirator-half-face-mask-np-305',
 title: 'Single Respirator Half Face Mask NP-305',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://image.made-in-china.com/2f0j00FcEoyHZsLLkz/Single-Cartridge-Safety-PVC-Half-Face-Np-305-Dust-Mask-Gas-Protective-Respiratory-Mask-Quality-Respirator.webp',
+image: 'https://images.sssafetysolutions.pk/images/external/d34557aa8197-single-cartridge-safety-pvc-half-face-np.webp',
 desc: 'Single Respirator Half Face Mask NP-305 provides basic cartridge protection.\n' +
 'Soft thermoplastic elastomer facepiece for comfortable seal.\n' +
 'Single bayonet connection for one cartridge or filter.\n' +
@@ -8824,7 +8824,7 @@ id: 'twin-respirator-half-face-mask-np-306',
 title: 'Twin Respirator Half Face Mask NP-306',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://urbantextiles.co.ke/wp-content/uploads/2026/01/Np306-Double-Respirator-for-sale-in-nairobi-kenya.png',
+image: 'https://images.sssafetysolutions.pk/images/external/6dfd4f77c8ca-np306-double-respirator-for-sale-in-nair.png',
 desc: 'Twin Respirator Half Face Mask NP-306 offers enhanced filtration with two cartridges.\n' +
 'Soft facepiece material provides comfortable seal.\n' +
 'Twin bayonet connections for dual cartridge or filter use.\n' +
@@ -8849,7 +8849,7 @@ id: 'cartridges-filters-rc-201',
 title: 'Cartridges & Filters, RC-201',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://m.media-amazon.com/images/I/41tBqBNs5lL._AC_UF1000,1000_QL80_.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/a95ae007ef7e-41tbqbns5ll-ac-uf1000-1000-ql80.jpg',
 desc: 'Cartridges & Filters RC-201 provide organic vapor and particulate protection.\n' +
 'Activated carbon layer removes organic vapors and solvents.\n' +
 'Particulate pre-filter captures dust and aerosols.\n' +
@@ -8874,7 +8874,7 @@ id: 'cartridges-filters-rc-203',
 title: 'Cartridges & Filters, RC-203',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.proguardsafety.my/cdn/shop/products/RC-203_1200x1200.jpg?v=1553918958',
+image: 'https://images.sssafetysolutions.pk/images/external/c032e3d4499d-rc-203-1200x1200.jpg',
 desc: 'Cartridges & Filters RC-203 offer multi-gas protection in one unit.\n' +
 'Filters organic vapors, inorganic gases, acid gases, and ammonia.\n' +
 'High-capacity media for extended service life in mixed atmospheres.\n' +
@@ -8899,7 +8899,7 @@ id: 'cartridges-filters-rc-202',
 title: 'Cartridges & Filters, RC-202',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://image.made-in-china.com/202f0j00VqZbQjYhlwko/Blue-Eagle-RC202-Organic-Vapors-Respirator-Cartridge-Filter.jpg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/cartridges-filters-rc-202.webp',
 desc: 'Cartridges & Filters RC-202 provide high-efficiency particulate protection.\n' +
 'P2 filter media captures fine dust, mists, and non-oil aerosols.\n' +
 'Bayonet connection for quick, secure attachment to masks.\n' +
@@ -8924,7 +8924,7 @@ id: 'safety-53-helmet-mounted',
 title: 'Safety 53 Helmet Mounted',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://cdn.shopify.com/s/files/1/0561/8696/2009/files/4f64e34c-e-e220-4ec5-bee2-98ffaedeb627.__CR0_0_970_600_PT0_SX970_V1_2048x2048.jpg?v=1669083869',
+image: 'https://images.sssafetysolutions.pk/images/products/found/safety-53-helmet-mounted.webp',
 desc: 'Safety 53 Helmet Mounted earmuffs attach directly to safety helmets.\n' +
 'High noise reduction SNR 28–30 dB for loud industrial environments.\n' +
 'Soft foam cushions provide comfort during long shifts.\n' +
@@ -8949,7 +8949,7 @@ id: 'safety-earmuffs-em92bk',
 title: 'Safety Earmuffs EM92BK',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://blueeagle-safety.com/wp-content/uploads/2024/11/EM92BK-1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/safety-earmuffs-em92bk.jpg',
 desc: 'Safety Earmuffs EM92BK provide reliable over-the-head hearing protection.\n' +
 'SNR 28–30 dB noise reduction for medium to high noise levels.\n' +
 'Soft foam cushions and padded headband for all-day comfort.\n' +
@@ -8974,7 +8974,7 @@ id: 'verishield-vs130-passive-earmuff-honeywell',
 title: 'VeriShield™ VS130 Passive Earmuff Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://noisyworld.org/wp-content/uploads/2023/03/Honeywell-Howard-Leight-Verishield-VS130-Review.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/9e18a0df47b7-honeywell-howard-leight-verishield-vs130.jpg',
 desc: 'VeriShield VS130 Passive Earmuff Honeywell offers high attenuation for extreme noise.\n' +
 'SNR 35–37 dB reduction for very loud industrial environments.\n' +
 'Air Flow Control technology reduces breathing resistance.\n' +
@@ -8999,7 +8999,7 @@ id: 'safety-53-earmuffs',
 title: 'Safety 53 Earmuffs',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://pavetool.com/cdn/shop/products/iq_ear_muff_in_box.jpg?v=1521822175',
+image: 'https://images.sssafetysolutions.pk/images/products/found/safety-53-earmuffs.jpg',
 desc: 'Safety 53 Earmuffs provide reliable over-the-head hearing protection.\n' +
 'SNR 28–30 dB noise reduction for medium to high noise levels.\n' +
 'Soft foam cushions and padded headband for comfort.\n' +
@@ -9024,7 +9024,7 @@ id: 'disposable-foam-earplugs-nrr-32-corded',
 title: 'Disposable Foam Earplugs NRR 32 Corded',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.powerpak.net/media/catalog/product/r/o/rockland_61524_ear-plugs.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width=',
+image: 'https://images.sssafetysolutions.pk/images/external/3f4600c4c371-rockland-61524-ear-plugs.jpg',
 desc: 'Disposable Foam Earplugs NRR 32 Corded offer high noise reduction with convenience.\n' +
 'NRR 32 dB blocks loud industrial and construction noise.\n' +
 'Slow-recovery foam expands to fit ear canal securely.\n' +
@@ -9049,7 +9049,7 @@ id: 'disposable-foam-uncorded-earplugs-nrr-32db',
 title: 'Disposable Foam Uncorded Earplugs NRR 32dB',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://m.media-amazon.com/images/I/71tjrM3KO4L._AC_SL1500_.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/592999bf7b11-71tjrm3ko4l-ac-sl1500.jpg',
 desc: 'Disposable Foam Uncorded Earplugs NRR 32dB deliver high noise blocking.\n' +
 'NRR 32 dB reduces loud industrial and construction sounds.\n' +
 'Slow-recovery polyurethane foam expands for custom fit.\n' +
@@ -9074,7 +9074,7 @@ id: 'laser-lite-ll-30-contoured-t-shape-corded-earplugs-honeywell',
 title: 'Laser Lite LL-30 Contoured T-Shape Corded Earplugs Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://m.media-amazon.com/images/I/718CJZlb2pL._AC_UF1000,1000_QL80_.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/05e64e51b2ab-718cjzlb2pl-ac-uf1000-1000-ql80.jpg',
 desc: 'Laser Lite LL-30 Contoured T-Shape Corded Earplugs Honeywell offer high visibility and comfort.\n' +
 'NRR 32 dB noise reduction for loud industrial environments.\n' +
 'Self-adjusting polyurethane foam expands for custom fit.\n' +
@@ -9099,7 +9099,7 @@ id: 'smart-fit-corded-earplugs-honeywell',
 title: 'Smart Fit Corded Earplugs Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://cdn11.bigcommerce.com/s-bvnx6999xw/images/stencil/1280x1280/products/251/694/SMF30__18770.1558551734.jpg?c=2',
+image: 'https://images.sssafetysolutions.pk/images/external/287010b1f5f1-smf30-18770-1558551734.jpg',
 desc: 'Smart Fit Corded Earplugs Honeywell conform to ear canal temperature.\n' +
 'Heat-activated material softens and shapes for personalized fit.\n' +
 'NRR 30–33 dB noise reduction for medium to high noise levels.\n' +
@@ -9124,7 +9124,7 @@ id: 'smartfit-tapered-tpe-corded-earplugs-honeywell',
 title: 'SmartFit Tapered TPE Corded Earplugs Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://static.grainger.com/rp/s/is/image/Grainger/3GYE1_1',
+image: 'https://images.sssafetysolutions.pk/images/external/683d67156fef-3gye1-1.jpg',
 desc: 'SmartFit Tapered TPE Corded Earplugs Honeywell offer reusable comfort.\n' +
 'TPE material conforms to ear canal for custom fit.\n' +
 'NRR 30–33 dB noise reduction for loud work environments.\n' +
@@ -9149,7 +9149,7 @@ id: 'disposable-foam-earplug-uncorded-nrr-33',
 title: 'Disposable Foam Earplug Uncorded NRR 33',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://m.media-amazon.com/images/I/21RibFGI8oL._AC_UF1000,1000_QL80_.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/5b7dcba5391b-21ribfgi8ol-ac-uf1000-1000-ql80.jpg',
 desc: 'Disposable Foam Earplug Uncorded NRR 33 delivers maximum noise blocking.\n' +
 'NRR 33 dB reduces very loud industrial and construction noise.\n' +
 'Slow-recovery foam expands for custom ear canal fit.\n' +
@@ -9174,7 +9174,7 @@ id: 'disposable-foam-earplug-corded-nrr-33',
 title: 'Disposable Foam Earplug Corded NRR 33',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://cdn11.bigcommerce.com/s-82xqw/images/stencil/1280x1280/products/2386/29870/apijcmpsh__87053.1729993984.jpg?c=2',
+image: 'https://images.sssafetysolutions.pk/images/external/4ccb96ffe829-apijcmpsh-87053-1729993984.jpg',
 desc: 'Disposable Foam Earplug Corded NRR 33 provides highest noise reduction.\n' +
 'NRR 33 dB blocks extreme industrial and construction noise.\n' +
 'Slow-recovery polyurethane foam expands for custom fit.\n' +
@@ -9199,7 +9199,7 @@ id: 'verishield-vs120-passive-earmuff-honeywell',
 title: 'VeriShield™ VS120 Passive Earmuff Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://trzykamido.civ.pl/img/A+/Zatyczki/Honeywell/Nauszniki/VS%20120/EN/1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/0332125a0e49-1.jpg',
 desc: 'VeriShield VS120 Passive Earmuff Honeywell offers reliable noise reduction.\n' +
 'SNR 30–32 dB for medium to high noise industrial environments.\n' +
 'Air Flow Control technology reduces heat and moisture buildup.\n' +
@@ -9224,7 +9224,7 @@ id: 'verishield-vs110-passive-earmuff-honeywell',
 title: 'VeriShield™ VS110 Passive Earmuff Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.gmesupply.com/media/catalog/product/h/s/hs-1035198-vs.jpg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/verishield-vs110-passive-earmuff-honeywell.jpg',
 desc: 'VeriShield VS110 Passive Earmuff Honeywell is lightweight for lower noise levels.\n' +
 'SNR 25–28 dB reduction suitable for moderate industrial noise.\n' +
 'Slim ear cups with soft foam cushions for comfort.\n' +
@@ -9249,7 +9249,7 @@ id: 'safety-works-earmuffs-em92rd',
 title: 'Safety Works Earmuffs EM92RD',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.muaragabe.com/wp-content/uploads/2017/12/Earmuff-EM92RD.png',
+image: 'https://images.sssafetysolutions.pk/images/external/040723182476-earmuff-em92rd.png',
 desc: 'Safety Works Earmuffs EM92RD provide reliable over-the-head protection.\n' +
 'SNR 28–30 dB noise reduction for medium to high noise levels.\n' +
 'Soft foam cushions and padded headband for comfort.\n' +
@@ -9274,7 +9274,7 @@ id: 'safety-earmuffs-em62',
 title: 'Safety Earmuffs EM62',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.echo-usa.com/getattachment/ee7422ec-e220-4ec5-bee2-22925f01d344/v2_ECHO_PersonalProtection_99988801520_StaticShot1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/9610e46dbb61-v2-echo-personalprotection-99988801520-s.jpg',
 desc: 'Safety Earmuffs EM62 provide compact, reliable hearing protection.\n' +
 'SNR 27–29 dB reduction for moderate to high noise levels.\n' +
 'Soft foam cushions for comfort during long shifts.\n' +
@@ -9299,7 +9299,7 @@ id: 'safety-earmuffs-em68',
 title: 'Safety Earmuffs EM68',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://noisyworld.org/wp-content/uploads/2019/11/Best-Bluetooth-Noise-Reduction-Earmuffs-1024x683.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/14edf3d0583d-best-bluetooth-noise-reduction-earmuffs-.jpg',
 desc: 'Safety Earmuffs EM68 offer durable hearing protection with adjustable fit.\n' +
 'SNR 29–31 dB reduction for high noise industrial environments.\n' +
 'Soft foam cushions and padded headband for comfort.\n' +
@@ -9324,7 +9324,7 @@ id: 'best-safety-earmuffs-em66',
 title: 'Best Safety Earmuffs EM66',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://trzykamido.civ.pl/img/A+/Zatyczki/Honeywell/Nauszniki/VS%20120/EN/1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/0332125a0e49-1.jpg',
 desc: 'Best Safety Earmuffs EM66 provide optimal comfort and high attenuation.\n' +
 'SNR 30–32 dB reduction for loud industrial and construction noise.\n' +
 'Thick memory foam cushions for superior comfort.\n' +
@@ -9349,7 +9349,7 @@ id: 'verishield-vs110h-helmet-earmuff-honeywell',
 title: 'VeriShield™ VS110H Helmet Earmuff Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://s3-eu-west-1.amazonaws.com/webshop/data/thumbs/ed/ed5c01b203103d0250dad4decc80651f2209eaff.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/a0aec39b721e-ed5c01b203103d0250dad4decc80651f2209eaff.jpg',
 desc: 'VeriShield VS110H Helmet Earmuff Honeywell attaches securely to hard hats.\n' +
 'SNR 25–28 dB reduction for moderate to high noise levels.\n' +
 'Slim ear cups with soft foam cushions for comfort.\n' +
@@ -9374,7 +9374,7 @@ id: 'metal-detectable-laser-trak-earplug-honeywell',
 title: 'Metal Detectable Laser Trak Earplug Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://accsafety.com/wp-content/uploads/2025/02/Ear-Plugs-LT-30.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/fffa122fd92b-ear-plugs-lt-30.jpg',
 desc: 'Metal Detectable Laser Trak Earplug Honeywell is designed for food & process industries.\n' +
 'NRR 32 dB noise reduction with metal detectable cord and plug.\n' +
 'Brightly colored for easy compliance checks and visibility.\n' +
@@ -9399,7 +9399,7 @@ id: 'foam-earplugs-corded-304l-honeywell',
 title: 'Foam Earplugs Corded 304L Honeywell',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://m.media-amazon.com/images/I/61O+CVXBOzL._AC_UF1000,1000_QL80_.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/7fae578ed037-61o-cvxbozl-ac-uf1000-1000-ql80.jpg',
 desc: 'Foam Earplugs Corded 304L Honeywell provide reliable noise reduction.\n' +
 'NRR 32–33 dB blocks loud industrial and construction noise.\n' +
 'Slow-recovery foam expands for custom ear canal fit.\n' +
@@ -9424,7 +9424,7 @@ id: 'earplugs-np32k',
 title: 'Earplugs NP32K',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.mkhardware.com.my/images/thumbs/0000296_ear-protector.jpeg',
+image: 'https://images.sssafetysolutions.pk/images/products/found/earplugs-np32k.jpg',
 desc: 'Earplugs NP32K are disposable foam earplugs with high noise reduction.\n' +
 'NRR 32 dB blocks industrial and construction noise effectively.\n' +
 'Slow-recovery foam expands to fit ear canal comfortably.\n' +
@@ -9449,7 +9449,7 @@ id: 'earplugs-np35k',
 title: 'Earplugs NP35K',
 price: 'Contact for Price',
 originalPrice: null,
-image: 'https://www.echo-usa.com/getattachment/ee7422ec-e220-4ec5-bee2-22925f01d344/v2_ECHO_PersonalProtection_99988801520_StaticShot1.jpg',
+image: 'https://images.sssafetysolutions.pk/images/external/9610e46dbb61-v2-echo-personalprotection-99988801520-s.jpg',
 desc: 'Earplugs NP35K are comfortable disposable foam earplugs for industrial use.\n' +
 'NRR 33–35 dB provides high noise reduction in loud environments.\n' +
 'Soft slow-recovery foam expands gently for custom fit.\n' +
@@ -9480,7 +9480,7 @@ tags: [
     title: 'SYSBEL Portable Eyewash Station (60 L)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00JOwQVtcqAzbg/Sysbel-CE-Approved-ANSI-Standard-304-Stainless-Steel-Push-Handle-Wall-Mounted-Emergency-Safety-Eyewash-Station.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/2700eabdce0f-sysbel-ce-approved-ansi-standard-304-sta.webp',
     desc: 'SYSBEL Portable Eyewash Station (60 L) provides high-capacity gravity-fed emergency eye flushing.\n' +
           'Large 60-liter polyethylene tank ensures 15+ minutes of continuous flow at ANSI-required rate.\n' +
           'Dual aerated spray heads deliver gentle, wide-coverage irrigation to both eyes simultaneously.\n' +
@@ -9505,7 +9505,7 @@ tags: [
     title: 'SYSBEL Portable Eyewash Station (30 L)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00SNmQYEkGOgbT/Portable-Eye-Wash-Station-with-Mobile-Waste-Cart-A-.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/581eae0e5083-portable-eye-wash-station-with-mobile-wa.webp',
     desc: 'SYSBEL Portable Eyewash Station (30 L) is a compact gravity-fed unit for quick eye emergencies.\n' +
           '30-liter tank provides ANSI-compliant 15-minute flush duration at required flow rate.\n' +
           'Aerated twin spray heads deliver soft, effective irrigation to both eyes.\n' +
@@ -9530,7 +9530,7 @@ tags: [
     title: 'SYSBEL Portable Eyewash Station With Mobile Waste Cart (30 L)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00SNmQYEkGOgbT/Portable-Eye-Wash-Station-with-Mobile-Waste-Cart-A-.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/581eae0e5083-portable-eye-wash-station-with-mobile-wa.webp',
     desc: 'SYSBEL Portable Eyewash Station with Mobile Waste Cart (30 L) combines flushing with waste containment.\n' +
           '30-liter gravity-fed eyewash tank meets ANSI 15-minute flush requirement.\n' +
           'Attached wheeled cart collects used water to prevent floor contamination.\n' +
@@ -9555,7 +9555,7 @@ tags: [
     title: 'SYSBEL Portable Eyewash Station With Mobile Waste Cart (60 L)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00kmgtaFbEHTqA/60L-16gal-Portable-Emergency-Eyewash-with-Mobile-Waste-Cart-A-Poplyethylene-WG6000AD-.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/a71fd8724664-60l-16gal-portable-emergency-eyewash-wit.webp',
     desc: 'SYSBEL Portable Eyewash Station with Mobile Waste Cart (60 L) offers high-capacity eye flushing with waste management.\n' +
           '60-liter tank delivers extended ANSI-compliant 15+ minute flush duration.\n' +
           'Integrated mobile cart captures runoff water to maintain clean floors.\n' +
@@ -9580,7 +9580,7 @@ tags: [
     title: 'Portable Mobile Waste Cart',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ytimg.com/vi/Nnok2xRuEa0/maxresdefault.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/e7a008f40f75-maxresdefault.jpg',
     desc: 'Portable Mobile Waste Cart collects used eyewash water for clean, safe disposal.\n' +
           'Durable polyethylene tank with large capacity for multiple flushes.\n' +
           'Lockable swivel casters allow easy movement and stable positioning.\n' +
@@ -9605,7 +9605,7 @@ tags: [
     title: 'PORTABLE EYEWASH SAFETY 53',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ytimg.com/vi/o5jCedqmXkA/maxresdefault.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/cd0e4677df36-maxresdefault.jpg',
     desc: 'Portable Eyewash Safety 53 is a gravity-fed emergency unit for instant eye flushing.\n' +
           'Large-capacity tank delivers ANSI-required 15-minute continuous flow.\n' +
           'Dual aerated spray heads provide gentle, wide-coverage irrigation.\n' +
@@ -9630,7 +9630,7 @@ tags: [
     title: 'EYEWASH STATION SAFETY 53 E150/MS',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.shopify.com/s/files/1/0403/8760/8730/files/ansi-z358-1-681a3f5ede5e3_2048x2048.webp?v=1746552860',
+    image: 'https://images.sssafetysolutions.pk/images/external/f5103916cd75-ansi-z358-1-681a3f5ede5e3-2048x2048.webp',
     desc: 'Eyewash Station Safety 53 E150/MS is a wall-mounted bowl-type emergency unit.\n' +
           'Stainless steel bowl with dual aerated spray heads for eye/face flushing.\n' +
           'Push-handle or foot-pedal activation for instant water flow.\n' +
@@ -9655,7 +9655,7 @@ tags: [
     title: 'EYEWASH STATION SAFETY 53 B100/MS',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.shopify.com/s/files/1/0403/8760/8730/files/ansi-z358-1-681a3f5ede5e3_2048x2048.webp?v=1746552860',
+    image: 'https://images.sssafetysolutions.pk/images/external/f5103916cd75-ansi-z358-1-681a3f5ede5e3-2048x2048.webp',
     desc: 'Eyewash Station Safety 53 B100/MS is a compact bowl-type wall-mounted unit.\n' +
           'Stainless steel construction with dual aerated spray nozzles.\n' +
           'Push-lever activation with stay-open feature for continuous flow.\n' +
@@ -9680,7 +9680,7 @@ tags: [
     title: 'EYE/FACE WASH AND SHOWER SAFETY 53 S250/MS',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ytimg.com/vi/sKvp1ZRVooU/sddefault.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/4a90c066e99b-sddefault.jpg',
     desc: 'Eye/Face Wash and Shower Safety 53 S250/MS is a combination emergency unit.\n' +
           'Overhead drench shower with pull-down activation for full-body flush.\n' +
           'Separate eye/face wash bowl with dual aerated spray heads.\n' +
@@ -9705,7 +9705,7 @@ tags: [
     title: 'Wall Mounted Eye/Face Wash WG7023Y SYSBEL',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00JOwQVtcqAzbg/Sysbel-CE-Approved-ANSI-Standard-304-Stainless-Steel-Push-Handle-Wall-Mounted-Emergency-Safety-Eyewash-Station.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/2700eabdce0f-sysbel-ce-approved-ansi-standard-304-sta.webp',
     desc: 'Wall Mounted Eye/Face Wash WG7023Y SYSBEL features high-visibility yellow bowl.\n' +
           '304 stainless steel construction for corrosion resistance in labs.\n' +
           'Dual aerated spray heads deliver gentle eye/face irrigation.\n' +
@@ -9730,7 +9730,7 @@ tags: [
     title: 'Wall Mounted Eye/Face Wash WG7023',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00JOwQVtcqAzbg/Sysbel-CE-Approved-ANSI-Standard-304-Stainless-Steel-Push-Handle-Wall-Mounted-Emergency-Safety-Eyewash-Station.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/2700eabdce0f-sysbel-ce-approved-ansi-standard-304-sta.webp',
     desc: 'Wall Mounted Eye/Face Wash WG7023 SYSBEL is a standard stainless steel unit.\n' +
           '304 stainless construction resists corrosion from chemicals and moisture.\n' +
           'Twin aerated spray nozzles provide effective eye and face flushing.\n' +
@@ -9755,7 +9755,7 @@ tags: [
     title: 'Drench Hose WG7012R',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00VFmaIgkMfuoZ/Drench-Hose-for-Deck-Mounting-Double-WG7012R-.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/ef5f4a2b506e-drench-hose-for-deck-mounting-double-wg7.webp',
     desc: 'Drench Hose WG7012R SYSBEL is a dual-head flexible emergency rinsing unit.\n' +
           'Two high-flow spray heads for simultaneous or targeted body flushing.\n' +
           'Flexible hose allows easy reach to affected areas.\n' +
@@ -9780,7 +9780,7 @@ tags: [
     title: 'Drench Hose WG7011R',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00hnwtugkdkpbA/Drench-Hose-for-Deck-Mounting-Single-WG7011R-.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/ba7e0aebbc07-drench-hose-for-deck-mounting-single-wg7.webp',
     desc: 'Drench Hose WG7011R SYSBEL is a single-head flexible emergency drench unit.\n' +
           'High-flow spray head for targeted rinsing of eyes, face, or body parts.\n' +
           'Flexible hose design allows precise application to affected areas.\n' +
@@ -9805,7 +9805,7 @@ tags: [
     title: 'Pedestal Mounted Eye/Face Wash WG7033FY',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00eOPTazQcOIbM/Laboratory-Equipment-Pedestal-Mounted-Emergency-Eye-Face-Wash-Station.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/3f9be99d24ff-laboratory-equipment-pedestal-mounted-em.webp',
     desc: 'Pedestal Mounted Eye/Face Wash WG7033FY SYSBEL features high-visibility yellow bowl.\n' +
           'Stainless steel pedestal and bowl for corrosion resistance.\n' +
           'Dual aerated spray heads deliver gentle eye/face irrigation.\n' +
@@ -9830,7 +9830,7 @@ tags: [
     title: 'Pedestal Mounted Eye/Face Wash WG7033F',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2022/03/20220308145416707.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/4189ccb3a9dc-20220308145416707.jpg',
     desc: 'Pedestal Mounted Eye/Face Wash WG7033F SYSBEL is a stainless steel floor unit.\n' +
           'Durable 304 stainless construction for harsh chemical environments.\n' +
           'Twin aerated spray nozzles provide effective eye/face flushing.\n' +
@@ -9855,7 +9855,7 @@ tags: [
     title: 'Combination Unit WG7053FY',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2022/03/20220308145124994.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/40f1ebf4dfd9-20220308145124994.jpg',
     desc: 'Combination Unit WG7053FY SYSBEL integrates shower and eye/face wash with yellow visibility.\n' +
           'Overhead drench shower with pull-rod activation for full-body flush.\n' +
           'Separate eye/face wash bowl with dual aerated spray heads.\n' +
@@ -9880,7 +9880,7 @@ tags: [
     title: 'Combination Unit WG7053F',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.mjstraders.com/images/uploaded/1-20010Q54I45G_1000.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/34e7a63e701d-1-20010q54i45g-1000.png',
     desc: 'Combination Unit WG7053F SYSBEL is a full stainless steel shower and eyewash.\n' +
           'Overhead drench shower with pull-rod for immediate full-body flushing.\n' +
           'Integrated eye/face wash with dual aerated nozzles.\n' +
@@ -9909,7 +9909,7 @@ tags: [
     title: 'SYSBEL Toxic chemical safety storage cabinet FM and CE Approved',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2022/05/20220510144320685.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8006e1ce951d-20220510144320685.jpg',
     desc: 'SYSBEL Toxic Chemical Safety Storage Cabinet provides secure containment for hazardous toxic substances.\n' +
           'Double-wall steel construction with 38 mm insulating air space for fire resistance.\n' +
           'FM-approved and CE-certified for compliance with global safety standards.\n' +
@@ -9934,7 +9934,7 @@ tags: [
     title: 'SYSBEL Fireproof Acid Storage Cabinet for Strong Corrosive Chemicals FM and CE Approved',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2025/11/20251119150716140.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/cf0c6a755c14-20251119150716140.jpg',
     desc: 'SYSBEL Fireproof Acid Storage Cabinet is specially designed for strong corrosive acids.\n' +
           'Polypropylene (PP) interior lining and trays resist corrosion from acids and bases.\n' +
           'FM-approved and CE-certified for safe storage of highly corrosive liquids.\n' +
@@ -9959,7 +9959,7 @@ tags: [
     title: 'SYSBEL Pesticides Safety storage Cabinet FM and CE Approved',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2022/05/20220510144320685.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8006e1ce951d-20220510144320685.jpg',
     desc: 'SYSBEL Pesticides Safety Storage Cabinet ensures secure containment of agricultural chemicals.\n' +
           'Green powder-coated steel with double-wall fire-resistant construction.\n' +
           'FM-approved and CE-certified for pesticide and herbicide storage compliance.\n' +
@@ -9984,7 +9984,7 @@ tags: [
     title: 'SYSBEL Red Biohazard Waste Can',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelmfg.com/uploads/201711045/biohazard-waste-can53542849069.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/4e0172e182b6-biohazard-waste-can53542849069.jpg',
     desc: 'SYSBEL Red Biohazard Waste Can provides safe disposal of contaminated and infectious waste.\n' +
           'Bright red polyethylene construction with biohazard labeling for clear identification.\n' +
           'Foot-operated pedal lid prevents hand contact and cross-contamination.\n' +
@@ -10009,7 +10009,7 @@ tags: [
     title: 'SYSBEL Combustible liquid Safe Storage Cabinets FM and CE Approved',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2022/05/20220510144320685.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8006e1ce951d-20220510144320685.jpg',
     desc: 'SYSBEL Combustible Liquid Safety Storage Cabinets ensure safe containment of flammable liquids.\n' +
           'Red powder-coated double-wall steel with 38 mm air gap for fire resistance.\n' +
           'FM-approved and CE-certified for compliance with global flammable storage standards.\n' +
@@ -10034,7 +10034,7 @@ tags: [
     title: 'SYSBEL Weakly corrosive liquid safety storage cabinet FM and CE Approved',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2025/11/20251119150716140.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/cf0c6a755c14-20251119150716140.jpg',
     desc: 'SYSBEL Weakly Corrosive Liquid Safety Storage Cabinet protects against mild corrosives.\n' +
           'Polypropylene (PP) trays and interior lining resist weak acids and bases.\n' +
           'FM-approved and CE-certified for safe storage of corrosive liquids.\n' +
@@ -10059,7 +10059,7 @@ tags: [
     title: 'SYSBEL Flammable Liquid and Chemicals Safety Storage Cabinets FM and CE Approved',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2021/12/20211201144936459.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/e6f025e96b17-20211201144936459.jpg',
     desc: 'SYSBEL Flammable Liquid and Chemicals Safety Storage Cabinets offer large capacity protection.\n' +
           'Yellow powder-coated double-wall steel with 38 mm insulating air gap.\n' +
           'FM-approved and CE-certified for flammable liquid and chemical storage.\n' +
@@ -10084,7 +10084,7 @@ tags: [
     title: 'SDS Document Box',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.justrite.com/media/catalog/product/_/2/_2_3_23303_lg_2.jpg?store=justrite_store_view&image-type=image',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/sds-document-box.webp',
     desc: 'SDS Document Box provides weather-resistant storage for safety data sheets.\n' +
           'Durable polyethylene construction with clear viewing window.\n' +
           'Hinged lid with gasket seal protects documents from moisture and dust.\n' +
@@ -10109,7 +10109,7 @@ tags: [
     title: 'SYSBEL Gas Cylinder Storage Cages CE approved',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2021/12/20211201144936459.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/e6f025e96b17-20211201144936459.jpg',
     desc: 'SYSBEL Gas Cylinder Storage Cages provide secure outdoor or indoor storage.\n' +
           'Heavy-duty steel mesh construction with CE approval for gas safety.\n' +
           'Lockable doors and hinged roof for easy cylinder access and security.\n' +
@@ -10134,7 +10134,7 @@ tags: [
     title: 'Cigarette Butts Receptacle SYSBELL',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/upload/images/product/20230721/WA930101.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/cigarette-butts-receptacle-sysbell.jpg',
     desc: 'Cigarette Butts Receptacle SYSBELL prevents fire hazards from discarded butts.\n' +
           'Heavy-duty galvanized steel with weather-resistant powder coating.\n' +
           'Snuff-out design extinguishes butts quickly and safely.\n' +
@@ -10163,7 +10163,7 @@ tags: [
     title: 'Polyethylene Spill Containment Pallet For 4 Drum CE Certificate',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00oNykUJslpdbY/High-Quality-Sysbel-4-Drum-Spill-Pallets-Containment-Pallet-Oil-Pallet-for-Oil-Chemicals.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/245bd39a67a3-high-quality-sysbel-4-drum-spill-pallets.webp',
     desc: 'Polyethylene Spill Containment Pallet for 4 Drums provides robust secondary containment.\n' +
           'High-capacity sump captures full drum volume in case of leak or rupture.\n' +
           'CE-certified heavy-duty polyethylene resists chemicals, oils, and corrosives.\n' +
@@ -10188,7 +10188,7 @@ tags: [
     title: 'Polyethylene Spill Containment Deck For 1 Drum CE Certificate',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ytimg.com/vi/oup7BgpUnAU/maxresdefault.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/277a863a87cb-maxresdefault.jpg',
     desc: 'Polyethylene Spill Containment Deck for 1 Drum offers compact secondary containment.\n' +
           'CE-certified polyethylene construction resists oils, acids, and solvents.\n' +
           'Low-profile deck with integrated sump captures drum leaks efficiently.\n' +
@@ -10213,7 +10213,7 @@ tags: [
     title: 'Polyethylene Spill Containment Pallet For 2 Drum CE Certificate',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00amToENGtRfcz/Professional-Sysbel-2-Drum-Spill-Pallet-Secondary-Containment-for-Oil-Chemical-Storage.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/a68ccac4bade-professional-sysbel-2-drum-spill-pallet-.webp',
     desc: 'Polyethylene Spill Containment Pallet for 2 Drums delivers efficient secondary containment.\n' +
           'CE-certified rugged polyethylene withstands oils, chemicals, and corrosives.\n' +
           'Large sump capacity captures full contents of one drum in emergency.\n' +
@@ -10238,7 +10238,7 @@ tags: [
     title: 'Mobile Chemical Spill Kits Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img.alicdn.com/imgextra/i3/6000000002436/O1CN01HEQoe61TrjYNVdkOR_!!6000000002436-0-tbvideo.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/616a993096e9-o1cn01heqoe61trjynvdkor-6000000002436-0-.jpg',
     desc: 'Mobile Chemical Spill Kits Sysbel offer fast-response containment on wheels.\n' +
           'Heavy-duty wheeled cart with large chemical-resistant absorbents.\n' +
           'Includes pads, pillows, socks, gloves, goggles, and disposal bags.\n' +
@@ -10263,7 +10263,7 @@ tags: [
     title: 'Mobile Oil Spill Kits Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.densorb.com/media/image/98/3a/2a/DENSORB-Olie-spildkit-i-tromle-paa-hjul-250-l-opt-1_1280x1280.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/mobile-oil-spill-kits-sysbel.jpg',
     desc: 'Mobile Oil Spill Kits Sysbel provide fast, oil-selective spill response on wheels.\n' +
           'Wheeled drum or cart with oil-only absorbents that repel water.\n' +
           'Contains pads, booms, socks, gloves, goggles, and waste bags.\n' +
@@ -10288,7 +10288,7 @@ tags: [
     title: 'Mobile Universal Spill Kits Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ctscargotiedown.com/wp-content/uploads/2023/10/88630-scaled-1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/f5353eccc8ef-88630-scaled-1.jpg',
     desc: 'Mobile Universal Spill Kits Sysbel handle oil, chemicals, and water-based spills.\n' +
           'Versatile wheeled unit with universal absorbents for multi-liquid response.\n' +
           'Includes pads, socks, booms, gloves, goggles, and disposal bags.\n' +
@@ -10313,7 +10313,7 @@ tags: [
     title: '65-Gallon Wheeled Poly-Overpack Salvage Drum Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-td3oukoky5/product_images/uploaded_images/drums-group-1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/34e0371a19f6-drums-group-1.jpg',
     desc: '65-Gallon Wheeled Poly-Overpack Salvage Drum Sysbel handles large spills and waste.\n' +
           'Heavy-duty polyethylene construction with leak-proof lid and gasket.\n' +
           'Built-in wheels and handle for easy transport of heavy loads.\n' +
@@ -10338,7 +10338,7 @@ tags: [
     title: 'Overpack Salvage Drum (20 Gal) Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00UyMQzLfWaHbZ/20-Gal-Overpack-Salvage-Drum-SYD200-.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/5e2693b396bc-20-gal-overpack-salvage-drum-syd200.webp',
     desc: 'Overpack Salvage Drum (20 Gal) Sysbel offers compact spill and waste containment.\n' +
           'Durable polyethylene with tight-sealing lid and gasket for leak prevention.\n' +
           '20-gallon capacity perfect for overpacking small damaged containers.\n' +
@@ -10363,7 +10363,7 @@ tags: [
     title: 'Chemical Only Spill Kits with 20 Gallon Poly-Overpack Salvage Drum Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://knz.ae/wp-content/uploads/95-Gallon-Chemical-Spill-Kit-in-Wheeled-Salvage-Drum.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/6997183426b6-95-gallon-chemical-spill-kit-in-wheeled-.png',
     desc: 'Chemical Only Spill Kits with 20 Gallon Poly-Overpack Sysbel handle hazardous liquids.\n' +
           '20-gallon polyethylene salvage drum stores kit and damaged containers.\n' +
           'Universal absorbents neutralize acids, bases, solvents, and chemicals.\n' +
@@ -10388,7 +10388,7 @@ tags: [
     title: 'Oil Only Spill Kits with 20 Gallon Poly-Overpack Salvage Drum Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://kryptonresources.com/cdn/shop/collections/SKIT001Y_Portable_Spill_Kit_Chemical.jpg?v=1667925311',
+    image: 'https://images.sssafetysolutions.pk/images/external/f3e3b13297c6-skit001y-portable-spill-kit-chemical.jpg',
     desc: 'Oil Only Spill Kits with 20 Gallon Poly-Overpack Sysbel target hydrocarbon spills.\n' +
           '20-gallon UN-rated polyethylene drum contains kit and waste.\n' +
           'Oil-selective absorbents repel water while soaking up fuels and oils.\n' +
@@ -10413,7 +10413,7 @@ tags: [
     title: 'Universal Spill Kits with 20 Gallon Poly-Overpack Salvage Drum Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ctscargotiedown.com/wp-content/uploads/2023/10/88630-scaled-1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/f5353eccc8ef-88630-scaled-1.jpg',
     desc: 'Universal Spill Kits with 20 Gallon Poly-Overpack Sysbel manage mixed liquid spills.\n' +
           '20-gallon UN-rated polyethylene salvage drum stores kit and waste.\n' +
           'Gray universal absorbents handle oils, chemicals, coolants, and water-based liquids.\n' +
@@ -10438,7 +10438,7 @@ tags: [
     title: 'Chemical Spill Kit Bag Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ctscargotiedown.com/wp-content/uploads/2023/10/88630-scaled-1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/f5353eccc8ef-88630-scaled-1.jpg',
     desc: 'Chemical Spill Kit Bag Sysbel offers portable chemical emergency response.\n' +
           'Durable carry bag with shoulder strap for quick transport.\n' +
           'Universal absorbents neutralize acids, bases, solvents, and hazardous liquids.\n' +
@@ -10463,7 +10463,7 @@ tags: [
     title: 'Universal Spill Kit Bag Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ctscargotiedown.com/wp-content/uploads/2023/10/88630-scaled-1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/f5353eccc8ef-88630-scaled-1.jpg',
     desc: 'Universal Spill Kit Bag Sysbel handles oil, chemical, and water-based spills.\n' +
           'Rugged carry bag with shoulder strap for fast deployment.\n' +
           'Gray universal absorbents manage multiple liquid types safely.\n' +
@@ -10488,7 +10488,7 @@ tags: [
     title: 'Oil Spill Kit Bag Sysbel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ctscargotiedown.com/wp-content/uploads/2023/10/88630-scaled-1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/f5353eccc8ef-88630-scaled-1.jpg',
     desc: 'Oil Spill Kit Bag Sysbel targets hydrocarbon and oil-based spills.\n' +
           'Portable carry bag with shoulder strap for quick access.\n' +
           'Oil-selective absorbents repel water while soaking up fuels and oils.\n' +
@@ -10513,7 +10513,7 @@ tags: [
     title: 'Sysbel Polly Spill Pallet Ramp',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2021/09/20210929135227311.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/c94c5b3a271d-20210929135227311.jpg',
     desc: 'Sysbel Polly Spill Pallet Ramp enables safe drum loading onto containment pallets.\n' +
           'Heavy-duty polyethylene construction resists chemicals and oils.\n' +
           'Non-slip surface and raised edges prevent drum slippage.\n' +
@@ -10538,7 +10538,7 @@ tags: [
     title: 'Sysbel PVC Water Tank PVC Pool',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.tankandbarrel.com/blog/wp-content/uploads/2023/10/stock-tank-pool.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/sysbel-pvc-water-tank-pvc-pool.jpg',
     desc: 'Sysbel PVC Water Tank PVC Pool serves as portable secondary containment.\n' +
           'Heavy-duty PVC fabric with reinforced seams for leak-proof use.\n' +
           'Collapsible design folds flat for easy storage and transport.\n' +
@@ -10563,7 +10563,7 @@ tags: [
     title: 'Sysbel Portable Spill Containment Berm',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2020/11/20201127184754493.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/55638b23c0d1-20201127184754493.jpg',
     desc: 'Sysbel Portable Spill Containment Berm creates instant secondary containment.\n' +
           'Foldable polyurethane or PVC construction deploys in seconds.\n' +
           'High side walls contain large spills or leaks from equipment.\n' +
@@ -10588,7 +10588,7 @@ tags: [
     title: 'Sysbel Roof Leak Diverter',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.spillshop.co.uk/wp-content/uploads/2020/04/leak_diverter_warehouse_2_web.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/0d0226d91138-leak-diverter-warehouse-2-web.jpg',
     desc: 'Sysbel Roof Leak Diverter channels water away from sensitive indoor areas.\n' +
           'Heavy-duty PVC tarp with reinforced edges and grommets.\n' +
           'Adjustable straps and hooks for quick ceiling or roof attachment.\n' +
@@ -10613,7 +10613,7 @@ tags: [
     title: 'Sysbel Lab Spill Containment Pallets',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.sysbelglobal.com/uploadfiles/2021/09/20210929135227311.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/c94c5b3a271d-20210929135227311.jpg',
     desc: 'Sysbel Lab Spill Containment Pallets are modular for small containers.\n' +
           'Low-profile polyethylene design fits under benches or fume hoods.\n' +
           'Chemical-resistant sump captures leaks from bottles, flasks, and trays.\n' +
@@ -10638,7 +10638,7 @@ tags: [
     title: 'Sysbel Steel Spill Containment Pallet (2 Drum)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00amToENGtRfcz/Professional-Sysbel-2-Drum-Spill-Pallet-Secondary-Containment-for-Oil-Chemical-Storage.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/a68ccac4bade-professional-sysbel-2-drum-spill-pallet-.webp',
     desc: 'Sysbel Steel Spill Containment Pallet (2 Drum) handles heavy-duty applications.\n' +
           'All-steel construction with galvanized finish for maximum durability.\n' +
           'Large sump capacity captures full drum contents in case of failure.\n' +
@@ -10663,7 +10663,7 @@ tags: [
     title: 'Sysbel FM CE 36L Single Drum Oil Drum Tray Leash',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ytimg.com/vi/oup7BgpUnAU/maxresdefault.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/277a863a87cb-maxresdefault.jpg',
     desc: 'Sysbel FM CE 36L Single Drum Oil Drum Tray provides compact containment.\n' +
           '36-liter sump capacity captures leaks from single 205 L drums.\n' +
           'FM and CE-certified polyethylene for oil, fuel, and chemical resistance.\n' +
@@ -10693,7 +10693,7 @@ tags: [
     title: 'DJ-105A DAJING',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img.alicdn.com/imgextra/i2/6000000003669/O1CN01P5Cify1cyRrDBWFUz_!!6000000003669-0-tbvideo.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7565051a8387-o1cn01p5cify1cyrrdbwfuz-6000000003669-0-.jpg',
     desc: 'DJ-105A DAJING Pipe Cutter is a compact, lightweight tool designed for precise cutting of small-diameter PVC, PPR, and plastic pipes.\n' +
           'Ratchet mechanism allows one-handed operation with minimal effort in tight spaces.\n' +
           'High-carbon steel blade delivers clean, burr-free cuts up to 42 mm diameter.\n' +
@@ -10718,7 +10718,7 @@ tags: [
     title: 'DJ-108B DAJING',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img.alicdn.com/imgextra/i2/6000000003669/O1CN01P5Cify1cyRrDBWFUz_!!6000000003669-0-tbvideo.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7565051a8387-o1cn01p5cify1cyrrdbwfuz-6000000003669-0-.jpg',
     desc: 'DJ-108B DAJING Heavy-Duty Pipe Cutter handles medium-diameter PVC, CPVC, and plastic pipes with ease.\n' +
           'Advanced ratchet drive system provides smooth, high-leverage cutting action.\n' +
           'Precision-ground blade produces clean, square cuts up to 63 mm OD.\n' +
@@ -10743,7 +10743,7 @@ tags: [
     title: 'DJ-112 DAJING',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img.alicdn.com/imgextra/i2/6000000003669/O1CN01P5Cify1cyRrDBWFUz_!!6000000003669-0-tbvideo.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7565051a8387-o1cn01p5cify1cyrrdbwfuz-6000000003669-0-.jpg',
     desc: 'DJ-112 DAJING Quick-Adjust Ratchet Pipe Cutter speeds up cutting tasks significantly.\n' +
           'Rapid ratchet adjustment allows instant size setting without tools.\n' +
           'High-carbon steel wheel blade delivers smooth, precise cuts on PVC and plastic.\n' +
@@ -10768,7 +10768,7 @@ tags: [
     title: 'DJ-102-63 DAJING',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61le1+DQYhL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7e9bf1de905b-61le1-dqyhl-ac-uf1000-1000-ql80.jpg',
     desc: 'DJ-102-63 DAJING Ratchet Pipe Cutter is optimized for PPR, PVC, and PE pipes up to 63 mm.\n' +
           'Smooth ratchet mechanism provides high torque with low hand effort.\n' +
           'Sharp replaceable blade produces clean, straight cuts without deformation.\n' +
@@ -10793,7 +10793,7 @@ tags: [
     title: 'DJ-102-75 DAJING',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sc04.alicdn.com/kf/HTB1GLuugZjI8KJjSsppq6xbyVXaK.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/31e060fdb572-htb1gluugzji8kjjssppq6xbyvxak.jpg',
     desc: 'DJ-102-75 DAJING Professional Ratchet Cutter handles larger pipes up to 75 mm.\n' +
           'Heavy-duty ratchet system delivers powerful cutting force with ease.\n' +
           'Precision-ground blade ensures clean, square cuts on PVC, PPR, and PE.\n' +
@@ -10818,7 +10818,7 @@ tags: [
     title: 'DJ-116 63MM PPRC',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61le1+DQYhL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7e9bf1de905b-61le1-dqyhl-ac-uf1000-1000-ql80.jpg',
     desc: 'DJ-116 63MM PPRC Pipe Cutter is specialized for multilayer PPR-C pipes.\n' +
           'Precision ratchet mechanism cuts cleanly without crushing composite layers.\n' +
           'Hardened steel blade maintains sharpness for consistent performance.\n' +
@@ -10843,7 +10843,7 @@ tags: [
     title: 'DJ-115 110MM PPRC',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sc04.alicdn.com/kf/HTB1GLuugZjI8KJjSsppq6xbyVXaK.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/31e060fdb572-htb1gluugzji8kjjssppq6xbyvxak.jpg',
     desc: 'DJ-115 110MM PPRC Heavy-Duty Cutter handles large multilayer composite pipes.\n' +
           'Powerful ratchet drive provides high torque for effortless cutting.\n' +
           'Reinforced blade and frame prevent distortion on thick-walled pipes.\n' +
@@ -10868,7 +10868,7 @@ tags: [
     title: 'DJ-10-63',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sc04.alicdn.com/kf/H79084335aa0641d08b5bae2660685fa9Y.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/db6d08494291-h79084335aa0641d08b5bae2660685fa9y.jpg',
     desc: 'DJ-10-63 Versatile Tube Cutter produces clean cuts on various pipe materials.\n' +
           'Adjustable wheel cutter with quick size setting for efficiency.\n' +
           'Hardened steel cutting wheel for smooth operation on PVC, copper, and PEX.\n' +
@@ -10893,7 +10893,7 @@ tags: [
     title: 'DJ-117 DAJING TUBE CUTTER',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.dajingtools.com/dajingtools/2023/08/17/init-2-1.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/53c74a995c30-init-2-1.png',
     desc: 'DJ-117 DAJING Tube Cutter is compact and precise for copper and small pipes.\n' +
           'Mini ratchet design allows cutting in very confined spaces.\n' +
           'Sharp replaceable wheel blade for clean, round cuts on copper, brass, and thin PVC.\n' +
@@ -10918,7 +10918,7 @@ tags: [
     title: 'DJ-103A DAJING',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61le1+DQYhL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7e9bf1de905b-61le1-dqyhl-ac-uf1000-1000-ql80.jpg',
     desc: 'DJ-103A DAJING Adjustable Cutter features sharp wheel blade for clean cuts.\n' +
           'Smooth-adjust wheel mechanism for precise control on PVC and plastic pipes.\n' +
           'High-carbon steel blade maintains edge for long cutting life.\n' +
@@ -10943,7 +10943,7 @@ tags: [
     title: 'DJ-103-32A DAJING',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.dajingtools.com/dajingtools/2023/08/17/init-2-1.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/53c74a995c30-init-2-1.png',
     desc: 'DJ-103-32A Mini Pipe Cutter is perfect for small-diameter pipes up to 32 mm.\n' +
           'Precision wheel cutter produces clean cuts on PPR, PVC, and PE.\n' +
           'Ultra-compact design fits in tight spaces and tool belts.\n' +
@@ -10968,7 +10968,7 @@ tags: [
     title: 'DJ-010 (20-32mm) DJING',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.waterware.co.nz/wp-content/uploads/2024/08/EU05409.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/551e978a5698-eu05409.png',
     desc: 'DJ-010 (20-32mm) Professional Cutter delivers clean cuts in small pipe range.\n' +
           'Ratchet-style mechanism provides high leverage for easy cutting.\n' +
           'Hardened blade ensures square, burr-free ends on PPR and PVC.\n' +
@@ -10993,7 +10993,7 @@ tags: [
     title: 'DJ-009 (20-63mm) DAJING',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ytimg.com/vi/O9jZ6cIa7X8/sddefault.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/a75d7c5e1688-sddefault.jpg',
     desc: 'DJ-009 (20-63mm) Large Capacity Cutter handles wide range of plastic pipes.\n' +
           'Powerful ratchet drive for smooth, low-effort cutting up to 63 mm.\n' +
           'Precision blade produces clean cuts ready for fusion or solvent joints.\n' +
@@ -11018,7 +11018,7 @@ tags: [
     title: 'DJ-017 DAJING (75-110mm)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://www.pepipeweldingmachine.com/pic/big/181_0.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/07ac37389d55-181-0.jpg',
     desc: 'DJ-017 DAJING (75-110mm) Heavy-Duty Cutter for large plastic pipes.\n' +
           'Extra-strong ratchet mechanism delivers high torque for big diameters.\n' +
           'Reinforced blade and frame prevent flexing on thick-walled pipes.\n' +
@@ -11043,7 +11043,7 @@ tags: [
     title: 'DJ-015 (25-32mm) DAJING+white box',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ytimg.com/vi/765HX3zP7wQ/maxresdefault.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/5c26bbda0321-maxresdefault.jpg',
     desc: 'DJ-015 (25-32mm) DAJING Cutter comes in professional white retail box.\n' +
           'Precision ratchet cutter for clean cuts on small PPR, PVC, and PE pipes.\n' +
           'Compact design ideal for tight plumbing and repair work.\n' +
@@ -11068,7 +11068,7 @@ tags: [
     title: 'DJ-023 COLOR BOX',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.listermachinetools.com/wp-content/uploads/2020/11/1605100830_PB-38-DH3.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/36373b710401-1605100830-pb-38-dh3.jpg',
     desc: 'DJ-023 Pipe Cutter in retail color box packaging for easy display.\n' +
           'Ratchet-style cutter for clean, straight cuts on PVC and plastic pipes.\n' +
           'Adjustable wheel blade system for precise cutting control.\n' +
@@ -11093,7 +11093,7 @@ tags: [
     title: 'SY25',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://www.pepipeweldingmachine.com/pic/big/181_0.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/07ac37389d55-181-0.jpg',
     desc: 'SY25 Manual Pressure Test Pump is designed for pipe system integrity testing.\n' +
           'Hand-operated pump generates up to 25 bar for accurate pressure checks.\n' +
           'Sturdy steel frame with ergonomic handle for easy pumping.\n' +
@@ -11118,7 +11118,7 @@ tags: [
     title: 'SY40',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.technicmachines.com/wp-content/uploads/2024/06/Automatic-Double-Head-Pipe-Tube-Bending-Machine.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/bcfaccc3494c-automatic-double-head-pipe-tube-bending-.webp',
     desc: 'SY40 Heavy-Duty Pipe Vise securely holds pipes during cutting and threading.\n' +
           'Large capacity jaws grip pipes from 10 mm to 115 mm diameter.\n' +
           'Chain locking mechanism provides strong, even clamping force.\n' +
@@ -11143,7 +11143,7 @@ tags: [
     title: 'DH-160S',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ytimg.com/vi/rbKkmESIltc/maxresdefault.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/3acf0ab3b4cf-maxresdefault.jpg',
     desc: 'DH-160S Hydraulic Pipe Bender is designed for accurate bending of medium pipes.\n' +
           'Hydraulic ram provides smooth, powerful bending force up to 160 mm.\n' +
           'Multiple dies included for common pipe sizes and radii.\n' +
@@ -11168,7 +11168,7 @@ tags: [
     title: 'DH-200S',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://duralbend.com/wp-content/uploads/2019/02/DM-38-DH-AUTO-K.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/dh-200s.webp',
     desc: 'DH-200S Professional Hydraulic Pipe Bender handles larger pipe diameters.\n' +
           'High-capacity hydraulic system bends up to 200 mm with precision.\n' +
           'Wide range of bending dies for different angles and radii.\n' +
@@ -11193,7 +11193,7 @@ tags: [
     title: 'DH-250S',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00dELqPkARLspw/160mm-Hydraulic-PVDF-PE-Pipe-Butt-Fusion-Welding-Machine.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/320813519958-160mm-hydraulic-pvdf-pe-pipe-butt-fusion.webp',
     desc: 'DH-250S High-Capacity Hydraulic Pipe Bender for large industrial pipes.\n' +
           'Powerful hydraulic ram bends up to 250 mm diameter with ease.\n' +
           'Comprehensive die set for multiple radii and bend angles.\n' +
@@ -11218,7 +11218,7 @@ tags: [
     title: 'DH-160D',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/2f0j00TLWozMQnaCkY/160-355mm-Butt-Fusion-Welding-Machine-HDPE-Pipe-Welding-Machine-Electric-Welding-Machine-Plastic-Pipe-Fitting-PPR-Welding-Machine.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/50ed89075735-160-355mm-butt-fusion-welding-machine-hd.webp',
     desc: 'DH-160D Durable Manual/Electric Pipe Bender offers versatile bending options.\n' +
           'Switchable manual or electric drive for different job requirements.\n' +
           'Bends up to 160 mm pipes with smooth, controlled action.\n' +
@@ -11243,7 +11243,7 @@ tags: [
     title: 'DH-200D',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ae01.alicdn.com/kf/H82c691dad2c4405f933e2005dc0daefby.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/400d584d2050-h82c691dad2c4405f933e2005dc0daefby.jpg',
     desc: 'DH-200D Heavy-Duty Pipe Bending Machine handles larger pipe sizes.\n' +
           'Powerful manual or electric operation for 200 mm pipes.\n' +
           'Wide selection of bending dies for various angles and curves.\n' +
@@ -11268,7 +11268,7 @@ tags: [
     title: '160-315 with low hydraulic',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://phoenixenergysupply.com/wp-content/uploads/2025/04/TFH2_600x448.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/1253d857be07-tfh2-600x448.png',
     desc: '160-315 Low Hydraulic Pipe Bender is designed for large-diameter bending.\n' +
           'Low-pressure hydraulic system reduces operator effort on big pipes.\n' +
           'Wide range of dies for accurate bends on 160–315 mm pipes.\n' +
@@ -11293,7 +11293,7 @@ tags: [
     title: '160-355 with high hydraulic',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/2f0j00TLWozMQnaCkY/160-355mm-Butt-Fusion-Welding-Machine-HDPE-Pipe-Welding-Machine-Electric-Welding-Machine-Plastic-Pipe-Fitting-PPR-Welding-Machine.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/50ed89075735-160-355mm-butt-fusion-welding-machine-hd.webp',
     desc: '160-355 High Hydraulic Butt Fusion Welding Machine for HDPE pipes.\n' +
           'High-pressure hydraulic system ensures strong, uniform fusion joints.\n' +
           'Wide range 160–355 mm with multiple heating and pressure settings.\n' +
@@ -11318,7 +11318,7 @@ tags: [
     title: '200 milling cutter HDPE',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ae01.alicdn.com/kf/H82c691dad2c4405f933e2005dc0daefby.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/400d584d2050-h82c691dad2c4405f933e2005dc0daefby.jpg',
     desc: '200 mm Milling Cutter / Scraper prepares HDPE pipe ends for butt fusion.\n' +
           'Manual rotary design removes oxidation layer for strong welds.\n' +
           'High-speed steel blades ensure clean, smooth surface finish.\n' +
@@ -11343,7 +11343,7 @@ tags: [
     title: 'PATA HEATER',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://phoenixenergysupply.com/wp-content/uploads/2025/04/TFH2_600x448.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/1253d857be07-tfh2-600x448.png',
     desc: 'PATA Socket Fusion Heater is a precision tool for HDPE and PPR pipe joining.\n' +
           'Accurate temperature control for consistent socket fusion welds.\n' +
           'Non-stick coated heating plates ensure clean, easy release.\n' +
@@ -11368,7 +11368,7 @@ tags: [
     title: '20-32 AUTOMATIC',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://icdn.tradew.com/file/202208/1575504/jpg/7793620.jpg?x-oss-process=image/quality,Q_90',
+    image: 'https://images.sssafetysolutions.pk/images/external/6646a8ed674c-7793620.jpg',
     desc: '20-32 Automatic Socket Fusion Welding Machine for HDPE/PPR pipes.\n' +
           'Fully automatic temperature and timing control for consistent welds.\n' +
           'Non-stick coated heating surfaces prevent material sticking.\n' +
@@ -11397,7 +11397,7 @@ tags: [
     title: 'Dual-purpose screw, 6 inches',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61iD3W1AjOL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/bb1b52cce2c4-61id3w1ajol-ac-uf894-1000-ql80.jpg',
     desc: '6-inch Dual-Purpose Screwdriver features both flathead and Phillips tips in one tool.\n' +
           'Magnetic tips securely hold screws for one-handed operation in tight spaces.\n' +
           'Chrome-vanadium steel shaft provides strength and corrosion resistance.\n' +
@@ -11422,7 +11422,7 @@ tags: [
     title: '6-inch combination pliers',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71oU+SV+yaL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/9e1b3100e361-71ou-sv-yal.jpg',
     desc: '6-inch Combination Pliers offer versatile gripping, bending, and cutting in one tool.\n' +
           'High-leverage design provides powerful cutting of soft and hard wires.\n' +
           'Induction-hardened cutting edges stay sharp through heavy use.\n' +
@@ -11447,7 +11447,7 @@ tags: [
     title: '10-inch combination pliers',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://media.fluke.com/9f077ed3-c1a1-4757-9e12-b108002e901d_original__size.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/d41055fee81c-9f077ed3-c1a1-4757-9e12-b108002e901d-ori.jpg',
     desc: '10-inch Combination Pliers deliver heavy-duty performance for demanding tasks.\n' +
           'Extra-long handles provide superior leverage for cutting thick wires.\n' +
           'Induction-hardened cutting edges handle hard and soft materials easily.\n' +
@@ -11472,7 +11472,7 @@ tags: [
     title: '10-inch combination pliers RUBBER',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://media.fluke.com/42a47432-5314-4954-80bc-b108002e8fb1_original__size.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/60da475c8615-42a47432-5314-4954-80bc-b108002e8fb1-ori.jpg',
     desc: '10-inch Combination Pliers with Rubber Insulation provide electrical safety.\n' +
           'VDE-certified insulated handles protect up to 1000V AC / 1500V DC.\n' +
           'Heavy-duty cutting edges handle hard and soft wires with ease.\n' +
@@ -11497,7 +11497,7 @@ tags: [
     title: '8-inch plastic pipe wrench',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.reedmfgco.com/assets/Images/Products/Wrenches/Strap-Wrenches/02250-SW24A-RGB__PadWzEyODAsODQ2LCJGRkZGRkYiLDBd.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/1d24df7a46d3-02250-sw24a-rgb-padwzeyodasodq2lcjgrkzgr.jpg',
     desc: '8-inch Plastic Pipe Wrench (strap type) grips pipes without surface damage.\n' +
           'Strong nylon strap with non-marring design protects chrome and plastic fittings.\n' +
           'Quick-adjust ratchet handle for fast tightening and release.\n' +
@@ -11522,7 +11522,7 @@ tags: [
     title: '10-inch plastic pipe wrench',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://media.rs-online.com/image/upload/f_auto/q_auto/v1618493888/C0519894-01.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/cbd672dea8e5-c0519894-01.jpg',
     desc: '10-inch Plastic Pipe Wrench (strap type) provides extra reach and leverage.\n' +
           'Heavy-duty nylon strap grips larger pipes without scratching surfaces.\n' +
           'Ergonomic ratchet handle for quick tightening in tight spaces.\n' +
@@ -11547,7 +11547,7 @@ tags: [
     title: '12-inch plastic pipe wrench',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.reedmfgco.com/assets/Images/Products/Wrenches/Strap-Wrenches/02255-SW18A48-RGB__PadWzEyODAsODQ2LCJGRkZGRkYiLDBd.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/e14b80723950-02255-sw18a48-rgb-padwzeyodasodq2lcjgrkz.jpg',
     desc: '12-inch Plastic Pipe Wrench (strap type) handles bigger fittings safely.\n' +
           'Extra-long nylon strap provides maximum grip on large diameters.\n' +
           'Heavy-duty ratchet mechanism for fast, secure tightening.\n' +
@@ -11572,7 +11572,7 @@ tags: [
     title: '14-inch plastic pipe wrench',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.bobvila.com/wp-content/uploads/2020/06/All-strap-wrenches.jpg?quality=85',
+    image: 'https://images.sssafetysolutions.pk/images/external/3ed1f7011e12-all-strap-wrenches.jpg',
     desc: '14-inch Plastic Pipe Wrench (strap type) delivers extra leverage for tough fittings.\n' +
           'Heavy-duty nylon strap grips securely without marking surfaces.\n' +
           'Strong ratchet handle allows fast tightening with minimal effort.\n' +
@@ -11597,7 +11597,7 @@ tags: [
     title: '18-inch plastic pipe wrench',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-9376c/images/stencil/500x659/products/37674/36678/616578__98360.1487653335.jpg?c=3',
+    image: 'https://images.sssafetysolutions.pk/images/external/300b726a462b-616578-98360-1487653335.jpg',
     desc: '18-inch Plastic Pipe Wrench (strap type) provides maximum leverage for big jobs.\n' +
           'Extra-long nylon strap securely grips oversized pipes and fittings.\n' +
           'Heavy-duty ratchet mechanism for fast, powerful tightening.\n' +
@@ -11622,7 +11622,7 @@ tags: [
     title: '24-inch plastic pipe wrench',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.reedmfgco.com/assets/Images/Products/Wrenches/Strap-Wrenches/02250-SW24A-RGB__PadWzEyODAsODQ2LCJGRkZGRkYiLDBd.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/1d24df7a46d3-02250-sw24a-rgb-padwzeyodasodq2lcjgrkzgr.jpg',
     desc: '24-inch Plastic Pipe Wrench (strap type) offers ultimate leverage for massive fittings.\n' +
           'Extra-wide nylon strap grips very large diameter pipes securely.\n' +
           'Heavy-duty ratchet handle for fast, high-torque tightening.\n' +
@@ -11647,7 +11647,7 @@ tags: [
     title: '6-inch Cable Cutter',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/316iMwQ+ZKS._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/3060f07759f5-316imwq-zks-ac-uf894-1000-ql80.jpg',
     desc: '6-inch Cable Cutter delivers clean, precise cuts on electrical and communication cables.\n' +
           'High-leverage design reduces hand effort for thick cables.\n' +
           'Induction-hardened blades cut copper, aluminum, and steel wires.\n' +
@@ -11672,7 +11672,7 @@ tags: [
     title: '8-inch Cable Cutter',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/514bKFhn0CL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/bee2628ec890-514bkfhn0cl-ac-uf894-1000-ql80.jpg',
     desc: '8-inch Cable Cutter handles thicker cables with heavy-duty performance.\n' +
           'Extra leverage design cuts large gauge copper and aluminum easily.\n' +
           'Hardened cutting edges maintain sharpness through heavy use.\n' +
@@ -11697,7 +11697,7 @@ tags: [
     title: '10-inch Cable Cutter',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.hittools.co.jp/ap/archive/img/original/L/WC_L.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/98a5a05623de-wc-l.jpg',
     desc: '10-inch Cable Cutter provides maximum leverage for thick, multi-strand cables.\n' +
           'High-torque design cuts large copper, aluminum, and ACSR conductors.\n' +
           'Induction-hardened blades stay sharp through tough materials.\n' +
@@ -11722,7 +11722,7 @@ tags: [
     title: '7pcs Trapezoid Handle Cloth Bag Screwdriver Set',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/images/g/zj4AAeSwoU1oeS7S/s-l1200.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/af7fcc70f127-s-l1200.jpg',
     desc: '7pcs Trapezoid Handle Screwdriver Set includes flat and Phillips heads.\n' +
           'Unique trapezoid handles provide better torque and comfort.\n' +
           'Magnetic tips hold screws securely for one-handed work.\n' +
@@ -11747,7 +11747,7 @@ tags: [
     title: '3 METER * 19MM MEASURING TAPE',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'http://www.china-tapemeasure.com/steel-measuring-tape/SMT-18.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/93743ac8750d-smt-18.jpg',
     desc: '3 Meter × 19mm Measuring Tape offers compact, accurate measurements.\n' +
           'High-visibility yellow blade with clear black markings.\n' +
           'Auto-lock mechanism holds tape securely at desired length.\n' +
@@ -11772,7 +11772,7 @@ tags: [
     title: '5 METER * 19MM MEASURING TAPE',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://s.alicdn.com/@sc01/kf/He4cc36a17ca147f38f0a930050ed3461e.jpg_720x720q50.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/2481d7225de3-he4cc36a17ca147f38f0a930050ed3461e.jpg_720x720q50.jpg',
     desc: '5 Meter × 19mm Measuring Tape provides extended reach with auto-lock.\n' +
           'Wide 19mm blade stands straight for accurate overhead measurements.\n' +
           'Clear black-on-yellow markings for easy reading in low light.\n' +
@@ -11797,7 +11797,7 @@ tags: [
     title: '7.5 METER*25MM MEASURING TAPE',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61bLaYiGPSL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/0f7069fee2d2-61blayigpsl-ac-uf1000-1000-ql80.jpg',
     desc: '7.5 Meter × 25mm Measuring Tape offers extra-wide blade for superior standout.\n' +
           '25mm width stands rigid up to 2.5+ meters for one-person overhead use.\n' +
           'High-contrast black-on-yellow markings for fast, accurate reading.\n' +
@@ -11822,7 +11822,7 @@ tags: [
     title: 'HSC86-4 Sleeve-type special pliers (forming a square shape after crimping)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/51XZH2i2g+L._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/01f43b46a543-51xzh2i2g-l-ac-uf894-1000-ql80.jpg',
     desc: 'HSC86-4 Sleeve-type Special Pliers create strong square crimps on ferrules.\n' +
           'Ratchet mechanism ensures consistent, full-cycle crimping pressure.\n' +
           'Precision dies produce clean, uniform square-shaped crimps.\n' +
@@ -11847,7 +11847,7 @@ tags: [
     title: 'HSC86-6 Sleeve-type special pliers (hexagonal shape after crimping)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.iwiss.com/cdn/shop/files/preview_images/HSC8_6-6_1024x.png?v=1744084886',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/hsc86-6-sleeve-type-special-pliers-hexagonal-shape-after-crimping.jpg',
     desc: 'HSC86-6 Sleeve-type Special Pliers produce strong hexagonal crimps on ferrules.\n' +
           'Self-adjusting ratchet ensures complete, uniform crimping every time.\n' +
           'Precision hexagonal dies create secure, gas-tight connections.\n' +
@@ -11872,7 +11872,7 @@ tags: [
     title: 'HS-2546B Solar Terminal MC4 Crimp Red',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://unpluggedpowersystems.ca/wp-content/uploads/2024/08/71JRnI53P4L._AC_SL1500_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/903fa00e649e-71jrni53p4l-ac-sl1500.jpg',
     desc: 'HS-2546B Solar Terminal MC4 Crimp Tool (Red) for photovoltaic connectors.\n' +
           'Ratchet mechanism ensures full-cycle, consistent crimping force.\n' +
           'Precision dies create secure, gas-tight MC4 terminal connections.\n' +
@@ -11897,7 +11897,7 @@ tags: [
     title: 'HS-35MF Insulated and non-insulated sleeve terminal (Trapezoidal crimp)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/2f0j00fMvCwPbqrukW/Trapezoid-Manual-Crimping-Tool-an-16wf-for-Wire-Ferrule-End-Sleeves-6-16mm2.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/58ed63d54d0e-trapezoid-manual-crimping-tool-an-16wf-f.webp',
     desc: 'HS-35MF Crimping Pliers produce trapezoidal crimps on sleeve terminals.\n' +
           'Ratchet mechanism ensures consistent, full-cycle crimping pressure.\n' +
           'Precision dies for both insulated and non-insulated ferrules.\n' +
@@ -11922,7 +11922,7 @@ tags: [
     title: 'HS-03BC Non-pre-insulated open plug terminal',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://img.alicdn.com/imgextra/i1/6000000005432/O1CN01QrTIMm1pzu41Ou1kf_!!6000000005432-0-tbvideo.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/4dafabb575bb-o1cn01qrtimm1pzu41ou1kf-6000000005432-0-.jpg',
     desc: 'HS-03BC Crimping Tool for non-pre-insulated open plug terminals.\n' +
           'Ratchet mechanism provides consistent crimping force every time.\n' +
           'Precision dies create secure, gas-tight connections on open lugs.\n' +
@@ -11947,7 +11947,7 @@ tags: [
     title: 'Large Y.O Terminal Crimping Pliers',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ae01.alicdn.com/kf/Sa72759d6deb440e5983be98e96e46a073.jpg?width=1500&height=1186&hash=2686',
+    image: 'https://images.sssafetysolutions.pk/images/external/e120650faef7-sa72759d6deb440e5983be98e96e46a073.jpg',
     desc: 'Large Y.O Terminal Crimping Pliers handle heavy-gauge terminals.\n' +
           'High-leverage ratchet system for powerful crimping on large lugs.\n' +
           'Precision dies produce strong, gas-tight connections.\n' +
@@ -11972,7 +11972,7 @@ tags: [
     title: 'HS-07/HS-02 Multi-function Wire Stripper (Stripping, Cutting, Crimping Pliers)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/416hWAalebL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/792200405efc-416hwaalebl-ac-uf1000-1000-ql80.jpg',
     desc: 'HS-07/HS-02 Multi-function Wire Stripper combines stripping, cutting, and crimping.\n' +
           'Precision stripping holes for 0.5–6 mm² wires without damage.\n' +
           'Sharp cutting blades handle soft and hard wires cleanly.\n' +
@@ -11997,7 +11997,7 @@ tags: [
     title: 'SN Pliers + 5 Sets of Jaw Covers',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.icrimptools.com/cdn/shop/files/preview_images/IWS-30J_1024x.png?v=1703834928',
+    image: 'https://images.sssafetysolutions.pk/images/external/77e648a390f2-iws-30j-1024x.png',
     desc: 'SN Pliers with 5 Sets of Jaw Covers offer versatile gripping options.\n' +
           'Interchangeable jaw covers protect delicate surfaces from scratches.\n' +
           'High-leverage design for strong gripping and cutting.\n' +
@@ -12022,7 +12022,7 @@ tags: [
     title: 'HS-16',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ceaworld.com/static/upload/image/20240118/1705560504943216.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/15c02164b71e-1705560504943216.jpg',
     desc: 'HS-16 Ratchet Crimping Tool for medium-size terminals and connectors.\n' +
           'Self-adjusting ratchet ensures full-cycle, consistent crimps.\n' +
           'Precision dies for secure connections on 0.5–6 mm² wires.\n' +
@@ -12047,7 +12047,7 @@ tags: [
     title: 'HS-38',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/41bqBsIWGwL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/15871dd324ab-41bqbsiwgwl-ac-uf894-1000-ql80.jpg',
     desc: 'HS-38 Heavy-Duty Crimping Pliers for larger terminals and lugs.\n' +
           'High-leverage ratchet system for powerful crimping force.\n' +
           'Precision dies create strong connections on 6–50 mm² wires.\n' +
@@ -12072,7 +12072,7 @@ tags: [
     title: 'HS-30J Pre-insulated terminal',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://sjc-estore.com/wp-content/uploads/2023/04/HS-30J-5ed5b70c1fa63.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/hs-30j-pre-insulated-terminal.webp',
     desc: 'HS-30J Crimping Tool for pre-insulated terminals with color-coded dies.\n' +
           'Ratchet mechanism ensures full-cycle, uniform crimping pressure.\n' +
           'Color-coded dies for red, blue, yellow terminals (0.5–6 mm²).\n' +
@@ -12097,7 +12097,7 @@ tags: [
     title: 'S016-4A Sleeve-type special pliers (hexagonal after crimping)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61mKc58I4YL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/016735340a9f-61mkc58i4yl-ac-uf1000-1000-ql80.jpg',
     desc: 'S016-4A Sleeve-type Special Pliers create strong hexagonal crimps.\n' +
           'Self-adjusting ratchet for consistent crimping force.\n' +
           'Precision hexagonal dies for gas-tight sleeve connections.\n' +
@@ -12122,7 +12122,7 @@ tags: [
     title: '16-300 BOX SET',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/00/s/OTYwWDEyODA=/z/Kv8AAOSwDsxoByie/$_57.JPG?set_id=880000500F',
+    image: 'https://images.sssafetysolutions.pk/images/external/3229f28adb98-57.jpg',
     desc: '16-300mm² Crimping Tool Box Set includes multiple dies and case.\n' +
           'Heavy-duty ratchet crimper for large lugs and terminals.\n' +
           'Comprehensive die set covers wide range of cable sizes.\n' +
@@ -12147,7 +12147,7 @@ tags: [
     title: 'Folding wire stripper (with hook blade)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-g9mwmghvga/images/stencil/1280x1280/products/15558/15829/CONXTOOL-93082__28166.1744118898.jpg?c=1',
+    image: 'https://images.sssafetysolutions.pk/images/external/85c1cdbfc996-conxtool-93082-28166-1744118898.jpg',
     desc: 'Folding Wire Stripper with Hook Blade is compact and multi-functional.\n' +
           'Folds for easy pocket or belt storage when not in use.\n' +
           'Precision stripping holes for 0.5–6 mm² wires.\n' +
@@ -12172,7 +12172,7 @@ tags: [
     title: 'Multi-function crimping pliers',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/41C7Sz5wtsL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/d11f15ad2854-41c7sz5wtsl-ac-uf1000-1000-ql80.jpg',
     desc: 'Multi-function Crimping Pliers combine crimping, stripping, and cutting.\n' +
           'Ratchet mechanism for consistent crimping on various terminals.\n' +
           'Precision stripping holes and sharp cutting blades.\n' +
@@ -12197,7 +12197,7 @@ tags: [
     title: '18-inch cable cutter',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-htnyngf/images/stencil/1280x1280/products/54/22412/High-Leverage-Cable-Cutter-VT63050__45009.1770228357.jpg?c=2',
+    image: 'https://images.sssafetysolutions.pk/images/external/5789ce8edf88-high-leverage-cable-cutter-vt63050-45009.jpg',
     desc: '18-inch Cable Cutter provides long-reach cutting for thick cables.\n' +
           'High-leverage design cuts large multi-strand conductors easily.\n' +
           'Hardened blades handle copper, aluminum, and steel cables.\n' +
@@ -12222,7 +12222,7 @@ tags: [
     title: '24-inch cable cutter',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/images/g/iEEAAOSwcNNm~GFv/s-l1200.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/aad1bcb655aa-s-l1200.jpg',
     desc: '24-inch Cable Cutter offers maximum leverage for very thick cables.\n' +
           'Extra-long handles provide superior cutting force.\n' +
           'Hardened cutting edges slice through large copper and aluminum conductors.\n' +
@@ -12247,7 +12247,7 @@ tags: [
     title: '32-inch cable cutter',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.versales.com/images/products/1590/C16B-Cable-Cutter_md.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/32-inch-cable-cutter.webp',
     desc: '32-inch Cable Cutter delivers extreme leverage for massive cables.\n' +
           'Ultra-long handles generate tremendous cutting power.\n' +
           'Hardened blades cut heavy multi-strand copper and aluminum.\n' +
@@ -12272,7 +12272,7 @@ tags: [
     title: '36-inch cable cutter',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/images/g/f-kAAOSwyWlgz6he/s-l1200.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/34503985e102-s-l1200.jpg',
     desc: '36-inch Cable Cutter provides ultimate power for largest cables.\n' +
           'Extra-long handles deliver maximum cutting force.\n' +
           'Hardened cutting edges slice through heavy-duty conductors.\n' +
@@ -12297,7 +12297,7 @@ tags: [
     title: '9-Inch Multi-Function Wire Stripper',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/S/aplus-media-library-service-media/7c33fdf6-aa51-41a7-906e-18275ecbe9c3.__CR0,0,970,600_PT0_SX970_V1___.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/39771f6e8759-7c33fdf6-aa51-41a7-906e-18275ecbe9c3-cr0.png',
     desc: '9-inch Multi-Function Wire Stripper combines stripping, cutting, and crimping.\n' +
           'Precision stripping holes for 0.5–10 mm² wires.\n' +
           'Sharp cutting jaws handle soft and hard wires cleanly.\n' +
@@ -12322,7 +12322,7 @@ tags: [
     title: 'Bee Handle Wire Stripper',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.latiendadelapicultor.com/5895/zig-zag-tighten-wired-frames-crimping-tool.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8f705fdecfa2-zig-zag-tighten-wired-frames-crimping-to.jpg',
     desc: 'Bee Handle Wire Stripper features ergonomic bee-shape grip for comfort.\n' +
           'Precision stripping holes for 0.5–6 mm² wires without damage.\n' +
           'Sharp blades cut wires cleanly with minimal effort.\n' +
@@ -12347,7 +12347,7 @@ tags: [
     title: '727 Ratchet 7PCS',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://images.performancebike.com/cdn-cgi/image/f=auto,width=950/images/large/bikes/topeak/tt2628.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/36edd07fc662-tt2628.jpg',
     desc: '727 Ratchet 7PCS Set includes sockets, extensions, and ratchet handle.\n' +
           '72-tooth ratchet mechanism for smooth, fast operation.\n' +
           'Chrome-vanadium steel with mirror finish for durability.\n' +
@@ -12372,7 +12372,7 @@ tags: [
     title: '8-inch steel wire pliers',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/512QaXhhq8L._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/29bbc2929f84-512qaxhhq8l-ac-uf894-1000-ql80.jpg',
     desc: '8-inch Steel Wire Pliers provide powerful twisting and cutting.\n' +
           'High-leverage design cuts hard steel wires with ease.\n' +
           'Induction-hardened cutting edges stay sharp.\n' +
@@ -12397,7 +12397,7 @@ tags: [
     title: '8-inch pointed nose',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://images.tekton.com/assets/tekton-gripping-pliers-x13_in-hand.jpg?width=1536&quality=75',
+    image: 'https://images.sssafetysolutions.pk/images/external/73d1db955091-tekton-gripping-pliers-x13-in-hand.jpg',
     desc: '8-inch Pointed Nose Pliers offer precision gripping in tight spaces.\n' +
           'Long, thin jaws reach into confined areas easily.\n' +
           'Serrated tips provide secure hold on small components.\n' +
@@ -12422,7 +12422,7 @@ tags: [
     title: '14PCS 8-24mm Cloth Bags',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://i.ebayimg.com/images/g/k7sAAeSwggBopnQ7/s-l1200.png',
+    image: 'https://images.sssafetysolutions.pk/images/external/9d7cbd9967d1-s-l1200.png',
     desc: '14PCS 8-24mm Wrench Set in Cloth Bag covers common metric sizes.\n' +
           'Chrome-vanadium steel with mirror finish for durability.\n' +
           '12-point box end and open end for versatility.\n' +
@@ -12447,7 +12447,7 @@ tags: [
     title: '15*980 Transparent Waterproof Cover Steel Cable Lock',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61E53Nmi0hL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6a468c25ca92-61e53nmi0hl.jpg',
     desc: '15×980mm Steel Cable Lock with transparent waterproof cover for security.\n' +
           'Heavy-duty braided steel cable resists cutting and weather.\n' +
           'Transparent PVC cover protects against moisture and corrosion.\n' +
@@ -12472,7 +12472,7 @@ tags: [
     title: '880#15*980 White Head Round Cable Lock',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://d2jpx6ncc90twu.cloudfront.net/files/product/large/589365.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/28588d7a57b1-589365.jpg',
     desc: '880# 15×980 mm White Head Round Cable Lock provides strong theft protection.\n' +
           'Heavy-duty braided steel cable with round profile resists cutting tools.\n' +
           'White ABS-coated lock head with 4-digit resettable combination mechanism.\n' +
@@ -12497,7 +12497,7 @@ tags: [
     title: 'Tire Pressure Gauge SMALL',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://images.rustysoffroad.com/cdn/shop/products/ARB506-959384_1000x1000.jpg?v=1648783060',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/tire-pressure-gauge-small.webp',
     desc: 'Small Tire Pressure Gauge delivers quick, accurate readings in a compact size.\n' +
           'Analog dial with clear PSI and bar markings for easy interpretation.\n' +
           'Chrome-plated metal body resists corrosion and withstands daily use.\n' +
@@ -12522,7 +12522,7 @@ tags: [
     title: 'Tire Pressure Gauge L',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://d2jpx6ncc90twu.cloudfront.net/files/product/large/589365.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/28588d7a57b1-589365.jpg',
     desc: 'Large Dial Tire Pressure Gauge offers easy-to-read measurements.\n' +
           'Oversized face with bold PSI and bar scale for quick reading.\n' +
           'Heavy-duty chrome-plated body with protective rubber boot.\n' +
@@ -12547,7 +12547,7 @@ tags: [
     title: 'Flat small internal hex card insert',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61Wi5rDaJdL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/fbd16d7d5d9e-61wi5rdajdl-ac-uf894-1000-ql80.jpg',
     desc: 'Flat Small Internal Hex Card Insert bits provide precise screwdriving.\n' +
           'High-grade S2 steel construction for long service life.\n' +
           'Precision-machined hex tips fit snugly without cam-out.\n' +
@@ -12572,7 +12572,7 @@ tags: [
     title: 'Flat Phillips hex Socket Insert',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/616OH9dsDfL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/4a3f7c0d2b7b-616oh9dsdfl-ac-uf1000-1000-ql80.jpg',
     desc: 'Flat Phillips Hex Socket Insert bits combine Phillips and hex drive.\n' +
           'Dual-function design fits both Phillips screws and hex sockets.\n' +
           'High-torque S2 steel construction resists cam-out and wear.\n' +
@@ -12597,7 +12597,7 @@ tags: [
     title: 'Flat internal hex socket card',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61Wi5rDaJdL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/fbd16d7d5d9e-61wi5rdajdl-ac-uf894-1000-ql80.jpg',
     desc: 'Flat Internal Hex Socket Card set offers multiple hex sizes in one pack.\n' +
           'Precision-machined hex tips fit snugly in socket-head screws.\n' +
           'High-grade S2 steel with hardened tips for long wear life.\n' +
@@ -12622,7 +12622,7 @@ tags: [
     title: 'Flat small internal hex double bubble',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.shopify.com/s/files/1/0021/0527/8543/files/Screenshot_2025-09-15_133738_175796506868c86b0c015041536.png?v=1757965069',
+    image: 'https://images.sssafetysolutions.pk/images/external/ae8bc932954e-screenshot-2025-09-15-133738-17579650686.png',
     desc: 'Flat Small Internal Hex Double Bubble bits feature reinforced double-bubble shank.\n' +
           'Extra-strong design resists twisting and cam-out under high torque.\n' +
           'Precision small hex tips for delicate socket-head screws.\n' +
@@ -12647,7 +12647,7 @@ tags: [
     title: 'Flat hex socket double bubble',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/51S6RVgPbYL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/301992058aa6-51s6rvgpbyl.jpg',
     desc: 'Flat Hex Socket Double Bubble bits offer reinforced strength for socket screws.\n' +
           'Double-bubble shank design greatly increases torsion resistance.\n' +
           'Precision hex tips prevent stripping of socket-head fasteners.\n' +
@@ -12672,7 +12672,7 @@ tags: [
     title: 'Flat Large Internal Hex Double Bulge',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://edisonmed.com/media/magefan_blog/Internal-Hex-conn.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/86cdb2b8cbd3-internal-hex-conn.jpg',
     desc: 'Flat Large Internal Hex Double Bulge bits handle bigger socket screws.\n' +
           'Double-bulge reinforced shank provides extreme torque resistance.\n' +
           'Large hex sizes fit heavy machinery and structural socket bolts.\n' +
@@ -12697,7 +12697,7 @@ tags: [
     title: 'Hanging Card Pearl Nickel 8 Steel PLIER',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71oU+SV+yaL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/9e1b3100e361-71ou-sv-yal.jpg',
     desc: 'Pearl Nickel 8-inch Steel Plier on hanging card for retail display.\n' +
           'Polished pearl nickel finish provides corrosion resistance and premium look.\n' +
           'High-leverage design for powerful gripping and cutting.\n' +
@@ -12722,7 +12722,7 @@ tags: [
     title: 'Hanging Card Pearl Nickel 6-ROSE PLIASS',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71oU+SV+yaL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/9e1b3100e361-71ou-sv-yal.jpg',
     desc: 'Pearl Nickel 6-inch Rose Pliers on hanging card for attractive display.\n' +
           'Rose (diagonal) cutting head for flush cuts on wires and nails.\n' +
           'Polished pearl nickel plating resists corrosion and looks premium.\n' +
@@ -12747,7 +12747,7 @@ tags: [
     title: 'Hanging Card Pearl Nickel 6 CUTTER',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/2f0j00upgfEdwRZFoO/CRV-Carbon-Steel-Straight-Cutting-Aviation-Snip-with-Wire-Cutter.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/c4db85b892d9-crv-carbon-steel-straight-cutting-aviati.webp',
     desc: 'Pearl Nickel 6-inch Diagonal Cutter on hanging card for retail presentation.\n' +
           'Polished pearl nickel finish offers corrosion protection and premium appearance.\n' +
           'Sharp induction-hardened cutting edges for clean wire and cable cuts.\n' +
@@ -12776,7 +12776,7 @@ tags: [
     title: 'MX103 400W 10mm Lightweight Electric Drill',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71YZHO5VfwL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8015f266e10f-71yzho5vfwl-ac-uf1000-1000-ql80.jpg',
     desc: 'MX103 400W Lightweight Electric Drill is perfect for everyday drilling tasks.\n' +
           'Powerful 400W motor with variable speed 0–3000 rpm for precise control.\n' +
           '10mm keyless chuck allows quick bit changes without tools.\n' +
@@ -12801,7 +12801,7 @@ tags: [
     title: 'FOSTER 400W 10mm Lightweight Electric Drill',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71YZHO5VfwL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8015f266e10f-71yzho5vfwl-ac-uf1000-1000-ql80.jpg',
     desc: 'FOSTER 400W Lightweight Electric Drill offers smooth, consistent drilling performance.\n' +
           '400W high-efficiency motor with variable speed trigger 0–3000 rpm.\n' +
           '10mm keyless chuck for fast, tool-free bit installation.\n' +
@@ -12826,7 +12826,7 @@ tags: [
     title: 'MX1022 mega 350W 10mm Electric Drill',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71YZHO5VfwL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8015f266e10f-71yzho5vfwl-ac-uf1000-1000-ql80.jpg',
     desc: 'MX1022 Mega 350W Electric Drill is compact yet powerful for precision work.\n' +
           '350W motor with smooth variable speed 0–3000 rpm control.\n' +
           '10mm keyless chuck for rapid bit swaps and secure hold.\n' +
@@ -12851,7 +12851,7 @@ tags: [
     title: 'MX106 BOLTON 400W 10mm Lightweight Electric Drill',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71YZHO5VfwL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8015f266e10f-71yzho5vfwl-ac-uf1000-1000-ql80.jpg',
     desc: 'MX106 BOLTON 400W Lightweight Electric Drill combines power and portability.\n' +
           '400W motor delivers consistent torque with 0–3000 rpm variable speed.\n' +
           '10mm keyless chuck for quick, secure bit changes.\n' +
@@ -12876,7 +12876,7 @@ tags: [
     title: 'MX105 400W 10mm Lightweight Electric Drill',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71YZHO5VfwL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8015f266e10f-71yzho5vfwl-ac-uf1000-1000-ql80.jpg',
     desc: 'MX105 400W Lightweight Electric Drill is built for comfort and control.\n' +
           '400W high-efficiency motor with smooth 0–3000 rpm variable trigger.\n' +
           '10mm keyless chuck for instant bit changes and firm grip.\n' +
@@ -12901,7 +12901,7 @@ tags: [
     title: 'MX107 400W 10mm Lightweight Electric Drill',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71YZHO5VfwL._AC_UF1000,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/8015f266e10f-71yzho5vfwl-ac-uf1000-1000-ql80.jpg',
     desc: 'MX107 400W Lightweight Electric Drill offers smooth, powerful performance.\n' +
           '400W motor with full variable speed range 0–3000 rpm.\n' +
           '10mm keyless chuck ensures quick, secure bit installation.\n' +
@@ -12926,7 +12926,7 @@ tags: [
     title: 'MX1014 700W 13mm High Torque Electric Drill',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.thewirecutter.com/wp-content/media/2025/05/BEST-DRILLS-2048px-3211.jpg?auto=webp&quality=75&width=1024',
+    image: 'https://images.sssafetysolutions.pk/images/external/c4734f470832-best-drills-2048px-3211.jpg',
     desc: 'MX1014 700W High Torque Electric Drill tackles demanding drilling jobs.\n' +
           'Powerful 700W motor with variable speed 0–3000 rpm for full control.\n' +
           '13mm keyless chuck handles larger bits and higher torque loads.\n' +
@@ -12951,7 +12951,7 @@ tags: [
     title: 'MX308 710W 13mm Impact Drill',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.tatoltool.com/wp-content/uploads/2022/02/900W-rotary-hammer-drill-scaled.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/mx308-710w-13mm-impact-drill.webp',
     desc: 'MX308 710W 13mm Impact Drill combines drilling and hammer action.\n' +
           '710W motor with variable speed 0–3000 rpm and impact function.\n' +
           '13mm keyless chuck for quick bit changes and secure hold.\n' +
@@ -12976,7 +12976,7 @@ tags: [
     title: 'MX402 VERTIGO GOLD 850W 100mm Angle Grinder',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.totoltool.com/wp-content/uploads/2023/04/125mm-electric-angle-grinder-machine.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/962e342932fc-125mm-electric-angle-grinder-machine.webp',
     desc: 'MX402 VERTIGO GOLD 850W 100mm Angle Grinder is compact and powerful.\n' +
           '850W high-speed motor reaches 11,000 rpm for fast material removal.\n' +
           'M10 spindle compatible with 100mm grinding and cutting discs.\n' +
@@ -13001,7 +13001,7 @@ tags: [
     title: 'Variable 5" 850W 125mm Angle Grinder',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.totoltool.com/wp-content/uploads/2023/04/125mm-electric-angle-grinder-machine.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/962e342932fc-125mm-electric-angle-grinder-machine.webp',
     desc: 'Variable Speed 850W 125mm Angle Grinder offers adjustable performance.\n' +
           '850W motor with variable speed wheel for precise control.\n' +
           '125mm disc size with M14 spindle for grinding, cutting, polishing.\n' +
@@ -13026,7 +13026,7 @@ tags: [
     title: 'MX601 1200W 180mm Polisher',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://ronixtools.com/img/media/products/6110/og-6110-en.webp',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/mx601-1200w-180mm-polisher.webp',
     desc: 'MX601 1200W 180mm Polisher delivers professional finishing results.\n' +
           'Powerful 1200W motor with variable speed 0–3500 rpm control.\n' +
           '180mm backing pad for large surface polishing and buffing.\n' +
@@ -13051,7 +13051,7 @@ tags: [
     title: 'MX702 1600W SDS-Max Demolition Hammer',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00YUrkojgPVIbQ/Populus-Industrial-Quality-pH65-Demolition-Breaker-High-Quality-Electric-Demolition-Hammer-Power-Tools-Jack-Hammer-Rotary-Hammer-1600W-for-Turkish-Market.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/da5611031cc9-populus-industrial-quality-ph65-demoliti.webp',
     desc: 'MX702 1600W SDS-Max Demolition Hammer breaks concrete with high impact energy.\n' +
           'Powerful 1600W motor delivers heavy blows for fast material removal.\n' +
           'SDS-Max chuck for quick, secure chisel and point bit changes.\n' +
@@ -13076,7 +13076,7 @@ tags: [
     title: 'MX707 1200W Demolition Hammer',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00YUrkojgPVIbQ/Populus-Industrial-Quality-pH65-Demolition-Breaker-High-Quality-Electric-Demolition-Hammer-Power-Tools-Jack-Hammer-Rotary-Hammer-1600W-for-Turkish-Market.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/da5611031cc9-populus-industrial-quality-ph65-demoliti.webp',
     desc: 'MX707 1200W Demolition Hammer is designed for medium to heavy breaking.\n' +
           '1200W motor generates strong impact force for concrete and brick.\n' +
           'SDS-Max tool holder for fast accessory changes.\n' +
@@ -13101,7 +13101,7 @@ tags: [
     title: 'MX7011 1450W 35mm Demolition Hammer',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.klium.com/images/ec7cd8fa-be1c-4e8e-a426-3a169cf48f97/makita_hm0870c_3/makita_hm0870c_3.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/7ee1f3145d40-makita-hm0870c-3.jpg',
     desc: 'MX7011 1450W 35mm Demolition Hammer tackles the toughest breaking jobs.\n' +
           'High-power 1450W motor with massive impact energy.\n' +
           '35mm hex chuck accepts heavy-duty chisels and points.\n' +
@@ -13126,7 +13126,7 @@ tags: [
     title: 'MX802 900W 26mm Rotary Hammer (with BMC box)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://www.tatoltool.com/wp-content/uploads/2022/02/900W-rotary-hammer-drill-scaled.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/mx308-710w-13mm-impact-drill.webp',
     desc: 'MX802 900W 26mm Rotary Hammer with BMC box offers 3-mode versatility.\n' +
           '900W motor with 0–1100 rpm and 0–4800 bpm impact rate.\n' +
           'SDS-plus chuck for quick drill, hammer, and chisel changes.\n' +
@@ -13151,7 +13151,7 @@ tags: [
     title: 'MX802 900W 26mm Rotary Hammer (carton only)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://stream.ronixtools.com:8443/thumb-site/products/2723/639064845266066946.mp4/thumb-1.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/mx802-900w-26mm-rotary-hammer-carton-only.webp',
     desc: 'MX802 900W 26mm Rotary Hammer (machine only in carton) for 3-mode operation.\n' +
           '900W powerful motor with variable speed and high impact rate.\n' +
           'SDS-plus system for fast bit changes in drilling and chiseling.\n' +
@@ -13176,7 +13176,7 @@ tags: [
     title: 'MX903 1500W 125mm Marble Cutter',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00UhKWdDkBgTpG/Populus-New-Arrival-Industrial-Quality-1500W-Heavy-Duty-High-Quality-Electric-Marble-Cutter-125mm-Marble-Tools-Table-Cutter-Motor.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/f4fe6ba6899c-populus-new-arrival-industrial-quality-1.webp',
     desc: 'MX903 1500W 125mm Marble Cutter slices through stone with power.\n' +
           '1500W high-torque motor with 11,000 rpm no-load speed.\n' +
           '125mm blade capacity for clean cuts in marble, granite, tile.\n' +
@@ -13201,7 +13201,7 @@ tags: [
     title: 'MX1101 400W Electric Blower',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/S/aplus-media-library-service-media/b5e33713-8090-42a0-8e33-246202213812.__CR0,0,970,600_PT0_SX970_V1___.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/1ad318b24735-b5e33713-8090-42a0-8e33-246202213812-cr0.jpg',
     desc: 'MX1101 400W Electric Blower clears dust and debris quickly.\n' +
           '400W motor generates 16000 rpm high-velocity airflow.\n' +
           'Compact lightweight design for easy one-hand operation.\n' +
@@ -13226,7 +13226,7 @@ tags: [
     title: 'MX1104 850W Electric Blower',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/S/aplus-media-library-service-media/b5e33713-8090-42a0-8e33-246202213812.__CR0,0,970,600_PT0_SX970_V1___.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/1ad318b24735-b5e33713-8090-42a0-8e33-246202213812-cr0.jpg',
     desc: 'MX1104 850W Electric Blower provides strong, adjustable airflow.\n' +
           '850W powerful motor with variable speed up to 16000 rpm.\n' +
           'High-volume air output for heavy leaves, dust, and debris.\n' +
@@ -13251,7 +13251,7 @@ tags: [
     title: 'MX1402 1600W Car Washer (Copper)',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/81oX6bEhh4L._AC_SL1500_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/mx1402-1600w-car-washer-copper.jpg',
     desc: 'MX1402 1600W Car Washer with copper motor delivers strong pressure cleaning.\n' +
           '1600W copper-wound motor with max 110 bar pressure output.\n' +
           'Adjustable spray nozzle for fan, jet, and mist patterns.\n' +
@@ -13277,7 +13277,7 @@ tags: [
     title: 'MX1703 750W Electric Vibrator',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://image.made-in-china.com/365f3j00dlZVJsqKktrG/Populus-New-Arrival-Industrial-Quality-Small-Mini-Electric-Hand-Held-Portable-Handy-Electric-Concrete-Vibrator-Power-Tools-750W.webp',
+    image: 'https://images.sssafetysolutions.pk/images/external/5fc99a317f04-populus-new-arrival-industrial-quality-s.webp',
     desc: 'MX1703 750W Electric Vibrator removes air bubbles from concrete.\n' +
           '750W motor drives 35mm poker for effective vibration.\n' +
           '1.5m flexible shaft reaches deep into forms and columns.\n' +
@@ -13302,7 +13302,7 @@ tags: [
     title: 'mx1999 2000W Hot Air Gun',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71s4aUP3XpL._AC_SL1500_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/mx1999-2000w-hot-air-gun.jpg',
     desc: 'MX1999 2000W Hot Air Gun provides dual-temperature heat control.\n' +
           '2000W powerful heating element with 350°C and 600°C settings.\n' +
           'Variable airflow control for precise heat application.\n' +
@@ -13327,7 +13327,7 @@ tags: [
     title: 'mx 2150 12V 10mm Cordless Drill',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71rtqKUNKhL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6ec07bfcc6cf-71rtqkunkhl.jpg',
     desc: 'MX 2150 12V 10mm Cordless Drill offers portable drilling convenience.\n' +
           '12V lithium battery with 30Nm max torque for light to medium tasks.\n' +
           'Variable 2-speed gearbox 0–350 / 0–1350 rpm with 18+1 clutch settings.\n' +
@@ -13352,7 +13352,7 @@ tags: [
     title: 'mx2151 21V Battery Drill with Double Battery BMC Box',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71rtqKUNKhL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6ec07bfcc6cf-71rtqkunkhl.jpg',
     desc: 'MX2151 21V Cordless Drill Kit includes two batteries and BMC case.\n' +
           '21V lithium system with high torque output for demanding tasks.\n' +
           '2-speed gearbox and 18+1 torque settings for versatility.\n' +
@@ -13377,7 +13377,7 @@ tags: [
     title: 'mx2152 21V Large Battery Drill with Double Battery BMC Box',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/71rtqKUNKhL.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/6ec07bfcc6cf-71rtqkunkhl.jpg',
     desc: 'MX2152 21V Large Battery Drill Kit with two high-capacity batteries.\n' +
           '21V system with extra-large batteries for extended runtime.\n' +
           'High-torque gearbox and 18+1 clutch for tough applications.\n' +
@@ -13402,7 +13402,7 @@ tags: [
     title: 'mx7720 4pcs Tool Kit',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/81T5oDl2oSL._AC_SL1500_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/products/found/mx7720-4pcs-tool-kit.webp',
     desc: 'MX7720 4pcs Power Tool Combo Kit includes grinder, drill, wrench, hammer.\n' +
           'Four essential cordless tools with four batteries for full coverage.\n' +
           '21V system powers all tools for consistent performance.\n' +
@@ -13427,7 +13427,7 @@ tags: [
     title: 'Drill with Single Battery',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn.thewirecutter.com/wp-content/media/2025/05/BEST-DRILLS-2048px-3211.jpg?auto=webp&quality=75&width=1024',
+    image: 'https://images.sssafetysolutions.pk/images/external/c4734f470832-best-drills-2048px-3211.jpg',
     desc: 'Cordless Drill with Single Battery offers portable drilling power.\n' +
           '21V lithium battery with strong torque for general tasks.\n' +
           '2-speed gearbox and adjustable clutch for versatility.\n' +
@@ -13452,7 +13452,7 @@ tags: [
     title: 'Wet and Dry Vacuum Cleaner',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://cdn11.bigcommerce.com/s-d5fqfj6uoe/images/stencil/1280x1280/h/wetdry-cat__12442.original.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/9cb0c3c9237a-wetdry-cat-12442-original.jpg',
     desc: 'Wet and Dry Vacuum Cleaner handles both liquid and solid debris.\n' +
           'Powerful motor with large tank capacity for workshop use.\n' +
           'Heavy-duty construction with durable wheels and handle.\n' +
@@ -13477,7 +13477,7 @@ tags: [
     title: 'Car Air Pump',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://m.media-amazon.com/images/I/61gSr552GwL._AC_UF894,1000_QL80_.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/52843a45c9f1-61gsr552gwl-ac-uf894-1000-ql80.jpg',
     desc: 'Portable Car Air Pump inflates tires quickly and accurately.\n' +
           'High-pressure compressor with digital gauge for precise PSI.\n' +
           '12V DC power plugs directly into car cigarette lighter.\n' +

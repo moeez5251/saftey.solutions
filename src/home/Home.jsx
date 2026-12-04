@@ -10,6 +10,7 @@ import { Link } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import { toast } from 'react-hot-toast';
 import SEO from '../components/SEO';
+import LazyImage from '../components/LazyImage';
 
 
 function AnimatedCounter({ target, suffix = '', duration = 2 }) {
@@ -132,7 +133,7 @@ function CategoryCard({ item, index }) {
     >
       {}
       <div className="relative h-56 overflow-hidden">
-        <img
+        <LazyImage
           src={item.img}
           alt={item.title}
           title={item.title}
@@ -141,8 +142,6 @@ function CategoryCard({ item, index }) {
           loading="lazy"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-108"
           style={{ transform: 'scale(1.02)' }}
-          onMouseEnter={e => (e.currentTarget.style.transform = 'scale(1.1)')}
-          onMouseLeave={e => (e.currentTarget.style.transform = 'scale(1.02)')}
         />
         {}
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500" />
@@ -179,7 +178,7 @@ function ProductCard({ product, onAddToCart }) {
     <div className="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 h-full flex flex-col border border-gray-100">
       {}
       <Link to={`/products/${product.id}`} className="relative h-64 overflow-hidden flex-shrink-0 block">
-        <img
+        <LazyImage
           src={product.image}
           alt={product.name}
           title={product.name}
@@ -312,7 +311,7 @@ function Home() {
       price: 'Call for Price',
       rating: 4.9,
       badge: 'BEST SELLER',
-      image: '/images/products/infographics/safety-boots-pro-x.jpg',
+      image: 'https://images.sssafetysolutions.pk/images/products/infographics/safety-boots-pro-x.jpg',
       description: 'Steel-toe protection with anti-slip sole. EN ISO 20345 certified for ultimate comfort in heavy-duty environments.',
     },
     {
@@ -321,7 +320,7 @@ function Home() {
       price: 'Call for Price',
       rating: 4.8,
       badge: 'NEW ARRIVAL',
-      image: '/images/products/infographics/tactical-ballistic-helmet.jpg',
+      image: 'https://images.sssafetysolutions.pk/images/products/infographics/tactical-ballistic-helmet.jpg',
       description: 'NIJ Level IIIA protection. Lightweight, adjustable fit for security and tactical operations.',
     },
     {
@@ -330,7 +329,7 @@ function Home() {
       price: 'Call for Price',
       rating: 4.9,
       badge: 'NIJ CERTIFIED',
-      image: '/images/products/infographics/bullet-proof-jacket.jpg',
+      image: 'https://images.sssafetysolutions.pk/images/products/infographics/bullet-proof-jacket.jpg',
       description: 'NIJ Level IIIA ballistic vest with ultra-lightweight UHMWPE panels and modular MOLLE system.',
     },
     {
@@ -339,7 +338,7 @@ function Home() {
       price: 'Call for Price',
       rating: 5.0,
       badge: 'TOP RATED',
-      image: '/images/products/infographics/best-harness.jpg',
+      image: 'https://images.sssafetysolutions.pk/images/products/infographics/best-harness.jpg',
       description: 'EN 361 & ANSI certified full-body harness with quick-connect buckles and padded lumbar support.',
     },
     {
@@ -348,29 +347,29 @@ function Home() {
       price: 'Call for Price',
       rating: 4.8,
       badge: 'TOP RATED',
-      image: '/images/products/infographics/leather-heat-resistance-hand-gloves.jpg',
+      image: 'https://images.sssafetysolutions.pk/images/products/infographics/leather-heat-resistance-hand-gloves.jpg',
       description: 'EN 407 certified heavy-duty cowhide leather gloves with Kevlar stitching, resisting heat up to 500°C.',
     }
   ];
 
   const categories = [
-    { title: 'Security Equipment', desc: 'Tactical gear, body armor, helmets & protective suits for high-risk operations.', img: '/images/categories/security-equipment.webp' },
-    { title: 'Rescue Equipment', desc: 'Ropes, harnesses, stretchers & specialized tools for emergency response.', img: '/images/categories/rescue-equipment.webp' },
-    { title: 'Fire Fighting Equipment', desc: 'Extinguishers, hoses, nozzles & essential firefighting tools.', img: '/images/categories/fire-fighting-equipment.webp' },
-    { title: 'Safety Shoes', desc: 'Steel-toe, anti-slip boots meeting international safety standards.', img: '/images/categories/safety-shoes.webp' },
-    { title: 'Road Safety', desc: 'Cones, reflective signs, barriers & safety signage.', img: '/images/categories/road-safety.webp' },
-    { title: 'Fire Fighting Vehicle', desc: 'Specialized fire trucks for rapid emergency deployment.', img: '/images/categories/fire-fighting-vehicle.webp' },
-    { title: 'Fire Alarm System', desc: 'Smoke detectors, sensors & early warning panels.', img: '/images/categories/fire-alarm-system.webp' },
-    { title: 'Fall Arrest System', desc: 'Harnesses, lanyards & anchors for height safety.', img: '/images/categories/fall-arrest-system.webp' },
-    { title: 'Personal Protective Wear', desc: 'High-visibility jackets & weather-resistant clothing.', img: '/images/categories/personal-protective-wear.webp' },
-    { title: 'Medical Equipment For Ambulance', desc: 'Defibrillators, oxygen systems & emergency kits.', img: '/images/categories/medical-equipment-ambulance.webp' },
-    { title: 'Personal Protective Equipments', desc: 'Helmets, gloves, glasses & full PPE kits.', img: '/images/categories/personal-protective-equipment.webp' },
-    { title: 'Laboratory safety System', desc: 'Goggles, lab coats, gloves & safety equipment for laboratory work.', img: '/images/categories/laboratory-safety-system.webp' },
-    { title: 'Safety Containment System', desc: 'Secondary containment solutions for hazardous materials storage.', img: '/images/categories/safety-containment-system.webp' },
-    { title: 'Spill Prevention Containment and Control', desc: 'Spill kits, absorbents & containment systems for emergency response.', img: '/images/categories/spill-prevention-containment.webp' },
-    { title: 'Industrial Tools', desc: 'Heavy-duty machinery & equipment for industrial applications.', img: '/images/categories/industrial-tools.webp' },
-    { title: 'Hand tools', desc: 'Wrenches, hammers, pliers & essential manual tools.', img: '/images/categories/hand-tools.webp' },
-    { title: 'Power Tools', desc: 'Drills, saws, grinders & electric power tools.', img: '/images/categories/power-tools.webp' },
+    { title: 'Security Equipment', desc: 'Tactical gear, body armor, helmets & protective suits for high-risk operations.', img: 'https://images.sssafetysolutions.pk/images/categories/security-equipment.webp' },
+    { title: 'Rescue Equipment', desc: 'Ropes, harnesses, stretchers & specialized tools for emergency response.', img: 'https://images.sssafetysolutions.pk/images/categories/rescue-equipment.webp' },
+    { title: 'Fire Fighting Equipment', desc: 'Extinguishers, hoses, nozzles & essential firefighting tools.', img: 'https://images.sssafetysolutions.pk/images/categories/fire-fighting-equipment.webp' },
+    { title: 'Safety Shoes', desc: 'Steel-toe, anti-slip boots meeting international safety standards.', img: 'https://images.sssafetysolutions.pk/images/categories/safety-shoes.webp' },
+    { title: 'Road Safety', desc: 'Cones, reflective signs, barriers & safety signage.', img: 'https://images.sssafetysolutions.pk/images/categories/road-safety.webp' },
+    { title: 'Fire Fighting Vehicle', desc: 'Specialized fire trucks for rapid emergency deployment.', img: 'https://images.sssafetysolutions.pk/images/categories/fire-fighting-vehicle.webp' },
+    { title: 'Fire Alarm System', desc: 'Smoke detectors, sensors & early warning panels.', img: 'https://images.sssafetysolutions.pk/images/categories/fire-alarm-system.webp' },
+    { title: 'Fall Arrest System', desc: 'Harnesses, lanyards & anchors for height safety.', img: 'https://images.sssafetysolutions.pk/images/categories/fall-arrest-system.webp' },
+    { title: 'Personal Protective Wear', desc: 'High-visibility jackets & weather-resistant clothing.', img: 'https://images.sssafetysolutions.pk/images/categories/personal-protective-wear.webp' },
+    { title: 'Medical Equipment For Ambulance', desc: 'Defibrillators, oxygen systems & emergency kits.', img: 'https://images.sssafetysolutions.pk/images/categories/medical-equipment-ambulance.webp' },
+    { title: 'Personal Protective Equipments', desc: 'Helmets, gloves, glasses & full PPE kits.', img: 'https://images.sssafetysolutions.pk/images/categories/personal-protective-equipment.webp' },
+    { title: 'Laboratory safety System', desc: 'Goggles, lab coats, gloves & safety equipment for laboratory work.', img: 'https://images.sssafetysolutions.pk/images/categories/laboratory-safety-system.webp' },
+    { title: 'Safety Containment System', desc: 'Secondary containment solutions for hazardous materials storage.', img: 'https://images.sssafetysolutions.pk/images/categories/safety-containment-system.webp' },
+    { title: 'Spill Prevention Containment and Control', desc: 'Spill kits, absorbents & containment systems for emergency response.', img: 'https://images.sssafetysolutions.pk/images/categories/spill-prevention-containment.webp' },
+    { title: 'Industrial Tools', desc: 'Heavy-duty machinery & equipment for industrial applications.', img: 'https://images.sssafetysolutions.pk/images/categories/industrial-tools.webp' },
+    { title: 'Hand tools', desc: 'Wrenches, hammers, pliers & essential manual tools.', img: 'https://images.sssafetysolutions.pk/images/categories/hand-tools.webp' },
+    { title: 'Power Tools', desc: 'Drills, saws, grinders & electric power tools.', img: 'https://images.sssafetysolutions.pk/images/categories/power-tools.webp' },
   ];
 
   const { addToCart } = useCart();
@@ -398,7 +397,7 @@ function Home() {
         description="Pakistan's leading supplier of tactical gear, stun guns, tasers, bulletproof jackets, biometric systems, fire hydrants, smoke detectors, and certified PPE."
         keywords="tactical gear, stun gun, taser, self defence gadgets, army store, taser price in pakistan, tactical gear pakistan, army store near me, knife price in pakistan, pakistan knife, pocket knife, stun gun pakistan, tactical gear pk, taser gun in pakistan, biometric attendance, biometric attendance system, biometric attendance system punjab login, biometric attendance system login, fire hydrant, smoke detector, safety equipment pakistan, protective gear, PPE, safety shoes"
         url="https://sssafetysolutions.pk/"
-        image="https://sssafetysolutions.pk/android-chrome-512x512.png"
+        image="https://images.sssafetysolutions.pk/images/external/89d30774a6a8-android-chrome-512x512.png"
         type="website"
         breadcrumbs={breadcrumbs}
         schema={[homeSchema, faqSchema]}
@@ -416,7 +415,7 @@ function Home() {
           style={{ scale: heroScale, y: heroY }}
         >
           <img
-            src="/images/hero/hero-bg.webp"
+            src="https://images.sssafetysolutions.pk/images/hero/hero-bg.webp"
             alt="SS Safety Solutions Industrial Protection & Fire Safety"
             title="SS Safety Solutions Industrial Protection & Fire Safety"
             width="1440"
@@ -630,8 +629,8 @@ function Home() {
                 {}
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white/95 bg-slate-900 ring-1 ring-black/5">
                   <div className="relative aspect-[3/4] w-full overflow-hidden bg-slate-950">
-                    <img
-                      src="/images/leadership/founder-ceo.jpg"
+                    <LazyImage
+                      src="https://images.sssafetysolutions.pk/images/leadership/founder-ceo.jpg"
                       alt="Mr.Nisar Ahmad Founder & CEO, S.S Safety Solutions"
                       title="Mr. Nisar Ahmad – Founder & CEO, S.S Safety Solutions"
                       width="896"
@@ -851,7 +850,7 @@ function Home() {
                   name: 'Mr. NISAR AHMAD',
                   role: 'Founder & Chief Executive Officer',
                   badge: 'FOUNDER & CEO',
-                  image: '/images/leadership/founder-ceo.jpg',
+                  image: 'https://images.sssafetysolutions.pk/images/leadership/founder-ceo.jpg',
                   quote: 'Safety is not a luxury; it is the fundamental prerequisite of industrial progress and human dignity.',
                   focus: ['Enterprise Strategy', 'Strategic Vision', 'Client Partnerships'],
                   gradient: 'from-amber-500 via-orange-600 to-red-700',
@@ -862,7 +861,7 @@ function Home() {
                   name: 'Mr. ARSLAN NISAR',
                   role: 'General Manager & Head of HR',
                   badge: 'GM & HR',
-                  image: '/images/leadership/arslan-nisar.jpg',
+                  image: 'https://images.sssafetysolutions.pk/images/leadership/arslan-nisar.jpg',
                   quote: 'Aligning operational execution with human-centric empathy to empower workers across the nation.',
                   focus: ['Operations & Supply', 'Human Resources', 'ISO Quality Benchmarks'],
                   gradient: 'from-orange-500 via-red-600 to-red-700',
@@ -873,7 +872,7 @@ function Home() {
                   name: 'Dr. SIDRA SIDDIQUI',
                   role: 'Admin & Chief Finance Manager',
                   badge: 'ADMIN & FINANCE',
-                  image: '/images/leadership/dr-sidra-siddiqui.jpg',
+                  image: 'https://images.sssafetysolutions.pk/images/leadership/dr-sidra-siddiqui.jpg',
                   quote: 'Ensuring pristine financial integrity, governance, and institutional accountability across every operation.',
                   focus: ['Corporate Governance', 'Financial Strategy', 'Administrative Compliance'],
                   gradient: 'from-purple-600 via-pink-600 to-red-600',
@@ -884,7 +883,7 @@ function Home() {
                   name: 'Mr. SUFYAN ALI',
                   role: 'Head of Marketing & Sales',
                   badge: 'MARKETING & SALES',
-                  image: '/images/leadership/sufyan-ali.jpg',
+                  image: 'https://images.sssafetysolutions.pk/images/leadership/sufyan-ali.jpg',
                   quote: 'Connecting industries across Pakistan with world-class protective equipment through client trust and strategic growth.',
                   focus: ['Strategic Marketing', 'Enterprise Sales', 'Industrial Partnerships'],
                   gradient: 'from-blue-600 via-indigo-600 to-teal-700',
@@ -895,7 +894,7 @@ function Home() {
                   <div className="bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-lg hover:shadow-2xl transition-all duration-500 flex flex-col h-full group">
                     {}
                     <div className="relative aspect-[3/4] w-full overflow-hidden bg-slate-950">
-                      <img
+                      <LazyImage
                         src={leader.image}
                         alt={`${leader.name} – ${leader.role}`}
                         title={`${leader.name} – ${leader.role}`}

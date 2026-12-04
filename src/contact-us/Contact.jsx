@@ -52,7 +52,7 @@ function Contact() {
       <section className="relative py-24 md:py-36 overflow-hidden bg-gradient-to-br from-gray-900 via-red-900/40 to-gray-900">
         <div className="absolute inset-0 bg-black/50" />
         <img
-          src="https://media.istockphoto.com/id/2202739604/photo/brave-firefighter-battling-flames-in-smoky-scene.jpg?s=612x612&w=0&k=20&c=d4u_iYVsLrMv0LT-Gku9xQ7KgrN22hBAgit5hvARR88="
+          src="https://images.sssafetysolutions.pk/images/external/0b6510ed59ec-brave-firefighter-battling-flames-in-smo.jpg"
           alt="Brave Firefighters in Action"
           className="absolute inset-0 w-full h-full object-cover opacity-50"
         />
@@ -230,13 +230,17 @@ function Contact() {
               {}
               <div className="grid grid-cols-2 gap-6">
                 <img
-                  src="https://aiefire.com/wp-content/uploads/2020/10/AIE-Fire-Exit-FIre-Safety-System-AdobeStock_161189679.webp"
+                  src="https://images.sssafetysolutions.pk/images/external/213cf707ab23-aie-fire-exit-fire-safety-system-adobest.webp"
                   alt="Our Safety Store"
+                  loading="lazy"
+                  decoding="async"
                   className="rounded-xl shadow-xl object-cover h-56 w-full hover:scale-105 transition"
                 />
                 <img
-                  src="https://thumbs.dreamstime.com/b/fire-team-sitting-unfirom-occupation-safety-suit-fighting-professional-firefighter-people-221048999.jpg"
+                  src="https://images.sssafetysolutions.pk/images/external/540159d6ffac-fire-team-sitting-unfirom-occupation-saf.jpg"
                   alt="Our Team"
+                  loading="lazy"
+                  decoding="async"
                   className="rounded-xl shadow-xl object-cover h-56 w-full hover:scale-105 transition"
                 />
               </div>

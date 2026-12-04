@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
+import LazyImage from '../components/LazyImage';
 
 function Service() {
   const siteUrl = "https://sssafetysolutions.pk";
@@ -32,87 +33,87 @@ function Service() {
     {
       title: "Security Equipment",
       desc: "Tactical gear, body armor, helmets & protective suits for high-risk operations.",
-      img: "/images/categories/security-equipment.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/security-equipment.webp",
     },
     {
       title: "Rescue Equipment",
       desc: "Ropes, harnesses, stretchers & specialized tools for emergency response.",
-      img: "/images/categories/rescue-equipment.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/rescue-equipment.webp",
     },
     {
       title: "Fire Fighting Equipment",
       desc: "Extinguishers, hoses, nozzles & essential firefighting tools.",
-      img: "/images/categories/fire-fighting-equipment.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/fire-fighting-equipment.webp",
     },
     {
       title: "Safety Shoes",
       desc: "Steel-toe, anti-slip boots meeting international safety standards.",
-      img: "/images/categories/safety-shoes.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/safety-shoes.webp",
     },
     {
       title: "Road Safety",
       desc: "Cones, reflective signs, barriers & safety signage.",
-      img: "/images/categories/road-safety.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/road-safety.webp",
     },
     {
       title: "Fire Fighting Vehicle",
       desc: "Specialized fire trucks for rapid emergency deployment.",
-      img: "/images/categories/fire-fighting-vehicle.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/fire-fighting-vehicle.webp",
     },
     {
       title: "Fire Alarm System",
       desc: "Smoke detectors, sensors & early warning panels.",
-      img: "/images/categories/fire-alarm-system.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/fire-alarm-system.webp",
     },
     {
       title: "Fall Arrest System",
       desc: "Harnesses, lanyards & anchors for height safety.",
-      img: "/images/categories/fall-arrest-system.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/fall-arrest-system.webp",
     },
     {
       title: "Personal Protective Wear",
       desc: "High-visibility jackets & weather-resistant clothing.",
-      img: "/images/categories/personal-protective-wear.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/personal-protective-wear.webp",
     },
     {
       title: "Medical Equipment For Ambulance",
       desc: "Defibrillators, oxygen systems & emergency kits.",
-      img: "/images/categories/medical-equipment-ambulance.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/medical-equipment-ambulance.webp",
     },
     {
       title: "Personal Protective Equipments",
       desc: "Helmets, gloves, glasses & full PPE kits.",
-      img: "/images/categories/personal-protective-equipment.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/personal-protective-equipment.webp",
     },
     {
       title: "Laboratory safety System",
       desc: "Goggles, lab coats, gloves & safety equipment for laboratory work.",
-      img: "/images/categories/laboratory-safety-system.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/laboratory-safety-system.webp",
     },
     {
       title: "Safety Containment System",
       desc: "Secondary containment solutions for hazardous materials storage.",
-      img: "/images/categories/safety-containment-system.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/safety-containment-system.webp",
     },
     {
       title: "Spill Prevention Containment and Control",
       desc: "Spill kits, absorbents & containment systems for emergency response.",
-      img: "/images/categories/spill-prevention-containment.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/spill-prevention-containment.webp",
     },
     {
       title: "Industrial Tools",
       desc: "Heavy-duty machinery & equipment for industrial applications.",
-      img: "/images/categories/industrial-tools.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/industrial-tools.webp",
     },
     {
       title: "Hand tools",
       desc: "Wrenches, hammers, pliers & essential manual tools.",
-      img: "/images/categories/hand-tools.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/hand-tools.webp",
     },
     {
       title: "Power Tools",
       desc: "Drills, saws, grinders & electric power tools.",
-      img: "/images/categories/power-tools.webp",
+      img: "https://images.sssafetysolutions.pk/images/categories/power-tools.webp",
     },
   ];
 
@@ -136,7 +137,7 @@ function Service() {
       <section className="relative py-28 md:py-40 overflow-hidden bg-gradient-to-br from-gray-900 via-red-900/40 to-gray-900">
         <div className="absolute inset-0 bg-black/50"></div>
         <img
-          src="/images/hero/services-hero.webp"
+          src="https://images.sssafetysolutions.pk/images/hero/services-hero.webp"
           alt="Brave Firefighters Battling Intense Flames"
           className="absolute inset-0 w-full h-full object-cover opacity-50"
         />
@@ -189,9 +190,11 @@ function Service() {
                   className="group relative bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-700 cursor-pointer"
                 >
                   <div className="relative h-80 overflow-hidden">
-                    <img
+                    <LazyImage
                       src={service.img}
                       alt={service.title}
+                      width="600"
+                      height="400"
                       className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />

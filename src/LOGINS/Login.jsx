@@ -105,7 +105,7 @@ function Login() {
           {}
           <div className="hidden lg:block relative h-full min-h-screen">
             <img
-              src="/images/auth/firefighter-auth.jpg"
+              src="https://images.sssafetysolutions.pk/images/auth/firefighter-auth.jpg"
               alt="Firefighter in action - Safety First"
               className="absolute inset-0 w-full h-full object-cover"
             />

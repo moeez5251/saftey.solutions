@@ -21,7 +21,7 @@ function LazyImage({ src, alt, title, width = '400', height = '400', loading = '
           observer.disconnect();
         }
       },
-      { rootMargin: '200px' } 
+      { rootMargin: '0px', threshold: 0.01 }
     );
 
     observer.observe(el);
@@ -44,6 +44,7 @@ function LazyImage({ src, alt, title, width = '400', height = '400', loading = '
           width={width}
           height={height}
           loading={loading}
+          decoding="async"
           onLoad={() => setIsLoaded(true)}
           className={`${className} transition-opacity duration-500 ${
             isLoaded ? 'opacity-100' : 'opacity-0'
