@@ -354,23 +354,23 @@ function Home() {
   ];
 
   const categories = [
-    { title: 'Security Equipment', desc: 'Tactical gear, body armor, helmets & protective suits for high-risk operations.', img: '/images/categories/security-equipment.png' },
-    { title: 'Rescue Equipment', desc: 'Ropes, harnesses, stretchers & specialized tools for emergency response.', img: '/images/categories/rescue-equipment.jpg' },
-    { title: 'Fire Fighting Equipment', desc: 'Extinguishers, hoses, nozzles & essential firefighting tools.', img: '/images/categories/fire-fighting-equipment.jpg' },
-    { title: 'Safety Shoes', desc: 'Steel-toe, anti-slip boots meeting international safety standards.', img: '/images/categories/safety-shoes.jpg' },
-    { title: 'Road Safety', desc: 'Cones, reflective signs, barriers & safety signage.', img: '/images/categories/road-safety.jpg' },
-    { title: 'Fire Fighting Vehicle', desc: 'Specialized fire trucks for rapid emergency deployment.', img: '/images/categories/fire-fighting-vehicle.jpg' },
-    { title: 'Fire Alarm System', desc: 'Smoke detectors, sensors & early warning panels.', img: '/images/categories/fire-alarm-system.jpg' },
-    { title: 'Fall Arrest System', desc: 'Harnesses, lanyards & anchors for height safety.', img: '/images/categories/fall-arrest-system.jpg' },
-    { title: 'Personal Protective Wear', desc: 'High-visibility jackets & weather-resistant clothing.', img: '/images/categories/personal-protective-wear.jpg' },
-    { title: 'Medical Equipment For Ambulance', desc: 'Defibrillators, oxygen systems & emergency kits.', img: '/images/categories/medical-equipment-ambulance.jpg' },
-    { title: 'Personal Protective Equipments', desc: 'Helmets, gloves, glasses & full PPE kits.', img: '/images/categories/personal-protective-equipment.jpg' },
-    { title: 'Laboratory safety System', desc: 'Goggles, lab coats, gloves & safety equipment for laboratory work.', img: '/images/categories/laboratory-safety-system.jpg' },
-    { title: 'Safety Containment System', desc: 'Secondary containment solutions for hazardous materials storage.', img: '/images/categories/safety-containment-system.jpg' },
-    { title: 'Spill Prevention Containment and Control', desc: 'Spill kits, absorbents & containment systems for emergency response.', img: '/images/categories/spill-prevention-containment.jpg' },
-    { title: 'Industrial Tools', desc: 'Heavy-duty machinery & equipment for industrial applications.', img: '/images/categories/industrial-tools.jpg' },
-    { title: 'Hand tools', desc: 'Wrenches, hammers, pliers & essential manual tools.', img: '/images/categories/hand-tools.jpg' },
-    { title: 'Power Tools', desc: 'Drills, saws, grinders & electric power tools.', img: '/images/categories/power-tools.jpg' },
+    { title: 'Security Equipment', desc: 'Tactical gear, body armor, helmets & protective suits for high-risk operations.', img: '/images/categories/security-equipment.webp' },
+    { title: 'Rescue Equipment', desc: 'Ropes, harnesses, stretchers & specialized tools for emergency response.', img: '/images/categories/rescue-equipment.webp' },
+    { title: 'Fire Fighting Equipment', desc: 'Extinguishers, hoses, nozzles & essential firefighting tools.', img: '/images/categories/fire-fighting-equipment.webp' },
+    { title: 'Safety Shoes', desc: 'Steel-toe, anti-slip boots meeting international safety standards.', img: '/images/categories/safety-shoes.webp' },
+    { title: 'Road Safety', desc: 'Cones, reflective signs, barriers & safety signage.', img: '/images/categories/road-safety.webp' },
+    { title: 'Fire Fighting Vehicle', desc: 'Specialized fire trucks for rapid emergency deployment.', img: '/images/categories/fire-fighting-vehicle.webp' },
+    { title: 'Fire Alarm System', desc: 'Smoke detectors, sensors & early warning panels.', img: '/images/categories/fire-alarm-system.webp' },
+    { title: 'Fall Arrest System', desc: 'Harnesses, lanyards & anchors for height safety.', img: '/images/categories/fall-arrest-system.webp' },
+    { title: 'Personal Protective Wear', desc: 'High-visibility jackets & weather-resistant clothing.', img: '/images/categories/personal-protective-wear.webp' },
+    { title: 'Medical Equipment For Ambulance', desc: 'Defibrillators, oxygen systems & emergency kits.', img: '/images/categories/medical-equipment-ambulance.webp' },
+    { title: 'Personal Protective Equipments', desc: 'Helmets, gloves, glasses & full PPE kits.', img: '/images/categories/personal-protective-equipment.webp' },
+    { title: 'Laboratory safety System', desc: 'Goggles, lab coats, gloves & safety equipment for laboratory work.', img: '/images/categories/laboratory-safety-system.webp' },
+    { title: 'Safety Containment System', desc: 'Secondary containment solutions for hazardous materials storage.', img: '/images/categories/safety-containment-system.webp' },
+    { title: 'Spill Prevention Containment and Control', desc: 'Spill kits, absorbents & containment systems for emergency response.', img: '/images/categories/spill-prevention-containment.webp' },
+    { title: 'Industrial Tools', desc: 'Heavy-duty machinery & equipment for industrial applications.', img: '/images/categories/industrial-tools.webp' },
+    { title: 'Hand tools', desc: 'Wrenches, hammers, pliers & essential manual tools.', img: '/images/categories/hand-tools.webp' },
+    { title: 'Power Tools', desc: 'Drills, saws, grinders & electric power tools.', img: '/images/categories/power-tools.webp' },
   ];
 
   const { addToCart } = useCart();
@@ -416,12 +416,13 @@ function Home() {
           style={{ scale: heroScale, y: heroY }}
         >
           <img
-            src="/images/hero/hero-bg.jpg"
+            src="/images/hero/hero-bg.webp"
             alt="SS Safety Solutions Industrial Protection & Fire Safety"
             title="SS Safety Solutions Industrial Protection & Fire Safety"
-            width="2048"
-            height="1152"
+            width="1440"
+            height="810"
             loading="eager"
+            decoding="sync"
             className="w-full h-full object-cover"
             fetchpriority="high"
           />
